@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useTranslation } from "react-i18next";
 
 /**
  * ATTO 02 — LA STORIA.
@@ -12,15 +13,15 @@ import { useReducedMotion } from "@/hooks/useReducedMotion";
  * Sostituire con fotografia autentica della muratura della Masseria prima della pubblicazione.
  */
 
+type MomentoId = "pietra" | "lavoro" | "famiglia";
+
 type Momento = {
-  id: "pietra" | "lavoro" | "famiglia";
+  id: MomentoId;
   n: string;
-  occhiello: string;
-  titolo: [string, string];
-  testo: string;
   foto: string;
   fotoAlt: string;
   fotoCredito: string;
+  i18nIndex: number;
 };
 
 const MOMENTI: Momento[] = [
@@ -30,10 +31,7 @@ const MOMENTI: Momento[] = [
     fotoAlt: "I campi coltivati della Masseria Don Gianvito lungo la provinciale per Mottola",
     fotoCredito: "Masseria Don Gianvito",
     n: "01",
-    occhiello: "PRIMA DI TUTTO",
-    titolo: ["C'era solo", "la terra."],
-    testo:
-      "Prima degli edifici, prima degli animali, c'era questo terreno. Terra rossa della Murgia, muretti a secco, campi di foraggio e grano. È da qui che è iniziato tutto: dalla terra che sostiene ogni cosa.",
+    i18nIndex: 1,
   },
   {
     id: "lavoro",
@@ -41,10 +39,7 @@ const MOMENTI: Momento[] = [
     fotoAlt: "L'allevamento di bovini della Masseria Don Gianvito",
     fotoCredito: "Masseria Don Gianvito",
     n: "02",
-    occhiello: "POI GLI ANIMALI",
-    titolo: ["Poi è arrivato", "l'allevamento."],
-    testo:
-      "Bovini allevati allo stato brado nei pascoli della masseria, nutriti con il foraggio dei nostri campi. L'allevamento è diventato il cuore dell'azienda: da qui nascono la carne, il latte e tutto ciò che ne deriva.",
+    i18nIndex: 2,
   },
   {
     id: "famiglia",
@@ -52,10 +47,7 @@ const MOMENTI: Momento[] = [
     fotoAlt: "La Masseria Don Gianvito oggi: allevamento, caseificio, macelleria e agriturismo",
     fotoCredito: "Masseria Don Gianvito",
     n: "03",
-    occhiello: "OGGI",
-    titolo: ["Oggi è la Masseria", "Don Gianvito."],
-    testo:
-      "Dal 2002 siamo una società agricola iscritta alla Camera di Commercio. Allevamento, caseificio, macelleria e agriturismo vivono nello stesso luogo: dalla terra al piatto, senza intermediari.",
+    i18nIndex: 3,
   },
 ];
 
@@ -70,6 +62,7 @@ const LUCE: Record<Momento["id"], string> = {
 };
 
 export function LaStoria() {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -294,7 +287,7 @@ export function LaStoria() {
       data-act="storia"
       data-tone="dark"
       ref={rootRef}
-      aria-label="La Storia"
+      aria-label={t("home.storia.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--pietra-800)] [@media(min-width:900px)]:h-[320dvh]"
     >
       <div
@@ -369,13 +362,13 @@ export function LaStoria() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            02 — LA STORIA
+            {t("home.storia.eyebrow")}
           </p>
           <h2 className="mt-6 font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.95] text-[color:var(--bianco-calce)] md:mt-10 [@media(max-height:520px)]:mt-3 [@media(max-height:520px)]:text-[clamp(1.8rem,4.4vw,2.6rem)]">
-            <span className="block">Il tempo qui</span>
-            <span className="ml-[4%] block md:ml-[9%]">non è passato.</span>
+            <span className="block">{t("home.storia.titleLine1")}</span>
+            <span className="ml-[4%] block md:ml-[9%]">{t("home.storia.titleLine2")}</span>
             <span className="ml-[1%] block italic text-[color:var(--oro-su-scuro)] md:ml-[3%]">
-              È rimasto.
+              {t("home.storia.titleLine3")}
             </span>
           </h2>
         </div>
@@ -458,14 +451,14 @@ export function LaStoria() {
               >
                 <div className="max-w-[46ch]">
                   <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70">
-                    {m.occhiello}
+                    {t(`home.storia.momento${m.i18nIndex}Occhiello`)}
                   </p>
                   <h3 className="mt-5 font-display text-[clamp(1.9rem,4.4vw,3.6rem)] leading-[1] text-[color:var(--bianco-calce)] [@media(max-height:520px)]:text-[clamp(1.5rem,3.4vw,2.1rem)]">
-                    <span className="block">{m.titolo[0]}</span>
-                    <span className="ml-[3%] block">{m.titolo[1]}</span>
+                    <span className="block">{t(`home.storia.momento${m.i18nIndex}Titolo1`)}</span>
+                    <span className="ml-[3%] block">{t(`home.storia.momento${m.i18nIndex}Titolo2`)}</span>
                   </h3>
                   <p className="mt-6 max-w-[42ch] text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/80 md:text-[17px]">
-                    {m.testo}
+                    {t(`home.storia.momento${m.i18nIndex}Testo`)}
                   </p>
                 </div>
               </div>
@@ -480,7 +473,7 @@ export function LaStoria() {
                 className="max-w-[26ch] font-display text-[clamp(1.6rem,3.2vw,2.6rem)] italic leading-[1.12] text-[color:var(--bianco-calce)]/90"
                 style={{ opacity: vis }}
               >
-                Cinque secoli dopo, si lavora ancora qui.
+                {t("home.storia.chiusura")}
               </p>
             </div>
           </div>
@@ -523,7 +516,7 @@ export function LaStoria() {
               className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--pietra-800)]/75 md:text-[10px]"
               style={{ opacity: vis }}
             >
-              03 — IL LUOGO
+              {t("home.storia.occhiello03")}
             </p>
           </div>
         </div>

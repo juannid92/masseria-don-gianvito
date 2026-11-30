@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useTranslation } from "react-i18next";
 
 /**
  * ATTO 04 — LA FILIERA. Nuova veste: bianco calce dominante, filo dorato,
@@ -16,48 +17,14 @@ type NodoId = "terra" | "animali" | "trasformazione" | "tavola";
 type Nodo = {
   id: NodoId;
   n: string;
-  occhiello: string;
-  titolo: string[];
-  testo?: string;
-  testoLatte?: string;
-  testoCarne?: string;
+  i18nIndex: number;
 };
 
 const NODI: Nodo[] = [
-  {
-    id: "terra",
-    n: "01",
-    occhiello: "01 · LA TERRA",
-    titolo: ["Prima si coltiva."],
-    testo:
-      "Foraggio, grano tenero, ortaggi e frutta crescono nei terreni della masseria. La farina del grano diventa focaccia e frittelle.",
-  },
-  {
-    id: "animali",
-    n: "02",
-    occhiello: "02 · GLI ANIMALI",
-    titolo: ["Poi si alleva."],
-    testo:
-      "Bovini, ovini, suini, equini e avicoli crescono qui. I bovini sono un incrocio tra Pezzata Rossa e Frisona, per il latte e per la carne.",
-  },
-  {
-    id: "trasformazione",
-    n: "03",
-    occhiello: "03 · LA TRASFORMAZIONE",
-    titolo: ["Il latte prende una strada.", "La carne ne prende un'altra."],
-    testoLatte:
-      "Il latte munto ogni mattina passa al caseificio e diventa mozzarella, nodini, primo sale e ricotta.",
-    testoCarne:
-      "La carne passa in macelleria, dove viene esposta e scelta a vista, insieme ai salumi della masseria.",
-  },
-  {
-    id: "tavola",
-    n: "04",
-    occhiello: "04 · LA TAVOLA",
-    titolo: ["E tutto finisce", "allo stesso tavolo."],
-    testo:
-      "Formaggi, salumi, piatti di cucina e carne alla brace arrivano in sala. È lo stesso luogo, arrivato alla fine del suo percorso.",
-  },
+  { id: "terra", n: "01", i18nIndex: 1 },
+  { id: "animali", n: "02", i18nIndex: 2 },
+  { id: "trasformazione", n: "03", i18nIndex: 3 },
+  { id: "tavola", n: "04", i18nIndex: 4 },
 ];
 
 // Path del filo, coordinate in viewBox 400×3800 (preserveAspectRatio="none").
@@ -69,6 +36,7 @@ const D_CARNE = "M 200 2200 C 220 2380, 260 2560, 268 2760 C 270 2820, 250 2870,
 const D_ORO = "M 200 2920 C 200 3040, 200 3160, 200 3300 C 200 3480, 200 3640, 200 3800";
 
 export function LaFiliera() {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -240,7 +208,7 @@ export function LaFiliera() {
       data-act="filiera"
       data-tone="light"
       ref={rootRef}
-      aria-label="La Filiera"
+      aria-label={t("home.filiera.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--bianco-calce)] [@media(min-width:900px)]:min-h-[320dvh]"
     >
       {/* Fondo bianco calce pieno — nessuna finta materia. Sola concessione:
@@ -348,25 +316,23 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/85 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            04 — LA FILIERA
+            {t("home.filiera.eyebrow")}
           </p>
           <h2
             data-parallax="fast"
             className="mt-6 max-w-[16ch] font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.96] text-[color:var(--carbone)] md:mt-10"
           >
-            <span className="block">Dalla terra</span>
-            <span className="ml-[3%] block md:ml-[7%]">alla tavola,</span>
+            <span className="block">{t("home.filiera.titleLine1")}</span>
+            <span className="ml-[3%] block md:ml-[7%]">{t("home.filiera.titleLine2")}</span>
             <span className="ml-[1%] block italic text-[color:var(--carbone)] md:ml-[3%]">
-              senza uscire.
+              {t("home.filiera.titleLine3")}
             </span>
           </h2>
           <p
             data-parallax="slow"
             className="mt-6 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:mt-8 md:text-[17px]"
           >
-            Ogni passaggio avviene dentro la masseria. Quello che cresce nei campi nutre gli
-            animali. Quello che gli animali danno passa dal caseificio e dalla macelleria. Quello
-            che ne esce arriva in sala.
+            {t("home.filiera.intro")}
           </p>
         </header>
 
@@ -386,15 +352,15 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {NODI[2].occhiello}
+            {t("home.filiera.nodo3Occhiello")}
           </p>
           <h3
             data-parallax="fast"
             className="mt-4 max-w-[22ch] font-display text-[clamp(1.9rem,4.4vw,3.4rem)] leading-[1.02] text-[color:var(--carbone)]"
           >
-            <span className="block">{NODI[2].titolo[0]}</span>
+            <span className="block">{t("home.filiera.nodo3Titolo1")}</span>
             <span className="ml-[2%] block italic text-[color:var(--carbone)]">
-              {NODI[2].titolo[1]}
+              {t("home.filiera.nodo3Titolo2")}
             </span>
           </h3>
           <div className="mt-10 grid gap-8 md:mt-16 md:grid-cols-2 md:gap-16">
@@ -404,10 +370,10 @@ export function LaFiliera() {
               style={{ opacity: statico ? 1 : undefined }}
             >
               <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80">
-                IL LATTE
+                {t("home.filiera.latteLabel")}
               </p>
               <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-                {NODI[2].testoLatte}
+                {t("home.filiera.latteTesto")}
               </p>
             </div>
             <div
@@ -416,10 +382,10 @@ export function LaFiliera() {
               style={{ opacity: statico ? 1 : undefined }}
             >
               <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carminio-scuro)]">
-                LA CARNE
+                {t("home.filiera.carneLabel")}
               </p>
               <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-                {NODI[2].testoCarne}
+                {t("home.filiera.carneTesto")}
               </p>
             </div>
           </div>
@@ -436,24 +402,24 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {NODI[3].occhiello}
+            {t("home.filiera.nodo4Occhiello")}
           </p>
           <h3
             data-parallax="fast"
             className="mt-4 max-w-[18ch] font-display text-[clamp(2rem,4.8vw,3.8rem)] leading-[1] text-[color:var(--carbone)]"
           >
-            <span className="block">{NODI[3].titolo[0]}</span>
+            <span className="block">{t("home.filiera.nodo4Titolo1")}</span>
             <span className="mt-1 block italic text-[color:var(--carbone)]">
-              {NODI[3].titolo[1]}
+              {t("home.filiera.nodo4Titolo2")}
             </span>
           </h3>
           <p className="mt-8 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-            {NODI[3].testo}
+            {t("home.filiera.nodo4Testo")}
           </p>
 
           {/* Chiusura dell'atto */}
           <p className="mt-16 max-w-[30ch] font-display text-[clamp(1.2rem,2.4vw,1.8rem)] italic leading-[1.12] text-[color:var(--carbone)] md:mt-24">
-            Quattro mestieri, un solo percorso.
+            {t("home.filiera.chiusura")}
           </p>
         </article>
       </div>
@@ -473,7 +439,7 @@ export function LaFiliera() {
         <div className="mx-auto flex max-w-[1600px] items-center gap-3 px-5 py-6 md:px-10 md:py-8">
           <span aria-hidden className="h-px w-10 bg-[color:var(--oro-antico)]/70" />
           <p className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--bianco-calce)]/80 md:text-[10px]">
-            05 — LA TAVOLA
+            {t("home.filiera.occhiello05")}
           </p>
         </div>
       </div>
@@ -491,6 +457,7 @@ function NodoBlocco({
   lato: "left" | "right";
   statico: boolean;
 }) {
+  const { t } = useTranslation();
   const align = lato === "left" ? "items-start text-left" : "items-end text-right md:items-end";
   return (
     <article
@@ -504,7 +471,7 @@ function NodoBlocco({
           className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {nodo.occhiello}
+          {t(`home.filiera.nodo${nodo.i18nIndex}Occhiello`)}
         </p>
         <h3
           data-nodo-titolo
@@ -512,14 +479,14 @@ function NodoBlocco({
           className="mt-4 font-display text-[clamp(2rem,5.2vw,4rem)] leading-[1] text-[color:var(--carbone)]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {nodo.titolo[0]}
+          {t(`home.filiera.nodo${nodo.i18nIndex}Titolo`)}
         </h3>
         <p
           data-nodo-testo
           className="mt-6 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {nodo.testo}
+          {t(`home.filiera.nodo${nodo.i18nIndex}Testo`)}
         </p>
       </div>
     </article>

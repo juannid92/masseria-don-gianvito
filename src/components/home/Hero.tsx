@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import aerial from "@/assets/masseria-aerial.asset.json";
@@ -8,6 +9,7 @@ import { HeroPin3D } from "./HeroPin3D";
 
 /** Full-bleed photograph, overlaid title and direct links: no separate map/card. */
 export function Hero() {
+  const { t } = useTranslation();
   const root = useRef<HTMLElement>(null);
   const image = useRef<HTMLImageElement>(null);
   const titleRef = useRef<HTMLDivElement>(null);
@@ -165,7 +167,7 @@ export function Hero() {
       ref={root}
       className="fullscreen-hero"
       data-tone="dark"
-      aria-label="Esplora la Masseria Don Gianvito"
+      aria-label={t("home.hero.ariaLabel")}
     >
       <div className="fullscreen-hero-plane">
         {!missing && (
@@ -190,13 +192,13 @@ export function Hero() {
           </picture>
         )}
         <div className="fullscreen-hero-shade" aria-hidden="true" />
-        <nav className="fullscreen-hero-pins" aria-label="Esplora le quattro anime della masseria">
+        <nav className="fullscreen-hero-pins" aria-label={t("home.hero.pinsAriaLabel")}>
           {PIN_ANIME.map((pin) => (
             <Link
               key={pin.id}
               to={pin.to}
               className="fullscreen-hero-pin"
-              aria-label={`Entra nel capitolo ${pin.nome}`}
+              aria-label={t("home.hero.pinAriaLabel", { nome: pin.nome })}
               style={
                 {
                   "--pin-x": `${pin.d.x}%`,

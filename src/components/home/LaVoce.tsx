@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useTranslation } from "react-i18next";
 
 /**
  * ATTO 06 — LA VOCE.
@@ -28,22 +29,8 @@ import { useReducedMotion } from "@/hooks/useReducedMotion";
  * Reduced motion: tutto nella posizione finale, nessun trigger.
  */
 
-const FRASI_LUNGHE = [
-  "Il lavoro comincia presto. Gli animali vanno accuditi prima di ogni altra cosa e il latte va lavorato appena munto.",
-  "Le stagioni decidono cosa c’è in cucina. Si prepara ciò che il campo e la stalla offrono in quel momento.",
-  "Tutto resta dentro la stessa azienda: si alleva, si produce, si vende e si serve nello stesso luogo.",
-] as const;
-
-const NOTE_CORTE = [
-  "Prima dell’alba, nella stalla.",
-  "La brace si accende in anticipo.",
-  "Si cucina ciò che c’è.",
-  "Il ritmo lo dà la campagna.",
-  "Stessi campi, stesse persone.",
-  "Nessun intermediario.",
-] as const;
-
 export function LaVoce() {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -187,7 +174,7 @@ export function LaVoce() {
       data-act="la-voce"
       data-tone="light"
       ref={rootRef}
-      aria-label="La Voce"
+      aria-label={t("home.voce.ariaLabel")}
       className="relative isolate w-full overflow-hidden bg-[color:var(--bianco-calce)] text-[color:var(--carbone)] min-h-[160svh] md:min-h-[150dvh]"
     >
       <div aria-hidden className="grain pointer-events-none absolute inset-0 z-0 opacity-10" />
@@ -197,19 +184,19 @@ export function LaVoce() {
         <div className="col-span-12 mb-16 flex items-center gap-4 md:col-span-10 md:mb-24">
           <span data-filo aria-hidden className="block h-px w-16 bg-[color:var(--oro-antico)]/70" />
           <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carbone)]/70 md:text-[11px]">
-            06 — <span className="text-[color:var(--oro-antico-testo)]">LA VOCE</span>
+            {t("home.voce.eyebrow")}
           </p>
         </div>
 
         <h2 className="col-span-12 mb-20 font-display text-[clamp(2.6rem,7.4vw,6rem)] font-light leading-[0.94] text-[color:var(--carbone)] md:col-span-10 md:mb-28">
-          <span className="block">Qui non si</span>
-          <span className="ml-[4%] block">racconta.</span>
-          <span className="ml-[1%] block italic">Si lavora.</span>
+          <span className="block">{t("home.voce.titleLine1")}</span>
+          <span className="ml-[4%] block">{t("home.voce.titleLine2")}</span>
+          <span className="ml-[1%] block italic">{t("home.voce.titleLine3")}</span>
         </h2>
 
         {/* Colonna LENTA (frasi lunghe) — sinistra desktop */}
         <div data-col="lenta" className="col-span-12 flex flex-col gap-40 md:col-span-6 md:gap-56">
-          {FRASI_LUNGHE.map((frase, i) => (
+          {[1, 2, 3].map((i) => (
             <div key={i} className="flex flex-col gap-4">
               <span
                 data-filo
@@ -217,7 +204,7 @@ export function LaVoce() {
                 className="block h-px w-10 bg-[color:var(--oro-antico)]/60"
               />
               <p className="font-display text-[clamp(1.5rem,2.6vw,2.1rem)] leading-[1.25] text-[color:var(--carbone)]">
-                {frase}
+                {t(`home.voce.frase${i}`)}
               </p>
             </div>
           ))}
@@ -230,15 +217,15 @@ export function LaVoce() {
           data-col="veloce"
           className="col-span-12 mt-16 flex flex-col gap-24 md:col-span-5 md:col-start-8 md:mt-24 md:gap-40"
         >
-          {NOTE_CORTE.map((nota, i) => (
+          {[1, 2, 3, 4, 5, 6].map((i) => (
             <p
               key={i}
               className="text-[16px] leading-[1.5] text-[color:var(--carbone)]/75 md:text-[17px]"
               style={{
-                paddingLeft: i % 2 === 0 ? "0" : "12%",
+                paddingLeft: (i - 1) % 2 === 0 ? "0" : "12%",
               }}
             >
-              — {nota}
+              — {t(`home.voce.nota${i}`)}
             </p>
           ))}
         </div>
@@ -259,12 +246,12 @@ export function LaVoce() {
             />
           </div>
           <p className="font-display text-[clamp(1.6rem,3vw,2.4rem)] italic leading-[1.2] text-[color:var(--carbone)]">
-            Se vuoi vedere come si lavora, il posto giusto e' la tavola.
+            {t("home.voce.chiusura")}
           </p>
           <div className="mt-6 flex items-center gap-4">
             <span aria-hidden className="block h-px w-10 bg-[color:var(--oro-antico)]/70" />
             <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carbone)]/70 md:text-[11px]">
-              07 — PRENOTA
+              {t("home.voce.occhiello07")}
             </p>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Link } from "@tanstack/react-router";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useHomeSectionNav } from "@/lib/nav";
+import { useTranslation } from "react-i18next";
 
 /**
  * ATTO 05 — LA TAVOLA.
@@ -14,6 +15,7 @@ import { useHomeSectionNav } from "@/lib/nav";
  * Gerarchia: 1. Titolo dominante, 2. Frasi coordinate, 3. CTA.
  */
 export function LaTavola() {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
   const goToSection = useHomeSectionNav();
@@ -126,17 +128,17 @@ export function LaTavola() {
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 md:px-10 h-full flex flex-col justify-center">
         <Link to="/agriturismo" hash="menu" className="journey-text-link mb-8 inline-block">
-          Esplora il menù dell’agriturismo ↗
+          {t("home.tavola.menuLink")}
         </Link>
         {/* Composizione Tipografica Asimmetrica */}
         <div className="grid grid-cols-12 gap-x-6 gap-y-12 md:gap-x-10">
           {/* Titolo Protagonista */}
           <div className="col-span-12 md:col-span-9">
             <h2 className="font-display text-[clamp(2.6rem,8vw,7.2rem)] leading-[0.92] font-light">
-              <span className="block">La filiera</span>
-              <span className="ml-[8%] block">diventa</span>
+              <span className="block">{t("home.tavola.titleLine1")}</span>
+              <span className="ml-[8%] block">{t("home.tavola.titleLine2")}</span>
               <span className="ml-[4%] block italic text-[color:var(--oro-su-scuro)]">
-                un pasto.
+                {t("home.tavola.titleLine3")}
               </span>
             </h2>
           </div>
@@ -152,21 +154,21 @@ export function LaTavola() {
           {/* Frasi Secondarie Coordinate */}
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-12">
             <p className="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] italic leading-tight text-[color:var(--bianco-calce)]/90">
-              Si comincia <br className="hidden md:block" /> dalla tavola.
+              {t("home.tavola.phrase1")}
             </p>
           </div>
 
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-24">
             <p className="text-[17px] md:text-[18px] leading-relaxed text-[color:var(--bianco-calce)]/80 max-w-[28ch]">
-              Piatti che chiedono il tempo del fuoco e della brace.
+              {t("home.tavola.phrase2")}
             </p>
           </div>
 
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-6 md:text-right">
             <p className="font-display text-[clamp(1.8rem,3.2vw,2.4rem)] italic leading-none">
-              Finisce{" "}
+              {t("home.tavola.phrase3Before")}{" "}
               <span className="relative inline-block px-3 py-1 bg-[color:var(--carminio)] text-[color:var(--bianco-calce)]">
-                piano
+                {t("home.tavola.phrase3Word")}
               </span>
               .
             </p>
@@ -179,11 +181,10 @@ export function LaTavola() {
           >
             <div className="max-w-md">
               <p className="font-display text-[22px] md:text-[26px] leading-tight">
-                Il rito completo <br className="hidden md:block" />{" "}
-                <span className="italic">è nell'Agriturismo.</span>
+                {t("home.tavola.ritoTitle")}
               </p>
               <p className="mt-4 text-[15px] text-[color:var(--bianco-calce)]/60 max-w-[45ch]">
-                Disponibilità e menu variano con la stagione e il banco del giorno.
+                {t("home.tavola.ritoSubtitle")}
               </p>
             </div>
 
@@ -192,14 +193,14 @@ export function LaTavola() {
                 to="/agriturismo"
                 className="inline-flex min-h-[52px] items-center justify-center border border-[color:var(--oro-antico)] bg-[color:var(--oro-antico)] px-8 font-eyebrow text-[11px] tracking-[0.28em] text-[color:var(--carbone)] transition-colors hover:bg-[color:var(--bianco-calce)] hover:border-[color:var(--bianco-calce)]"
               >
-                SCOPRI L'AGRITURISMO →
+                {t("home.tavola.ctaAgriturismo")}
               </Link>
               <button
                 type="button"
                 onClick={() => goToSection("prenota")}
                 className="inline-flex min-h-[52px] items-center justify-center border border-[color:var(--bianco-calce)]/30 px-8 font-eyebrow text-[11px] tracking-[0.28em] text-[color:var(--bianco-calce)] transition-colors hover:border-[color:var(--oro-antico)] hover:text-[color:var(--oro-antico)]"
               >
-                PRENOTA UN TAVOLO
+                {t("home.tavola.ctaPrenota")}
               </button>
             </div>
           </div>

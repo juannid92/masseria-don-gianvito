@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import aerial from "@/assets/masseria-aerial.asset.json";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useTranslation } from "react-i18next";
 
 /** Foto autentica della masseria fornita dall'utente per la sezione 03 — Il Luogo. */
 const LUOGO_PHOTO = "/images/masseria-luogo.jpg";
@@ -25,31 +26,20 @@ const LUOGO_PHOTO = "/images/masseria-luogo.jpg";
  * e del cortile prima della pubblicazione.
  */
 
+type AnnotazioneId = "altopiano" | "campagna" | "cortile";
+
 type Annotazione = {
-  id: "altopiano" | "campagna" | "cortile";
-  occhiello: string;
-  testo: string;
+  id: AnnotazioneId;
 };
 
 const ANNOTAZIONI: Annotazione[] = [
-  {
-    id: "altopiano",
-    occhiello: "L'ALTOPIANO",
-    testo: "Murgia dei trulli, terra rossa e pietra affiorante.",
-  },
-  {
-    id: "campagna",
-    occhiello: "LA CAMPAGNA",
-    testo: "Campi di foraggio, grano tenero, ortaggi e frutta.",
-  },
-  {
-    id: "cortile",
-    occhiello: "IL CORTILE",
-    testo: "Il centro della masseria: da qui si passa per entrare in tutto il resto.",
-  },
+  { id: "altopiano" },
+  { id: "campagna" },
+  { id: "cortile" },
 ];
 
 export function IlLuogo() {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -302,7 +292,7 @@ export function IlLuogo() {
       data-act="luogo"
       data-tone="light"
       ref={rootRef}
-      aria-label="Il Luogo"
+      aria-label={t("home.luogo.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--bianco-calce)] [@media(min-width:900px)]:min-h-[170dvh]"
     >
       {/* Stage sticky (CSS nativo, NON GSAP pin) */}
@@ -434,19 +424,19 @@ export function IlLuogo() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/75 md:text-[11px]"
             style={{ opacity: vis }}
           >
-            03 — IL LUOGO
+            {t("home.luogo.eyebrow")}
           </p>
 
           {/* Titolo, tre righe, reveal per riga da dietro una maschera */}
           <h2 className="mt-6 font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.96] text-[color:var(--bianco-calce)] md:mt-10 [@media(max-height:520px)]:mt-3 [@media(max-height:520px)]:text-[clamp(1.8rem,4.4vw,2.6rem)]">
             <span className="block overflow-hidden">
               <span data-riga className="block" style={{ opacity: vis }}>
-                Fuori Noci,
+                {t("home.luogo.titleLine1")}
               </span>
             </span>
             <span className="ml-[3%] block overflow-hidden md:ml-[7%]">
               <span data-riga className="block" style={{ opacity: vis }}>
-                dove la strada
+                {t("home.luogo.titleLine2")}
               </span>
             </span>
             <span className="ml-[1%] block overflow-hidden md:ml-[3%]">
@@ -455,7 +445,7 @@ export function IlLuogo() {
                 className="block italic text-[color:var(--oro-su-scuro)]"
                 style={{ opacity: vis }}
               >
-                smette di correre.
+                {t("home.luogo.titleLine3")}
               </span>
             </span>
           </h2>
@@ -465,8 +455,7 @@ export function IlLuogo() {
             className="mt-8 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/85 md:mt-10 md:text-[17px]"
             style={{ opacity: vis }}
           >
-            La masseria si trova lungo la provinciale per Mottola, tra campi coltivati e muretti a
-            secco. Intorno non c'è altro: solo terra, alberi e animali.
+            {t("home.luogo.testo")}
           </p>
 
           {/* Le tre annotazioni — una alla volta su desktop, tutte in verticale su mobile */}
@@ -485,10 +474,10 @@ export function IlLuogo() {
                   }}
                 >
                   <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/85">
-                    {a.occhiello}
+                    {t(`home.luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Occhiello`)}
                   </p>
                   <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/90 md:text-[17px]">
-                    {a.testo}
+                    {t(`home.luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Testo`)}
                   </p>
                 </article>
               ))}
@@ -502,7 +491,7 @@ export function IlLuogo() {
               className="text-[16px] leading-relaxed tracking-[0.04em] text-[color:var(--bianco-calce)]/85 md:text-[15px]"
               style={{ opacity: vis }}
             >
-              Noci (BA), sulla provinciale per Mottola.
+              {t("home.luogo.chiusura")}
             </p>
           </div>
         </div>
@@ -555,7 +544,7 @@ export function IlLuogo() {
               className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--bianco-calce)]/85 md:text-[10px]"
               style={{ opacity: vis }}
             >
-              04 — LA FILIERA
+              {t("home.luogo.occhiello04")}
             </p>
           </div>
         </div>
