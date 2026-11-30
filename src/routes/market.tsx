@@ -461,7 +461,11 @@ function MarketItem({
       <div className="market-item-image">
         <img
           src={activeImage}
-          alt={fullLabel}
+          alt={
+            activeImage.includes("placeholder")
+              ? `Foto prodotto - ${product.categoria === "carne" ? "carne" : product.categoria}`
+              : activeDesc
+          }
           loading="lazy"
           decoding="async"
           width={400}
