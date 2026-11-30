@@ -1,93 +1,214 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.masseriadongianvito.it/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/allevamento</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/allevamento"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/allevamento"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/caseificio</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/caseificio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/caseificio"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/macelleria</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/macelleria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/macelleria"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/agriturismo</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/agriturismo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/agriturismo"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/market</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/market"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/market"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/market"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/market"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/market"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/market"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/market"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/market"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/eventi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/eventi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/eventi"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/eventi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/eventi"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/eventi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/eventi"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/eventi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/eventi"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/prodotti</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/prodotti"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/prodotti"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/chi-siamo</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/chi-siamo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/chi-siamo"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/dove-siamo</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/dove-siamo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/dove-siamo"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/contatti</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/contatti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/contatti"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/contatti"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/contatti"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/contatti"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/contatti"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/contatti"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/contatti"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/faq</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/faq"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/recensioni</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/recensioni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/recensioni"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/legali/privacy</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/legali/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/legali/privacy"/>
   </url>
   <url>
     <loc>https://www.masseriadongianvito.it/legali/cookie</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.masseriadongianvito.it/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.masseriadongianvito.it/en/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.masseriadongianvito.it/fr/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.masseriadongianvito.it/de/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.masseriadongianvito.it/es/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.masseriadongianvito.it/ru/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.masseriadongianvito.it/zh/legali/cookie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.masseriadongianvito.it/legali/cookie"/>
   </url>
 </urlset>

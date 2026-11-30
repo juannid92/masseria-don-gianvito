@@ -455,7 +455,9 @@ export function LaStoria() {
                   </p>
                   <h3 className="mt-5 font-display text-[clamp(1.9rem,4.4vw,3.6rem)] leading-[1] text-[color:var(--bianco-calce)] [@media(max-height:520px)]:text-[clamp(1.5rem,3.4vw,2.1rem)]">
                     <span className="block">{t(`home.storia.momento${m.i18nIndex}Titolo1`)}</span>
-                    <span className="ml-[3%] block">{t(`home.storia.momento${m.i18nIndex}Titolo2`)}</span>
+                    <span className="ml-[3%] block">
+                      {t(`home.storia.momento${m.i18nIndex}Titolo2`)}
+                    </span>
                   </h3>
                   <p className="mt-6 max-w-[42ch] text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/80 md:text-[17px]">
                     {t(`home.storia.momento${m.i18nIndex}Testo`)}

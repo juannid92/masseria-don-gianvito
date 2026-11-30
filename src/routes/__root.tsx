@@ -11,7 +11,7 @@ import {
 import { I18nextProvider } from "react-i18next";
 
 import { AnimationShell } from "@/components/site/AnimationShell";
-import { initI18n, DEFAULT_LOCALE } from "@/lib/i18n";
+import { initI18n, DEFAULT_LOCALE, isValidLocale, type Locale } from "@/lib/i18n";
 
 import appCss from "../styles.css?url";
 import fontsCss from "../fonts.css?url";
@@ -22,6 +22,7 @@ import { CookieBanner } from "@/components/site/CookieBanner";
 import { StickyContactBar } from "@/components/site/StickyContactBar";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
 import { MASSERIA } from "@/data/masseria";
+import { getHreflangTags } from "@/lib/i18n-seo";
 
 function NotFoundComponent() {
   return (
@@ -99,33 +100,53 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: SITE_CONFIG.title },
-      { name: "description", content: SITE_CONFIG.description },
-      { name: "author", content: SITE_CONFIG.name },
-      { name: "theme-color", content: SITE_CONFIG.themeColor },
-      { property: "og:locale", content: "it_IT" },
-      { property: "og:site_name", content: SITE_CONFIG.name },
-      { property: "og:title", content: SITE_CONFIG.title },
-      { name: "twitter:title", content: SITE_CONFIG.title },
-      { property: "og:description", content: SITE_CONFIG.description },
-      { name: "twitter:description", content: SITE_CONFIG.description },
-      { name: "twitter:card", content: SITE_CONFIG.twitterCard },
-      { property: "og:type", content: "website" },
-      { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
-      { name: "twitter:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
-    ],
-    links: [
-      { rel: "stylesheet", href: appCss },
-      { rel: "stylesheet", href: fontsCss },
-      { rel: "icon", type: "image/svg+xml", href: "/favicon-masseria.svg" },
-      { rel: "apple-touch-icon", href: "/favicon-masseria.svg" },
-      { rel: "manifest", href: "/site.webmanifest" },
-    ],
-  }),
+  head: (ctx) => {
+    // Determina il path corrente e il locale dal match del router
+    const pathname = ctx?.match?.pathname ?? "/";
+    const localeParam = (ctx?.params as Record<string, string> | undefined)?.locale;
+    const currentLocale = (localeParam && isValidLocale(localeParam) ? localeParam : DEFAULT_LOCALE) as Locale;
+
+    // Rimuovi il prefisso locale dal path per ottenere il canonical path
+    let canonicalPath = pathname;
+    if (localeParam && pathname.startsWith(`/${localeParam}`)) {
+      canonicalPath = pathname.slice(localeParam.length + 1) || "/";
+    }
+
+    const hreflangTags = getHreflangTags(canonicalPath, currentLocale);
+
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title: SITE_CONFIG.title },
+        { name: "description", content: SITE_CONFIG.description },
+        { name: "author", content: SITE_CONFIG.name },
+        { name: "theme-color", content: SITE_CONFIG.themeColor },
+        { property: "og:locale", content: "it_IT" },
+        { property: "og:site_name", content: SITE_CONFIG.name },
+        { property: "og:title", content: SITE_CONFIG.title },
+        { name: "twitter:title", content: SITE_CONFIG.title },
+        { property: "og:description", content: SITE_CONFIG.description },
+        { name: "twitter:description", content: SITE_CONFIG.description },
+        { name: "twitter:card", content: SITE_CONFIG.twitterCard },
+        { property: "og:type", content: "website" },
+        { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
+        { name: "twitter:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
+      ],
+      links: [
+        { rel: "stylesheet", href: appCss },
+        { rel: "stylesheet", href: fontsCss },
+        { rel: "icon", type: "image/svg+xml", href: "/favicon-masseria.svg" },
+        { rel: "apple-touch-icon", href: "/favicon-masseria.svg" },
+        { rel: "manifest", href: "/site.webmanifest" },
+        ...hreflangTags.map((tag) => ({
+          rel: tag.rel,
+          hrefLang: tag.hreflang,
+          href: tag.href,
+        })),
+      ],
+    };
+  },
   headers: () => ({
     "Cache-Control": "public, max-age=0, must-revalidate",
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",

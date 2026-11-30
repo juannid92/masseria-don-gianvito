@@ -298,9 +298,7 @@ export function Prenota() {
                     className="inline-flex min-h-[44px] items-center text-[16px] text-[color:var(--bianco-calce)]/80 underline decoration-[color:var(--oro-antico)] underline-offset-4 transition-colors hover:text-[color:var(--bianco-calce)]"
                     aria-expanded={formAperto}
                   >
-                    {formAperto
-                      ? t("home.prenota.formClose")
-                      : t("home.prenota.whatsappCta")}
+                    {formAperto ? t("home.prenota.formClose") : t("home.prenota.whatsappCta")}
                   </button>
                 </li>
               </ul>

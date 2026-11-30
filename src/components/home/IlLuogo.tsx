@@ -32,11 +32,7 @@ type Annotazione = {
   id: AnnotazioneId;
 };
 
-const ANNOTAZIONI: Annotazione[] = [
-  { id: "altopiano" },
-  { id: "campagna" },
-  { id: "cortile" },
-];
+const ANNOTAZIONI: Annotazione[] = [{ id: "altopiano" }, { id: "campagna" }, { id: "cortile" }];
 
 export function IlLuogo() {
   const { t } = useTranslation();
