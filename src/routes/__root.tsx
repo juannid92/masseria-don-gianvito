@@ -7,9 +7,12 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { I18nextProvider } from "react-i18next";
+import { useEffect, useState, type ReactNode } from "react";
 
 import { AnimationShell } from "@/components/site/AnimationShell";
+import { initI18n, DEFAULT_LOCALE } from "@/lib/i18n";
+import type { i18n as I18nInstance } from "i18next";
 
 import appCss from "../styles.css?url";
 import fontsCss from "../fonts.css?url";
@@ -214,6 +217,18 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function RootI18nWrapper({ children }: { children: ReactNode }) {
+  const [i18n, setI18n] = useState<I18nInstance | null>(null);
+
+  useEffect(() => {
+    initI18n(DEFAULT_LOCALE).then(setI18n);
+  }, []);
+
+  if (!i18n) return null;
+
+  return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>;
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
@@ -223,7 +238,9 @@ function RootComponent() {
         <Header />
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <main id="main-content" className="relative">
-          <Outlet />
+          <RootI18nWrapper>
+            <Outlet />
+          </RootI18nWrapper>
         </main>
         <Footer />
         <CookieBanner />
