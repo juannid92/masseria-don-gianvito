@@ -437,7 +437,7 @@ export const PRODOTTI_MARKET: ProdottoMarket[] = [
     descrizione: "Sacca di mozzarella ripiena di stracciatella e panna fresca.",
     prezzo: 12,
     consegna: true,
-    immagine: "/images/market/formaggi-placeholder.jpg",
+    immagine: "/images/market/burrata.webp",
   },
   {
     id: "ricotta-fresca",
@@ -527,7 +527,7 @@ export const PRODOTTI_MARKET: ProdottoMarket[] = [
     descrizione: "Stracciatella di mozzarella fresca, cremosa e filante.",
     prezzo: 11,
     consegna: true,
-    immagine: "/images/market/formaggi-placeholder.jpg",
+    immagine: "/images/market/stracciatella.webp",
   },
 
   // ── SALUMI ─────────────────────────────────────────────────────────────
