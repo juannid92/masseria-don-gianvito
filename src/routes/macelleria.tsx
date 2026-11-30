@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Macelleria } from "@/components/journey/Macelleria";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
+import { Breadcrumb } from "@/components/site/Breadcrumb";
 
 export const Route = createFileRoute("/macelleria")({
   head: () => ({
@@ -49,6 +50,7 @@ function MacelleriaPage() {
           }),
         }}
       />
+      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Macelleria" }]} />
       <Macelleria />
     </>
   );

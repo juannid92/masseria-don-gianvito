@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Caseificio } from "@/components/journey/Caseificio";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
+import { Breadcrumb } from "@/components/site/Breadcrumb";
 
 export const Route = createFileRoute("/caseificio")({
   head: () => ({
@@ -52,6 +53,7 @@ function CaseificioPage() {
           }),
         }}
       />
+      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Caseificio" }]} />
       <Caseificio />
     </>
   );

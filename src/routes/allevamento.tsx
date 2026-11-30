@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Allevamento } from "@/components/journey/Allevamento";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
+import { Breadcrumb } from "@/components/site/Breadcrumb";
 
 export const Route = createFileRoute("/allevamento")({
   head: () => ({
@@ -51,6 +52,7 @@ function AllevamentoPage() {
           }),
         }}
       />
+      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Allevamento" }]} />
       <Allevamento />
     </>
   );

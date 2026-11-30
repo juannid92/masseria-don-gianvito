@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AnimaPagina } from "@/components/anime/AnimaPagina";
 import { getAbsoluteUrl } from "@/config/site";
+import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { AgriturismoCinema } from "@/components/agriturismo/AgriturismoCinema";
 import { AgriturismoStoriaNuova } from "@/components/agriturismo/AgriturismoNuovaVeste";
 import { AgriLaTavola } from "@/components/agriturismo/AgriLaTavola";
@@ -71,6 +72,7 @@ function AgriturismoPage() {
           }),
         }}
       />
+      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Agriturismo" }]} />
       <AnimaPagina>
         <AgriturismoCinema />
         <div id="next-section" className="agri-page">
