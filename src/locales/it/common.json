@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "explore": "Esplora",
+    "storia": "La Storia",
+    "luogo": "Il Luogo",
+    "filiera": "La Filiera",
+    "tavola": "La Tavola",
+    "market": "Market",
+    "eventi": "Appuntamenti & Menù",
+    "chiSiamo": "Chi Siamo",
+    "contatti": "Contatti"
+  },
+  "footer": {
+    "contatti": "Contatti",
+    "legal": {
+      "privacy": "Privacy Policy",
+      "cookie": "Cookie Policy"
+    },
+    "copyright": "Società agricola semplice"
+  },
+  "cta": {
+    "prenota": "Prenota",
+    "ordina": "Ordina",
+    "scriviWhatsapp": "WhatsApp",
+    "chiama": "Chiama"
+  },
+  "error": {
+    "notFound": {
+      "title": "Pagina non trovata",
+      "message": "La pagina che cerchi non esiste o è stata spostata.",
+      "cta": "Torna alla home"
+    },
+    "generic": {
+      "title": "Qualcosa è andato storto",
+      "message": "Si è verificato un errore. Prova a ricaricare la pagina.",
+      "cta": "Riprova"
+    }
+  },
+  "cookie": {
+    "banner": {
+      "message": "Questo sito usa solo strumenti tecnici necessari al funzionamento. Con il tuo consenso carica anche contenuti di terze parti (la mappa di Google Maps), che possono ricevere il tuo indirizzo IP e impostare cookie.",
+      "accept": "Accetta",
+      "preferences": "Preferenze cookie"
+    }
+  },
+  "reviewBadge": {
+    "reviews": "recensioni"
+  }
+}
