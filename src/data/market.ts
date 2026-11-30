@@ -264,7 +264,7 @@ export const PRODOTTI_MARKET: ProdottoMarket[] = [
     descrizione: "Il taglio più tenero, ideale per cotture rapide alla brace.",
     prezzo: 30,
     consegna: true,
-    immagine: "/images/market/carne-placeholder.jpg",
+    immagine: "/images/market/filetto.webp",
   },
   {
     id: "salsiccia-maiale-nero",
