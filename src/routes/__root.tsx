@@ -8,11 +8,9 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { I18nextProvider } from "react-i18next";
-import { useEffect, useState, type ReactNode } from "react";
 
 import { AnimationShell } from "@/components/site/AnimationShell";
 import { initI18n, DEFAULT_LOCALE } from "@/lib/i18n";
-import type { i18n as I18nInstance } from "i18next";
 
 import appCss from "../styles.css?url";
 import fontsCss from "../fonts.css?url";
@@ -217,35 +215,27 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
-function RootI18nWrapper({ children }: { children: ReactNode }) {
-  const [i18n, setI18n] = useState<I18nInstance | null>(null);
-
-  useEffect(() => {
-    initI18n(DEFAULT_LOCALE).then(setI18n);
-  }, []);
-
-  if (!i18n) return null;
-
-  return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>;
-}
+// Singleton i18n for unprefixed routes (always DEFAULT_LOCALE).
+// Initialized at module scope so SSR renders full content without useEffect.
+const defaultI18n = await initI18n(DEFAULT_LOCALE);
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
-      <AnimationShell>
-        <Header />
-        {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-        <main id="main-content" className="relative">
-          <RootI18nWrapper>
+      <I18nextProvider i18n={defaultI18n}>
+        <AnimationShell>
+          <Header />
+          {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+          <main id="main-content" className="relative">
             <Outlet />
-          </RootI18nWrapper>
-        </main>
-        <Footer />
-        <CookieBanner />
-        <StickyContactBar />
-      </AnimationShell>
+          </main>
+          <Footer />
+          <CookieBanner />
+          <StickyContactBar />
+        </AnimationShell>
+      </I18nextProvider>
     </QueryClientProvider>
   );
 }
