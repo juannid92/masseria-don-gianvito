@@ -3,6 +3,7 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { ANIME, HEADER_SEZIONI, MASSERIA } from "@/data/masseria";
 import { useHomeSectionNav } from "@/lib/nav";
 import { cn } from "@/lib/utils";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 
 /**
  * HEADER globale.
@@ -167,7 +168,8 @@ export function Header() {
   const bgScrolled = isLight
     ? "bg-[color:var(--bianco-calce)]/90 backdrop-blur-md"
     : "bg-[color:var(--biscotto-scuro)]/90 backdrop-blur-md";
-  const desktopItemCls = "font-eyebrow text-[10px] tracking-[0.2em] transition-colors whitespace-nowrap";
+  const desktopItemCls =
+    "font-eyebrow text-[10px] tracking-[0.2em] transition-colors whitespace-nowrap";
 
   return (
     <header
@@ -212,7 +214,10 @@ export function Header() {
         </Link>
 
         {/* Desktop */}
-        <nav className="hidden items-center gap-5 xl:gap-6 lg:flex" aria-label="Navigazione principale">
+        <nav
+          className="hidden items-center gap-5 xl:gap-6 lg:flex"
+          aria-label="Navigazione principale"
+        >
           {HEADER_SEZIONI.map((s) => (
             <button
               key={s.id}
@@ -312,6 +317,7 @@ export function Header() {
             )}
           </div>
 
+          <LanguageSwitcher />
           <button
             type="button"
             onClick={() => goToSection("prenota")}
@@ -433,6 +439,7 @@ export function Header() {
                 FAQ
               </Link>
             </div>
+            <LanguageSwitcher className="mt-4" />
             <button
               type="button"
               onClick={() => goToSection("prenota")}
