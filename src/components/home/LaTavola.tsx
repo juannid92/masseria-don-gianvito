@@ -15,7 +15,7 @@ import { useTranslation } from "react-i18next";
  * Gerarchia: 1. Titolo dominante, 2. Frasi coordinate, 3. CTA.
  */
 export function LaTavola() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
   const goToSection = useHomeSectionNav();
@@ -128,17 +128,17 @@ export function LaTavola() {
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 md:px-10 h-full flex flex-col justify-center">
         <Link to="/agriturismo" hash="menu" className="journey-text-link mb-8 inline-block">
-          {t("home.tavola.menuLink")}
+          {t("tavola.menuLink")}
         </Link>
         {/* Composizione Tipografica Asimmetrica */}
         <div className="grid grid-cols-12 gap-x-6 gap-y-12 md:gap-x-10">
           {/* Titolo Protagonista */}
           <div className="col-span-12 md:col-span-9">
             <h2 className="font-display text-[clamp(2.6rem,8vw,7.2rem)] leading-[0.92] font-light">
-              <span className="block">{t("home.tavola.titleLine1")}</span>
-              <span className="ml-[8%] block">{t("home.tavola.titleLine2")}</span>
+              <span className="block">{t("tavola.titleLine1")}</span>
+              <span className="ml-[8%] block">{t("tavola.titleLine2")}</span>
               <span className="ml-[4%] block italic text-[color:var(--oro-su-scuro)]">
-                {t("home.tavola.titleLine3")}
+                {t("tavola.titleLine3")}
               </span>
             </h2>
           </div>
@@ -154,21 +154,21 @@ export function LaTavola() {
           {/* Frasi Secondarie Coordinate */}
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-12">
             <p className="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] italic leading-tight text-[color:var(--bianco-calce)]/90">
-              {t("home.tavola.phrase1")}
+              {t("tavola.phrase1")}
             </p>
           </div>
 
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-24">
             <p className="text-[17px] md:text-[18px] leading-relaxed text-[color:var(--bianco-calce)]/80 max-w-[28ch]">
-              {t("home.tavola.phrase2")}
+              {t("tavola.phrase2")}
             </p>
           </div>
 
           <div data-tavola-anim className="col-span-12 md:col-span-4 md:mt-6 md:text-right">
             <p className="font-display text-[clamp(1.8rem,3.2vw,2.4rem)] italic leading-none">
-              {t("home.tavola.phrase3Before")}{" "}
+              {t("tavola.phrase3Before")}{" "}
               <span className="relative inline-block px-3 py-1 bg-[color:var(--carminio)] text-[color:var(--bianco-calce)]">
-                {t("home.tavola.phrase3Word")}
+                {t("tavola.phrase3Word")}
               </span>
               .
             </p>
@@ -181,10 +181,10 @@ export function LaTavola() {
           >
             <div className="max-w-md">
               <p className="font-display text-[22px] md:text-[26px] leading-tight">
-                {t("home.tavola.ritoTitle")}
+                {t("tavola.ritoTitle")}
               </p>
               <p className="mt-4 text-[15px] text-[color:var(--bianco-calce)]/60 max-w-[45ch]">
-                {t("home.tavola.ritoSubtitle")}
+                {t("tavola.ritoSubtitle")}
               </p>
             </div>
 
@@ -193,14 +193,14 @@ export function LaTavola() {
                 to="/agriturismo"
                 className="inline-flex min-h-[52px] items-center justify-center border border-[color:var(--oro-antico)] bg-[color:var(--oro-antico)] px-8 font-eyebrow text-[11px] tracking-[0.28em] text-[color:var(--carbone)] transition-colors hover:bg-[color:var(--bianco-calce)] hover:border-[color:var(--bianco-calce)]"
               >
-                {t("home.tavola.ctaAgriturismo")}
+                {t("tavola.ctaAgriturismo")}
               </Link>
               <button
                 type="button"
                 onClick={() => goToSection("prenota")}
                 className="inline-flex min-h-[52px] items-center justify-center border border-[color:var(--bianco-calce)]/30 px-8 font-eyebrow text-[11px] tracking-[0.28em] text-[color:var(--bianco-calce)] transition-colors hover:border-[color:var(--oro-antico)] hover:text-[color:var(--oro-antico)]"
               >
-                {t("home.tavola.ctaPrenota")}
+                {t("tavola.ctaPrenota")}
               </button>
             </div>
           </div>

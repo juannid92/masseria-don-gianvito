@@ -35,7 +35,7 @@ type Annotazione = {
 const ANNOTAZIONI: Annotazione[] = [{ id: "altopiano" }, { id: "campagna" }, { id: "cortile" }];
 
 export function IlLuogo() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -288,7 +288,7 @@ export function IlLuogo() {
       data-act="luogo"
       data-tone="light"
       ref={rootRef}
-      aria-label={t("home.luogo.ariaLabel")}
+      aria-label={t("luogo.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--bianco-calce)] [@media(min-width:900px)]:min-h-[170dvh]"
     >
       {/* Stage sticky (CSS nativo, NON GSAP pin) */}
@@ -420,19 +420,19 @@ export function IlLuogo() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/75 md:text-[11px]"
             style={{ opacity: vis }}
           >
-            {t("home.luogo.eyebrow")}
+            {t("luogo.eyebrow")}
           </p>
 
           {/* Titolo, tre righe, reveal per riga da dietro una maschera */}
           <h2 className="mt-6 font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.96] text-[color:var(--bianco-calce)] md:mt-10 [@media(max-height:520px)]:mt-3 [@media(max-height:520px)]:text-[clamp(1.8rem,4.4vw,2.6rem)]">
             <span className="block overflow-hidden">
               <span data-riga className="block" style={{ opacity: vis }}>
-                {t("home.luogo.titleLine1")}
+                {t("luogo.titleLine1")}
               </span>
             </span>
             <span className="ml-[3%] block overflow-hidden md:ml-[7%]">
               <span data-riga className="block" style={{ opacity: vis }}>
-                {t("home.luogo.titleLine2")}
+                {t("luogo.titleLine2")}
               </span>
             </span>
             <span className="ml-[1%] block overflow-hidden md:ml-[3%]">
@@ -441,7 +441,7 @@ export function IlLuogo() {
                 className="block italic text-[color:var(--oro-su-scuro)]"
                 style={{ opacity: vis }}
               >
-                {t("home.luogo.titleLine3")}
+                {t("luogo.titleLine3")}
               </span>
             </span>
           </h2>
@@ -451,7 +451,7 @@ export function IlLuogo() {
             className="mt-8 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/85 md:mt-10 md:text-[17px]"
             style={{ opacity: vis }}
           >
-            {t("home.luogo.testo")}
+            {t("luogo.testo")}
           </p>
 
           {/* Le tre annotazioni — una alla volta su desktop, tutte in verticale su mobile */}
@@ -470,10 +470,10 @@ export function IlLuogo() {
                   }}
                 >
                   <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/85">
-                    {t(`home.luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Occhiello`)}
+                    {t(`luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Occhiello`)}
                   </p>
                   <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/90 md:text-[17px]">
-                    {t(`home.luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Testo`)}
+                    {t(`luogo.annot${a.id.charAt(0).toUpperCase() + a.id.slice(1)}Testo`)}
                   </p>
                 </article>
               ))}
@@ -487,7 +487,7 @@ export function IlLuogo() {
               className="text-[16px] leading-relaxed tracking-[0.04em] text-[color:var(--bianco-calce)]/85 md:text-[15px]"
               style={{ opacity: vis }}
             >
-              {t("home.luogo.chiusura")}
+              {t("luogo.chiusura")}
             </p>
           </div>
         </div>
@@ -540,7 +540,7 @@ export function IlLuogo() {
               className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--bianco-calce)]/85 md:text-[10px]"
               style={{ opacity: vis }}
             >
-              {t("home.luogo.occhiello04")}
+              {t("luogo.occhiello04")}
             </p>
           </div>
         </div>

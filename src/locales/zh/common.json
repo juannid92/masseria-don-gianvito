@@ -1,49 +1,181 @@
 {
   "nav": {
     "explore": "探索",
-    "storia": "我们的故事",
+    "storia": "历史",
     "luogo": "地点",
-    "filiera": "供应链",
+    "filiera": "产业链",
     "tavola": "餐桌",
-    "market": "市场",
-    "eventi": "活动与菜单",
+    "products": "农庄产品",
+    "market": "市集",
+    "eventi": "节庆与菜单",
+    "laMasseria": "农庄",
     "chiSiamo": "关于我们",
-    "contatti": "联系方式"
+    "doveSiamo": "位置路线",
+    "contatti": "联系我们",
+    "faq": "常见问题",
+    "recensioni": "顾客评价",
+    "close": "关闭",
+    "menu": "菜单",
+    "mainNavAria": "主导航",
+    "mobileNavAria": "移动菜单",
+    "drawerAria": "农庄导航",
+    "homeAria": "Masseria Don Gianvito"
+  },
+  "header": {
+    "placeKicker": "Noci · 普利亚"
+  },
+  "anime": {
+    "allevamento": {
+      "nome": "畜牧养殖",
+      "claim": "土地与牧群"
+    },
+    "caseificio": {
+      "nome": "乳酪工坊",
+      "claim": "鲜奶变成手工奶酪"
+    },
+    "macelleria": {
+      "nome": "鲜肉铺",
+      "claim": "柜台现选肉品"
+    },
+    "agriturismo": {
+      "nome": "农庄餐厅",
+      "claim": "厨房、餐桌与炭火"
+    }
+  },
+  "atti": {
+    "manifesto": "宣言",
+    "storia": "历史",
+    "luogo": "地点",
+    "filiera": "产业链",
+    "tavola": "餐桌",
+    "laVoce": "声音",
+    "prenota": "预订"
+  },
+  "orari": {
+    "lunedi": "周一",
+    "martedi": "周二",
+    "mercoledi": "周三",
+    "giovedi": "周四",
+    "venerdi": "周五",
+    "sabato": "周六",
+    "domenica": "周日及节假日",
+    "chiuso": "休息",
+    "cena": "晚餐",
+    "pranzo": "午餐"
   },
   "footer": {
-    "contatti": "联系方式",
+    "sopratitolo": "鲜肉铺 · 乳酪工坊 · 农庄餐厅 · 畜牧养殖",
+    "claimLine1": "从土地",
+    "claimLine2": "到餐桌。",
+    "description": "Masseria Don Gianvito — 位于Noci通往Mottola公路旁的十六世纪古农庄。集养殖、乳酪工坊、鲜肉铺与农庄餐厅于同一产业链。",
+    "exploreAria": "探索",
+    "exploreTitle": "探索",
+    "fourSoulsAria": "四大匠心",
+    "fourSoulsTitle": "四大匠心",
+    "productsTitle": "农庄产品",
+    "productsSub": "自产风味",
+    "marketTitle": "市集",
+    "marketSub": "特色农产品",
+    "eventsTitle": "节庆与菜单",
+    "eventsSub": "节庆活动与周日午餐",
+    "visitTitle": "到访",
+    "openMaps": "在地图中打开",
+    "newTabSr": "（在新标签页中打开）",
+    "contatti": "联系我们",
     "legal": {
       "privacy": "隐私政策",
-      "cookie": "Cookie 政策"
+      "cookie": "Cookie 政策",
+      "preferences": "Cookie 偏好"
     },
-    "copyright": "简单农业公司"
+    "copyright": "简易农业合作公司"
   },
   "cta": {
     "prenota": "预订",
+    "prenotaCap": "预订",
     "ordina": "订购",
     "scriviWhatsapp": "WhatsApp",
     "chiama": "致电"
   },
+  "sticky": {
+    "ariaLabel": "快速联系",
+    "goMarket": "前往市集",
+    "bookWhatsapp": "通过 WhatsApp 预订",
+    "call": "致电 {{tel}}"
+  },
   "error": {
     "notFound": {
+      "pageTitle": "页面未找到 — Masseria Don Gianvito",
       "title": "页面未找到",
-      "message": "您查找的页面不存在或已被移动。",
+      "message": "您访问的页面不存在或已被移动。",
       "cta": "返回首页"
     },
     "generic": {
-      "title": "出了点问题",
-      "message": "发生错误。请重新加载页面。",
-      "cta": "再试一次"
+      "eyebrow": "意外错误",
+      "title": "页面未能正常加载",
+      "message": "加载过程中出现问题。您可以重试或返回农庄首页。",
+      "cta": "重试",
+      "home": "返回首页"
     }
   },
   "cookie": {
+    "title": "您的隐私",
+    "bodyBefore": "本网站仅使用运行所必需的技术工具。在您同意的情况下，还会加载第三方内容（Google 地图），第三方可能会获取您的 IP 地址并设置 Cookie。如果您不作选择，则不会加载任何第三方内容。您可随时在页面底部的“Cookie 偏好”中更改选择。更多信息请查阅",
+    "and": "以及",
+    "necessaryTitle": "必要",
+    "necessaryDesc": "记住您对此提示的选择。无法关闭且不追踪浏览行为。",
+    "alwaysActive": "始终启用",
+    "mapsTitle": "地图 (Google Maps)",
+    "mapsDesc": "显示农庄位置。Google 会获取您的 IP 地址并可能设置 Cookie。",
+    "reject": "拒绝",
+    "save": "保存选择",
+    "customize": "自定义",
+    "accept": "接受",
+    "closeWithoutSaving": "关闭且不保存",
     "banner": {
-      "message": "本网站仅使用运行所必需的技术工具。经您同意，它还会加载第三方内容（Google 地图），该内容可能会获取您的 IP 地址并设置 cookie。",
+      "message": "本网站仅使用运行所必需的技术工具。",
       "accept": "接受",
-      "preferences": "Cookie 设置"
+      "preferences": "Cookie 偏好"
     }
   },
+  "prenotaForm": {
+    "eyebrow": "预订餐桌",
+    "title": "填写预订表单",
+    "nameLabel": "姓名 *",
+    "namePlaceholder": "张三",
+    "phoneLabel": "电话 *",
+    "phonePlaceholder": "+39 333 123 4567",
+    "dateLabel": "日期 *",
+    "timeLabel": "时间 *",
+    "timePlaceholder": "请选择",
+    "guestsLabel": "人数 *",
+    "guestsPlaceholder": "人数",
+    "personSingular": "位",
+    "personPlural": "位",
+    "notesLabel": "备注（过敏、特殊场合等）",
+    "notesPlaceholder": "如有过敏史、特殊要求、庆祝活动...",
+    "submitBtn": "通过 WHATSAPP 预订",
+    "redirectHint": "将跳转至 WhatsApp 并自动填入消息内容。",
+    "privacyBefore": "所填信息仅保留在您的浏览器中，不会被网站保存：仅用于生成消息。如果您填写过敏或不耐受信息，即表示同意我们使用这些信息为您安全备餐。控制方：Masseria Don Gianvito。详见",
+    "waIntro": "您好，我想预订餐桌。",
+    "waDate": "日期",
+    "waTime": "时间",
+    "waGuests": "人数",
+    "waName": "姓名",
+    "waPhone": "电话",
+    "waNotes": "备注"
+  },
+  "breadcrumb": {
+    "home": "首页"
+  },
+  "legalLayout": {
+    "lastUpdate": "最后更新",
+    "backHome": "返回首页"
+  },
   "reviewBadge": {
-    "reviews": "条评价"
+    "reviews": "条评价",
+    "ariaLabel": "阅读 Google 上的 {{count}} 条评价"
+  },
+  "switcher": {
+    "ariaLabel": "语言"
   }
 }

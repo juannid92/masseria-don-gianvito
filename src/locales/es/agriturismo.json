@@ -1,1 +1,217 @@
-{}
+{
+  "meta": {
+    "title": "Agriturismo — Masseria Don Gianvito · Noci",
+    "description": "Las noches en la Masseria: un viaje entre campo, historia y sabores auténticos en las Murge de Noci.",
+    "ogTitle": "Agriturismo — Masseria Don Gianvito"
+  },
+  "breadcrumb": "Agriturismo",
+  "cinema": {
+    "ariaLabel": "Capítulo 04, Agriturismo",
+    "kickerPrefix": "04 · Agriturismo / {{label}}",
+    "scenes": [
+      {
+        "title": "La tarde comienza\nen el campo.",
+        "desc": "La mesa de la masseria.",
+        "label": "La llegada"
+      },
+      {
+        "title": "La luz cambia.\nEl ritmo se calma.",
+        "desc": "Hospitalidad en el corazón de la finca.",
+        "label": "El umbral"
+      },
+      {
+        "title": "Se entra\nal patio.",
+        "desc": "Un lugar de trabajo que recibe a sus huéspedes.",
+        "label": "El lugar"
+      },
+      {
+        "title": "Luego uno se sienta\na la mesa.",
+        "desc": "Cocina y brasas con los productos de la masseria.",
+        "label": "La mesa"
+      }
+    ]
+  },
+  "storia": {
+    "eyebrow": "DESDE EL SIGLO XVI",
+    "titleBefore": "La misma casa,",
+    "titleEm": "la misma tierra.",
+    "heroAlt": "Vista aérea de Masseria Don Gianvito en los campos de Noci",
+    "capitoli": [
+      {
+        "n": "I",
+        "t": "La casa",
+        "d": "Los mismos muros desde hace cinco siglos.",
+        "alt": "Vista aérea de Masseria Don Gianvito"
+      },
+      {
+        "n": "II",
+        "t": "Los campos",
+        "d": "La tierra que alimenta todo lo demás.",
+        "alt": "Campos cultivados alrededor de la masseria"
+      },
+      {
+        "n": "III",
+        "t": "Los animales",
+        "d": "Criados aquí, alimentados aquí.",
+        "alt": "Bovinos criados en la masseria"
+      },
+      {
+        "n": "IV",
+        "t": "El trabajo",
+        "d": "Cada día, antes de abrir la mesa.",
+        "alt": "Tractor trabajando en los campos de la masseria"
+      }
+    ],
+    "p1": "La masseria atraviesa los siglos conservando la relación entre casa, campos, animales y trabajo. Hoy el Agriturismo abre esta historia a los visitantes.",
+    "quote": "La mesa llega después de todo lo demás: ganadería, quesería, carnicería y cocina.",
+    "salaAlt": "Comedor panorámico del agriturismo Masseria Don Gianvito",
+    "convAlt": "Momentos de convivialidad en torno a la mesa"
+  },
+  "tavola": {
+    "eyebrow": "La sala · Una cena en cinco tiempos",
+    "titleLine1": "Aquí se come",
+    "titleLine2": "lo que nace aquí.",
+    "captionPrefix": "La mesa de la masseria",
+    "galleryEyebrow": "Nuestros platos",
+    "galleryTitle": "De la tierra a la mesa.",
+    "tempi": [
+      {
+        "n": "01",
+        "t": "Se prepara la mesa",
+        "d": "La mesa está lista a la llegada de los invitados.",
+        "caption": "La sala lista para acoger",
+        "alt": "Mesa preparada en el comedor de la masseria"
+      },
+      {
+        "n": "02",
+        "t": "Los entrantes",
+        "d": "Lácteos, embutidos y verduras: se llevan al centro para compartir.",
+        "caption": "Entrantes de la casa",
+        "alt": "Entrantes de la masseria servidos en la mesa"
+      },
+      {
+        "n": "03",
+        "t": "Los primeros",
+        "d": "Primeros platos de la cocina casera, servidos calientes.",
+        "caption": "Pasta de la casa",
+        "alt": "Platos tradicionales de Apulia"
+      },
+      {
+        "n": "04",
+        "t": "Los segundos",
+        "d": "La carne de nuestra carnicería cocinada a las brasas.",
+        "caption": "Carnes a la brasa",
+        "alt": "Carnes a la brasa de la masseria"
+      },
+      {
+        "n": "05",
+        "t": "El postre",
+        "d": "Se cierra con el postre de la casa.",
+        "caption": "Postre casero",
+        "alt": "Postre casero al final de la comida"
+      }
+    ],
+    "galleryAlts": [
+      "Carpaccio con lascas de queso en el patio",
+      "Orecchiette frescas con grelos",
+      "Pasta casera con salsa de la masseria",
+      "Chuleta de vaca sobre brasas vivas",
+      "Postre casero con crema y fruta fresca",
+      "Momentos compartidos en torno a la mesa"
+    ]
+  },
+  "carta": {
+    "eyebrow": "La carta",
+    "titleLine1": "Cada plato",
+    "titleLine2": "tiene un origen.",
+    "tabsAria": "Secciones del menú",
+    "foot": "Las propuestas de la cocina y los cortes del mostrador siguen el ritmo de las estaciones y la disponibilidad diaria.",
+    "origines": {
+      "allevamento": "Ganadería",
+      "caseificio": "Quesería",
+      "macelleria": "Carnicería",
+      "campi": "Los campos"
+    },
+    "sections": [
+      {
+        "id": "antipasti",
+        "title": "Para empezar",
+        "items": [
+          {
+            "nome": "Lácteos de la mañana",
+            "nota": "Mozzarella, nodini, primo sale y ricotta fresca de la quesería",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Embutidos de la casa",
+            "nota": "Selección curada en la carnicería de la masseria",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Focaccia, buñuelos y huerta",
+            "nota": "Harina de trigo blando propio y verduras de temporada",
+            "da": "campi"
+          }
+        ]
+      },
+      {
+        "id": "brace",
+        "title": "Cocina y brasas",
+        "items": [
+          {
+            "nome": "Primeros de cocina casera",
+            "nota": "Platos calientes de la tradición de la Murgia según temporada",
+            "da": "campi"
+          },
+          {
+            "nome": "Cortes elegidos en mostrador",
+            "nota": "Carnes propias a la brasa según disponibilidad del día",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Bombette y salchicha a la brasa",
+            "nota": "Especialidades cocinadas lentamente sobre las brasas",
+            "da": "allevamento"
+          }
+        ]
+      },
+      {
+        "id": "fine",
+        "title": "Para terminar",
+        "items": [
+          {
+            "nome": "Quesos curados",
+            "nota": "Afinados con paciencia en nuestra quesería",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Postre casero",
+            "nota": "Preparado en la cocina del agriturismo",
+            "da": "campi"
+          },
+          {
+            "nome": "Fruta de temporada",
+            "nota": "Recogida en los campos alrededor de la masseria",
+            "da": "campi"
+          }
+        ]
+      }
+    ]
+  },
+  "prenota": {
+    "eyebrow": "Reservar una mesa",
+    "titleLine1": "Una mesa",
+    "titleLine2": "en la masseria.",
+    "whatsappCta": "Escribir por WhatsApp",
+    "orCall": "o llama al {{tel}}",
+    "openWhenEyebrow": "Cuándo abrimos",
+    "openMaps": "Abrir en Maps ↗"
+  },
+  "fine": {
+    "eyebrow": "Fin del recorrido · 04 / 04",
+    "titleBefore": "Antes de la mesa",
+    "titleEm": "está el trabajo de la masseria.",
+    "navAria": "Las otras almas de la masseria",
+    "restart": "← Volver a empezar desde el mapa"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "homeMeta": {
+    "title": "Masseria Don Gianvito — Allevamento, caseificio, macelleria e agriturismo a Noci",
+    "description": "Masseria del Cinquecento a Noci (BA): allevamento proprio, caseificio artigianale, macelleria a vista e agriturismo della Murgia."
+  },
+  "prodotti": {
+    "metaTitle": "Prodotti del Caseificio, della Macelleria e dei Campi — Masseria Don Gianvito",
+    "metaDesc": "Mozzarelle, nodini, primo sale, ricotta, formaggi stagionati, tagli bovini aziendali Pezzata Rossa × Frisona, salumi, focaccia di grano tenero e ortaggi dei campi a Noci.",
+    "metaOgDesc": "Dal caseificio alla macelleria e ai campi: i prodotti autentici della filiera di Masseria Don Gianvito a Noci.",
+    "breadcrumb": "Prodotti",
+    "heroEyebrow": "La Filiera della Masseria",
+    "heroTitleBefore": "I Prodotti della",
+    "heroTitleEm": "Masseria.",
+    "heroDesc": "Dal latte lavorato ogni mattina nel caseificio alla carne del nostro allevamento di Pezzata Rossa e Frisona, fino al grano tenero e agli ortaggi dei campi intorno a Noci.",
+    "ctaEyebrow": "Acquista in Masseria o Ordina",
+    "ctaTitle": "Vieni a trovarci sulla provinciale per Mottola",
+    "ctaDesc": "La disponibilità dei formaggi e dei tagli varia ogni giorno in base alla lavorazione mattutina e al banco della macelleria. Contattaci per verificare le disponibilità o prenotare la tua spesa.",
+    "ctaWhatsapp": "Scrivici su WhatsApp",
+    "ctaCall": "Chiama {{tel}}",
+    "shortChain": "Filiera Corta · Noci",
+    "tabs": {
+      "caseificio": "01 · Caseificio",
+      "macelleria": "02 · Macelleria",
+      "campi": "03 · Campi e Forno"
+    },
+    "catHeaders": {
+      "caseificio": {
+        "label": "Il Caseificio in Masseria",
+        "desc": "Lavoriamo esclusivamente il latte munto nella nostra stalla: pasta filata a mano, ricotta calda e formaggi affinati in masseria."
+      },
+      "macelleria": {
+        "label": "La Macelleria e il Fornello",
+        "desc": "Carni dal nostro allevamento di bovini incrocio Pezzata Rossa e Frisona, preparazioni al banco e salumi della tradizione di Noci."
+      },
+      "campi": {
+        "label": "I Campi e il Forno (120 Ettari)",
+        "desc": "Dal grano tenero per la nostra focaccia agli ortaggi, alla frutta e ai foraggi coltivati nei terreni che circondano la masseria."
+      }
+    },
+    "items": [
+      {
+        "id": "mozzarella",
+        "nome": "Mozzarella e Nodini",
+        "descrizione": "Pasta filata a mano ogni mattina dal latte appena munto nella stalla della masseria, servita in acqua di governo tiepida.",
+        "provenienza": "Latte aziendale · 0 km",
+        "lavorazione": "Filatura mattutina a mano"
+      },
+      {
+        "id": "burrata-treccia",
+        "nome": "Burrata e Treccia",
+        "descrizione": "Sfoglia sottile di pasta filata con cuore cremoso di stracciatella e panna fresca, chiusa a mano e trecciata.",
+        "provenienza": "Latte aziendale · 0 km",
+        "lavorazione": "Lavorazione giornaliera"
+      },
+      {
+        "id": "primo-sale",
+        "nome": "Primo Sale",
+        "descrizione": "Formaggio fresco a pasta tenera dal gusto delicato di latte crudo, messo in fuscella appena cagliato.",
+        "provenienza": "Latte aziendale · 0 km",
+        "lavorazione": "Cagliata fresca in fuscella"
+      },
+      {
+        "id": "ricotta-fresca",
+        "nome": "Ricotta del Mattino",
+        "descrizione": "Ottenuta dall'affioramento del siero caldo di lavorazione, soffice e dolce, servita tiepida o impiegata nei dolci della casa.",
+        "provenienza": "Siero del caseificio · 0 km",
+        "lavorazione": "Affioramento a caldo"
+      },
+      {
+        "id": "scamorza",
+        "nome": "Scamorza Bianca e Affumicata",
+        "descrizione": "Pasta filata lasciata riposare a coppie su pertica per alcuni giorni, disponibile naturale o con leggera affumicatura.",
+        "provenienza": "Latte aziendale · 0 km",
+        "lavorazione": "Breve maturazione su pertica"
+      },
+      {
+        "id": "stagionati",
+        "nome": "Caciocavallo e Stagionati",
+        "descrizione": "Formaggi a pasta filata e semicotta affinati lentamente sui ceppi del locale di stagionatura della masseria.",
+        "provenienza": "Latte aziendale · 0 km",
+        "lavorazione": "Affinamento in masseria"
+      },
+      {
+        "id": "bovino-aziendale",
+        "nome": "Tagli Bovini (Pezzata Rossa × Frisona)",
+        "descrizione": "Costate, entrecôte e tagli nobili dai circa 60 capi nati e cresciuti nei nostri recinti e alimentati con i foraggi dei campi.",
+        "provenienza": "Allevamento proprio · Noci",
+        "lavorazione": "Taglio al banco e frollatura"
+      },
+      {
+        "id": "bombette",
+        "nome": "Bombette della Tradizione",
+        "descrizione": "Involtini preparati a mano al banco della macelleria con ripieno di formaggio del caseificio, pronti per il fornello a brace.",
+        "provenienza": "Macelleria e caseificio interni",
+        "lavorazione": "Preparazione giornaliera a mano"
+      },
+      {
+        "id": "salsiccia-fresca",
+        "nome": "Salsiccia a Punta di Coltello",
+        "descrizione": "Salsiccia fresca lavorata secondo l'uso di Noci, condita con sale, pepe in grani e aromi semplici per la cottura sulla brace viva.",
+        "provenienza": "Macelleria della masseria",
+        "lavorazione": "Impasto artigianale"
+      },
+      {
+        "id": "tagli-brace",
+        "nome": "Selezione per il Fornello",
+        "descrizione": "Tagli scelti direttamente al banco della macelleria per l'asporto o per la cottura immediata al fornello nelle sere d'agriturismo.",
+        "provenienza": "Allevamento proprio e locale",
+        "lavorazione": "Scelta diretta al banco"
+      },
+      {
+        "id": "suini-ovini",
+        "nome": "Carni Suine e Ovine",
+        "descrizione": "Tagli freschi di suino e agnello della tradizione murgiana, selezionati e preparati secondo la disponibilità della settimana.",
+        "provenienza": "Filiera controllata murgiana",
+        "lavorazione": "Taglio tradizionale"
+      },
+      {
+        "id": "salumi-masseria",
+        "nome": "Salumi Stagionati della Masseria",
+        "descrizione": "Capocollo, soppressata e salumi affinati lentamente all'aria fresca dell'altopiano dei trulli, serviti negli antipasti della casa.",
+        "provenienza": "Lavorazione in masseria",
+        "lavorazione": "Stagionatura naturale"
+      },
+      {
+        "id": "focaccia-grano",
+        "nome": "Focaccia di Grano Tenero Aziendale",
+        "descrizione": "Impastata con la farina del grano tenero coltivato nei nostri 120 ettari, a lunga lievitazione e cotta nel forno della masseria.",
+        "provenienza": "Grano tenero dei nostri campi",
+        "lavorazione": "Forno della masseria"
+      },
+      {
+        "id": "frittelle-calde",
+        "nome": "Frittelle e Panini di Casa",
+        "descrizione": "Frittelle gonfie servite calde a inizio pasto e pane casereccio preparato con le farine aziendali.",
+        "provenienza": "Grano tenero dei nostri campi",
+        "lavorazione": "Impasto del giorno"
+      },
+      {
+        "id": "ortaggi-campo",
+        "nome": "Ortaggi e Verdure di Stagione",
+        "descrizione": "Verdure di campo, cicorie, zucchine, peperoni e ortaggi raccolti negli appezzamenti intorno alla masseria secondo il calendario agricolo.",
+        "provenienza": "Orto e campi della masseria",
+        "lavorazione": "Raccolta di stagione"
+      },
+      {
+        "id": "sottoli-antipasti",
+        "nome": "Conserve e Contorni dell'Orto",
+        "descrizione": "Ortaggi grigliati, melanzane, peperoni e preparazioni contadine che accompagnano i latticini e i salumi a centro tavola.",
+        "provenienza": "Cucina della masseria",
+        "lavorazione": "Ricetta di famiglia"
+      },
+      {
+        "id": "frutta-stagione",
+        "nome": "Frutta dei Campi",
+        "descrizione": "Frutta fresca raccolta dagli alberi della tenuta che chiude con semplicità il pasto in agriturismo.",
+        "provenienza": "Frutteto aziendale · Noci",
+        "lavorazione": "Raccolta a maturazione"
+      },
+      {
+        "id": "foraggi-cereali",
+        "nome": "Foraggi e Cereali (120 Ettari)",
+        "descrizione": "Il cuore invisibile della filiera: erbai, fieno e cereali coltivati in proprio per nutrire ogni giorno la mandria della masseria.",
+        "provenienza": "120 ettari attorno a Noci",
+        "lavorazione": "Coltivazione aziendale"
+      }
+    ]
+  },
+  "chiSiamo": {
+    "metaTitle": "Chi Siamo — Masseria Don Gianvito · Noci",
+    "metaDesc": "La storia della Masseria Don Gianvito: dal Cinquecento a oggi, una famiglia che alleva, produce e cucina nella Murgia di Noci.",
+    "breadcrumb": "Chi Siamo",
+    "eyebrow": "La nostra storia",
+    "titleLine1": "Dal Cinquecento,",
+    "titleLine2": "la stessa terra.",
+    "p1": "La Masseria Don Gianvito nasce come insediamento rurale nel Cinquecento. Da allora, generazione dopo generazione, questa terra continua a produrre ciò che serve alla tavola: gli animali sono allevati qui, il latte diventa formaggio nel caseificio interno, la carne viene lavorata nella macelleria della masseria e cucinata nell'agriturismo.",
+    "p2": "Non importiamo nulla da fuori. Ogni piatto che arriva in sala racconta il lavoro di chi vive e lavora in questa masseria, ogni giorno, prima che si apra la tavola.",
+    "p3": "Oggi la masseria è iscritta alla Camera di Commercio dal {{year}}, e porta avanti la tradizione di un'agricoltura che non separa la produzione dalla cucina. Allevamento, caseificio, macelleria e agriturismo non sono reparti diversi: sono i passaggi di un'unica filiera."
+  },
+  "doveSiamo": {
+    "metaTitle": "Dove Siamo — Masseria Don Gianvito · Noci",
+    "metaDesc": "Come raggiungere la Masseria Don Gianvito a Noci (BA): indicazioni stradali, mappa e coordinate GPS nella Murgia barese.",
+    "breadcrumb": "Dove Siamo",
+    "eyebrow": "Raggiungici",
+    "title": "Dove siamo",
+    "p1": "La Masseria Don Gianvito si trova sulla SP237 ex SS377 per Mottola, al km 6,5, in Zona C 76, a Noci (BA). Siamo nel cuore della Murgia barese, tra Alberobello e Martina Franca.",
+    "addressTitle": "Indirizzo",
+    "coordinatesLabel": "Coordinate",
+    "openMaps": "Apri in Google Maps",
+    "callDirections": "Chiama per indicazioni",
+    "mapTitle": "Mappa Masseria Don Gianvito"
+  },
+  "contatti": {
+    "metaTitle": "Contatti — Masseria Don Gianvito · Noci",
+    "metaDesc": "Contatta la Masseria Don Gianvito a Noci (BA): prenota un tavolo, chiedi informazioni su orari, menù e servizi.",
+    "breadcrumb": "Contatti",
+    "eyebrow": "Scrivici o chiamaci",
+    "title": "Contatti",
+    "phoneTitle": "Telefono",
+    "callNow": "Chiama ora",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "Prenota un tavolo o chiedi informazioni direttamente su WhatsApp.",
+    "whatsappBtn": "Prenota su WhatsApp",
+    "socialTitle": "Social",
+    "hoursTitle": "Orari"
+  },
+  "faq": {
+    "metaTitle": "Domande Frequenti — Masseria Don Gianvito · Noci",
+    "metaDesc": "Risposte alle domande più frequenti su prenotazioni, orari, menù, parcheggio e servizi della Masseria Don Gianvito a Noci.",
+    "breadcrumb": "FAQ",
+    "eyebrow": "Informazioni utili",
+    "title": "Domande frequenti",
+    "items": [
+      {
+        "q": "Come si prenota un tavolo?",
+        "a": "Puoi prenotare tramite WhatsApp al numero 333 387 0292, oppure chiamando direttamente. Ti consigliamo di prenotare con almeno 2-3 giorni di anticipo, specialmente per il sabato sera e la domenica a pranzo."
+      },
+      {
+        "q": "Quali sono gli orari di apertura?",
+        "a": "Siamo chiusi lunedì e martedì. Da mercoledì a sabato serviamo la cena, la domenica e i festivi il pranzo. Per orari specifici e variazioni stagionali, contattaci direttamente."
+      },
+      {
+        "q": "Avete opzioni per intolleranze o allergie alimentari?",
+        "a": "Sì, possiamo adattare i piatti in base a intolleranze e allergie. Ti chiediamo di comunicarcelo al momento della prenotazione così possiamo preparare il menù più adatto."
+      },
+      {
+        "q": "C'è parcheggio disponibile?",
+        "a": "Sì, la masseria dispone di un ampio parcheggio gratuito all'interno della proprietà, accessibile direttamente dalla strada provinciale."
+      },
+      {
+        "q": "Gli animali domestici sono ammessi?",
+        "a": "Gli animali domestici sono benvenuti negli spazi esterni della masseria. All'interno del ristorante ti chiediamo di contattarci prima per verificare la disponibilità."
+      },
+      {
+        "q": "I prodotti sono davvero di produzione propria?",
+        "a": "Sì. La Masseria Don Gianvito è un'azienda agricola a filiera completa: alleviamo gli animali, produciamo i formaggi nel caseificio interno, lavoriamo la carne nella macelleria della masseria e cuciniamo tutto nell'agriturismo. Non importiamo materie prime da fuori."
+      },
+      {
+        "q": "Organizzate eventi privati o cerimonie?",
+        "a": "Sì, ospitiamo eventi privati, cene aziendali e piccole cerimonie. Contattaci per discutere le tue esigenze e ricevere un preventivo personalizzato."
+      },
+      {
+        "q": "Dove si trova esattamente la masseria?",
+        "a": "Siamo sulla SP237 ex SS377 per Mottola, al km 6,5, in Zona C 76, a Noci (BA). Puoi trovare le indicazioni complete e la mappa nella pagina Dove Siamo."
+      }
+    ]
+  },
+  "recensioni": {
+    "metaTitle": "Recensioni — Masseria Don Gianvito · Noci",
+    "metaDesc": "Cosa dicono i nostri ospiti: recensioni e opinioni sull'agriturismo, il caseificio e la macelleria della Masseria Don Gianvito a Noci.",
+    "breadcrumb": "Recensioni",
+    "eyebrow": "Le voci dei nostri ospiti",
+    "title": "Recensioni",
+    "items": [
+      {
+        "autore": "Marco R.",
+        "testo": "Un'esperienza autentica. La carne della macelleria interna è eccezionale, i formaggi del caseificio hanno un sapore che non trovi da nessuna parte. Si sente che tutto nasce qui.",
+        "luogo": "Bari"
+      },
+      {
+        "autore": "Giulia e Francesco",
+        "testo": "Abbiamo festeggiato il nostro anniversario qui. Atmosfera bellissima, personale gentile e cibo straordinario. Le orecchiette fatte in casa sono indimenticabili.",
+        "luogo": "Taranto"
+      },
+      {
+        "autore": "Famiglia De Luca",
+        "testo": "Portiamo i bambini ogni domenica a pranzo. Loro adorano vedere gli animali e noi ci godiamo una cucina vera, senza scorciatoie. Il prezzo è onesto per la qualità offerta.",
+        "luogo": "Noci"
+      },
+      {
+        "autore": "Alessandro M.",
+        "testo": "Ho comprato formaggi e salumi al banco della macelleria. Prodotti di altissima qualità, si vede la cura artigianale. Tornerò sicuramente.",
+        "luogo": "Alberobello"
+      }
+    ]
+  }
+}

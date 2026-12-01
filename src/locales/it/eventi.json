@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Appuntamenti e Menù — Masseria Don Gianvito",
+    "description": "Menù di Natale, Santo Stefano, Capodanno e pranzo della domenica alla Masseria Don Gianvito di Noci. Prenota su WhatsApp o chiamando il 333 387 0292.",
+    "ogDescription": "Le locandine dei menù delle feste e del pranzo domenicale della Masseria Don Gianvito, a Noci.",
+    "twitterDescription": "Menù di Natale (€60), Santo Stefano (€50), Capodanno (€60) e pranzo della domenica (€40) alla Masseria Don Gianvito a Noci."
+  },
+  "breadcrumb": "Appuntamenti & Menù",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "Appuntamenti",
+    "titleLine2": "& menù",
+    "lead": "Le tavole delle feste e il pranzo della domenica. Scegli l'appuntamento, leggi il menù e prenota con un messaggio o una telefonata."
+  },
+  "tabs": {
+    "stageAria": "Menù degli appuntamenti",
+    "tablistAria": "Scegli l'appuntamento",
+    "weekly": "Ogni settimana"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "a persona · adulti",
+    "bookingRequired": "Prenotazione obbligatoria"
+  },
+  "book": {
+    "titleBefore": "Riserva il tuo",
+    "titleEm": "posto a tavola",
+    "text": "Scrivici su WhatsApp o chiama il {{tel}}. Indicaci l'appuntamento e il numero di persone: ti confermiamo la disponibilità.",
+    "bookBtn": "Prenota {{nome}}",
+    "callBtn": "Chiama"
+  },
+  "whatsapp": {
+    "msg": "Buongiorno, vorrei prenotare per il \"{{nome}}\" ({{data}}) alla Masseria Don Gianvito. Siamo in ___ persone. Grazie."
+  },
+  "items": {
+    "natale": {
+      "nome": "Natale",
+      "data": "25 dicembre",
+      "tipo": "Menù pranzo",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Assaggi della casa, caldi e freddi: undici piccole portate"
+        },
+        {
+          "titolo": "Primi",
+          "testo": "Due primi impiattati, accompagnati da crudité"
+        },
+        {
+          "titolo": "Secondo",
+          "testo": "Arrosto misto: salsiccia di vitello, salsiccia di maiale, bombette e agnello"
+        },
+        {
+          "titolo": "Contorni",
+          "testo": "Insalata verde e patate arrosto"
+        },
+        {
+          "titolo": "Frutta",
+          "testo": "Frutta di stagione"
+        },
+        {
+          "titolo": "Dolci",
+          "testo": "Dolci natalizi"
+        },
+        {
+          "titolo": "Bevande",
+          "testo": "Acqua, vino, birra, coca-cola e aranciata · caffè o amaro"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "Santo Stefano",
+      "data": "26 dicembre",
+      "tipo": "Menù pranzo",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Assaggi della casa, caldi e freddi: undici piccole portate"
+        },
+        {
+          "titolo": "Primi",
+          "testo": "Due primi impiattati, accompagnati da crudité"
+        },
+        {
+          "titolo": "Secondo",
+          "testo": "Arrosto misto: salsiccia di vitello, salsiccia di maiale, bombette e agnello"
+        },
+        {
+          "titolo": "Contorni",
+          "testo": "Insalata verde e patate arrosto"
+        },
+        {
+          "titolo": "Frutta",
+          "testo": "Frutta di stagione"
+        },
+        {
+          "titolo": "Dolci",
+          "testo": "Dolci natalizi"
+        },
+        {
+          "titolo": "Bevande",
+          "testo": "Acqua, vino, birra, coca-cola e aranciata · caffè o amaro"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "Capodanno",
+      "data": "1 gennaio",
+      "tipo": "Menù pranzo",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Assaggi della casa, caldi e freddi: undici piccole portate"
+        },
+        {
+          "titolo": "Primi",
+          "testo": "Due primi impiattati, accompagnati da crudité"
+        },
+        {
+          "titolo": "Secondo",
+          "testo": "Arrosto misto: salsiccia di vitello, salsiccia di maiale, bombette e agnello"
+        },
+        {
+          "titolo": "Contorni",
+          "testo": "Insalata verde e patate arrosto"
+        },
+        {
+          "titolo": "Frutta",
+          "testo": "Frutta di stagione"
+        },
+        {
+          "titolo": "Dolci",
+          "testo": "Dolci natalizi"
+        },
+        {
+          "titolo": "Bevande",
+          "testo": "Acqua, vino, birra, coca-cola e aranciata · caffè o amaro"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "Domenica",
+      "data": "Ogni domenica a pranzo",
+      "tipo": "Menù pranzo",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Assaggi della casa, caldi e freddi: undici piccole portate"
+        },
+        {
+          "titolo": "Primi",
+          "testo": "Due assaggi di primo, accompagnati da crudité"
+        },
+        {
+          "titolo": "Secondo",
+          "testo": "Arrosto misto: salsiccia di vitello, salsiccia di maiale, bombette e agnello"
+        },
+        {
+          "titolo": "Contorni",
+          "testo": "Insalata verde e patate arrosto"
+        },
+        {
+          "titolo": "Frutta",
+          "testo": "Frutta di stagione impiattata"
+        },
+        {
+          "titolo": "Dolci",
+          "testo": "Dolcetti della casa"
+        },
+        {
+          "titolo": "Bevande",
+          "testo": "Acqua, vino, coca-cola, aranciata e birra"
+        }
+      ]
+    }
+  }
+}

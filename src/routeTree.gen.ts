@@ -22,7 +22,6 @@ import { Route as CaseificioRouteImport } from './routes/caseificio'
 import { Route as BraceriaRouteImport } from './routes/braceria'
 import { Route as AllevamentoRouteImport } from './routes/allevamento'
 import { Route as AgriturismoRouteImport } from './routes/agriturismo'
-import { Route as LocaleRouteImport } from './routes/$locale'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as LegaliPrivacyRouteImport } from './routes/legali/privacy'
 import { Route as LegaliCookieRouteImport } from './routes/legali/cookie'
@@ -92,11 +91,6 @@ const AgriturismoRoute = AgriturismoRouteImport.update({
   path: '/agriturismo',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LocaleRoute = LocaleRouteImport.update({
-  id: '/$locale',
-  path: '/$locale',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -115,7 +109,6 @@ const LegaliCookieRoute = LegaliCookieRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/$locale': typeof LocaleRoute
   '/agriturismo': typeof AgriturismoRoute
   '/allevamento': typeof AllevamentoRoute
   '/braceria': typeof BraceriaRoute
@@ -134,7 +127,6 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/$locale': typeof LocaleRoute
   '/agriturismo': typeof AgriturismoRoute
   '/allevamento': typeof AllevamentoRoute
   '/braceria': typeof BraceriaRoute
@@ -154,7 +146,6 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/$locale': typeof LocaleRoute
   '/agriturismo': typeof AgriturismoRoute
   '/allevamento': typeof AllevamentoRoute
   '/braceria': typeof BraceriaRoute
@@ -175,7 +166,6 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/$locale'
     | '/agriturismo'
     | '/allevamento'
     | '/braceria'
@@ -194,7 +184,6 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/$locale'
     | '/agriturismo'
     | '/allevamento'
     | '/braceria'
@@ -213,7 +202,6 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
-    | '/$locale'
     | '/agriturismo'
     | '/allevamento'
     | '/braceria'
@@ -233,7 +221,6 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  LocaleRoute: typeof LocaleRoute
   AgriturismoRoute: typeof AgriturismoRoute
   AllevamentoRoute: typeof AllevamentoRoute
   BraceriaRoute: typeof BraceriaRoute
@@ -344,13 +331,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AgriturismoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/$locale': {
-      id: '/$locale'
-      path: '/$locale'
-      fullPath: '/$locale'
-      preLoaderRoute: typeof LocaleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/': {
       id: '/'
       path: '/'
@@ -377,7 +357,6 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  LocaleRoute: LocaleRoute,
   AgriturismoRoute: AgriturismoRoute,
   AllevamentoRoute: AllevamentoRoute,
   BraceriaRoute: BraceriaRoute,

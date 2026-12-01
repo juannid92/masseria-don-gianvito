@@ -1,1 +1,240 @@
-{}
+{
+  "overlay": {
+    "backToMap": "← La masseria desde arriba",
+    "chapterLabel": "Capítulo {{num}} / 04 · {{name}}",
+    "scrollHint": "Desliza para entrar en el relato ↓",
+    "nextLabel": "{{keyword}} · siguiente {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "El viaje vuelve a empezar",
+    "continue": "Continuar el recorrido",
+    "navAria": "Los capítulos de la masseria",
+    "backToMap": "← Volver al mapa"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "Ganadería",
+      "title": [
+        "Antes que nada,",
+        "la tierra."
+      ],
+      "keyword": "Origen",
+      "introduction": "Todo empieza en la tierra y los animales. El resto de la masseria depende de este trabajo.",
+      "moments": [
+        {
+          "label": "La tierra",
+          "title": "Un campo que trabaja.",
+          "body": "Forrajes, trigo blando, hortalizas y fruta crecen alrededor de la finca."
+        },
+        {
+          "label": "Los animales",
+          "title": "Bovinos, ovinos, porcinos, equinos, aves.",
+          "body": "Nuestras vacas dan leche y carne para todo el ciclo propio de la masseria."
+        },
+        {
+          "label": "Las estaciones",
+          "title": "Las estaciones guían el trabajo.",
+          "body": "El campo y los animales deciden el ritmo diario del trabajo."
+        },
+        {
+          "label": "Las manos",
+          "title": "Un cuidado diario.",
+          "body": "Presencia diaria antes del amanecer por parte de quienes viven en la finca."
+        },
+        {
+          "label": "El vínculo",
+          "title": "Aquí empieza la cadena.",
+          "body": "La leche pasa a la quesería y la carne a la carnicería sin intermediarios."
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "Quesería",
+      "title": [
+        "Lo blanco",
+        "toma forma."
+      ],
+      "keyword": "Gesto",
+      "introduction": "La leche de la masseria se transforma en queso en el mismo lugar donde se produce.",
+      "moments": [
+        {
+          "label": "La materia",
+          "title": "La leche, cada mañana.",
+          "body": "Leche recién ordeñada que llega directamente a nuestra quesería."
+        },
+        {
+          "label": "El oficio",
+          "title": "Atención en cada paso.",
+          "body": "Cuajada trabajada a mano con tiempos y temperaturas precisos."
+        },
+        {
+          "label": "Los productos",
+          "title": "Mozzarella, nodini, primo sale, ricotta.",
+          "body": "Quesos frescos elaborados diariamente según la leche disponible."
+        },
+        {
+          "label": "El tiempo",
+          "title": "Cada queso tiene su espera.",
+          "body": "Los frescos se disfrutan pronto; los curados maduran sin prisas."
+        },
+        {
+          "label": "El vínculo",
+          "title": "De la quesería a la mesa.",
+          "body": "Lácteos directos al mostrador y a nuestra sala."
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "Carnicería",
+      "title": [
+        "El momento",
+        "de elegir."
+      ],
+      "keyword": "Encuentro",
+      "introduction": "La carne de la finca se elige en el mostrador, a la vista, con consejo experto.",
+      "moments": [
+        {
+          "label": "El mostrador",
+          "title": "Un mostrador a la vista.",
+          "body": "Cortes frescos y embutidos propios expuestos directamente."
+        },
+        {
+          "label": "La llama",
+          "title": "Las brasas.",
+          "body": "Parte de los cortes se asan lentamente sobre brasas en el agriturismo."
+        },
+        {
+          "label": "El corte",
+          "title": "El corte adecuado.",
+          "body": "Consejo directo sobre preparación para brasa, horno o sartén."
+        },
+        {
+          "label": "Las personas",
+          "title": "Oficio y cercanía.",
+          "body": "Detrás del mostrador están quienes conocen cada pieza de carne."
+        },
+        {
+          "label": "El vínculo",
+          "title": "Del mostrador a la sala.",
+          "body": "Llévatela a casa o disfrútala asada en nuestra mesa."
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "Agriturismo",
+      "title": [
+        "Todo camino",
+        "llega a la mesa."
+      ],
+      "keyword": "Encuentro",
+      "introduction": "La última etapa: la mesa, donde la producción se encuentra con la hospitalidad.",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "Ganadería — Masseria Don Gianvito · Noci",
+      "description": "Ganadería propia en los campos de Noci."
+    },
+    "breadcrumb": "Ganadería",
+    "stats": [
+      "hectáreas de pasto abierto",
+      "cabezas entre vacas, ovejas y cerdos",
+      "trabajando desde"
+    ],
+    "stackAria": "Cinco momentos de la ganadería",
+    "stackKicker": "Cinco pasos en la ganadería",
+    "photoCreditLoc": "Campos de Noci",
+    "galleryKicker": "Desde el campo",
+    "galleryTitle": "La vida en la masseria.",
+    "photoAlts": [
+      "Tierras entre Noci y Mottola",
+      "Ganado en los recintos",
+      "Campos según las estaciones",
+      "Cuidado matutino de los animales",
+      "Todo en el mismo lugar"
+    ],
+    "galleryAlts": [
+      "Tierras cultivadas",
+      "Animales al aire libre",
+      "Trabajo diario",
+      "Vida ganadera",
+      "Paisaje de la Murgia",
+      "Detalles del campo",
+      "Luz de la mañana"
+    ],
+    "nextEyebrow": "Siguiente parada",
+    "nextTitleBefore": "Del establo a la",
+    "nextTitleEm": "quesería",
+    "nextBody": "La leche recién ordeñada cruza el patio para tomar otra forma."
+  },
+  "caseificio": {
+    "meta": {
+      "title": "Quesería — Masseria Don Gianvito · Noci",
+      "description": "Quesería artesanal en Noci."
+    },
+    "breadcrumb": "Quesería",
+    "eyebrowProcess": "El proceso · Cinco gestos, cinco esperas",
+    "manifesto": "De la leche al queso, cada paso requiere un tiempo que no se puede apresurar.",
+    "gestiAria": "Los cinco gestos de la quesería",
+    "eyebrowGesti": "Los gestos",
+    "morningWork": "Trabajo de la mañana",
+    "eyebrowBanco": "El mostrador",
+    "galleryTitle": "Los quesos de la masseria.",
+    "galleryAlts": [
+      "Mozzarella y burrata",
+      "Caciocavallo y provola",
+      "Vitrina de quesos",
+      "Embutidos y quesos",
+      "Interior de la tienda",
+      "Elaboración artesanal",
+      "Vitrina de ricotta y stracciatella",
+      "Vista completa con arco de piedra",
+      "Panorámica de la tienda"
+    ],
+    "nextEyebrow": "Siguiente parada",
+    "nextTitleBefore": "Del queso a la",
+    "nextTitleEm": "carnicería",
+    "nextBody": "La carne, las brasas, el corte. Otro ritmo, el mismo cuidado."
+  },
+  "macelleria": {
+    "meta": {
+      "title": "Carnicería — Masseria Don Gianvito · Noci",
+      "description": "Carnicería de mostrador abierto en Noci."
+    },
+    "breadcrumb": "Carnicería",
+    "words": [
+      "Brasa",
+      "Corte",
+      "Maduración",
+      "Cuchillo",
+      "Olivo",
+      "Fuego",
+      "Mostrador",
+      "Confianza"
+    ],
+    "eyebrowStations": "El mostrador · cinco estaciones",
+    "stationsTitle": "Cinco pasos, una sola cadena.",
+    "stationsIntro": "De las brasas al corte, del consejo a la mesa.",
+    "photoAlts": [
+      "Mostrador de carnicería",
+      "Chuletones y bombette a la brasa",
+      "Cortes frescos",
+      "Interior de la carnicería",
+      "Carne del mostrador al comedor"
+    ],
+    "galleryEyebrow": "Del mostrador",
+    "galleryTitle": "La carne, a la vista.",
+    "galleryAlts": [
+      "Preparación de cortes",
+      "Selección fresca",
+      "Detalles de corte",
+      "Cortes en vitrina",
+      "El mostrador de la masseria"
+    ],
+    "nextEyebrow": "Siguiente parada",
+    "nextTitleBefore": "Del mostrador a la",
+    "nextTitleEm": "mesa",
+    "nextBody": "La carne está asada, el queso listo. Solo faltan las personas."
+  }
+}

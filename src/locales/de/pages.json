@@ -1,0 +1,277 @@
+{
+  "homeMeta": {
+    "title": "Masseria Don Gianvito — Viehzucht, Käserei, Metzgerei & Agriturismo in Noci",
+    "description": "Gutshof aus dem 16. Jahrhundert in Noci (BA) mit eigener Viehzucht, Käserei, Metzgerei und Agriturismo."
+  },
+  "prodotti": {
+    "metaTitle": "Produkte aus Käserei, Metzgerei & Feldern — Masseria Don Gianvito",
+    "metaDesc": "Mozzarella, Nodini, Primo Sale, Ricotta, gereifte Käse, hofeigenes Rindfleisch, Wurstwaren und Brot aus Noci.",
+    "metaOgDesc": "Von der Käserei bis zu Metzgerei und Feldern: echte Produkte der Masseria Don Gianvito.",
+    "breadcrumb": "Produkte",
+    "heroEyebrow": "Der Kreislauf der Masseria",
+    "heroTitleBefore": "Produkte der",
+    "heroTitleEm": "Masseria.",
+    "heroDesc": "Von der täglich frisch verarbeiteten Milch bis zum Rindfleisch aus eigener Zucht sowie Weichweizen und Gemüse von unseren Feldern rund um Noci.",
+    "ctaEyebrow": "Auf dem Hof kaufen oder bestellen",
+    "ctaTitle": "Besuchen Sie uns an der Straße nach Mottola",
+    "ctaDesc": "Die Verfügbarkeit variiert täglich je nach Morgenproduktion. Kontaktieren Sie uns zur Reservierung Ihres Einkaufs.",
+    "ctaWhatsapp": "Auf WhatsApp schreiben",
+    "ctaCall": "Anrufen {{tel}}",
+    "shortChain": "Kurze Lieferkette · Noci",
+    "tabs": {
+      "caseificio": "01 · Käserei",
+      "macelleria": "02 · Metzgerei",
+      "campi": "03 · Felder & Ofen"
+    },
+    "catHeaders": {
+      "caseificio": {
+        "label": "Die Hofkäserei",
+        "desc": "Wir verarbeiten ausschließlich Milch aus dem eigenen Stall."
+      },
+      "macelleria": {
+        "label": "Metzgerei & Grill",
+        "desc": "Fleisch aus eigener Aufzucht und traditionelle Wurstwaren."
+      },
+      "campi": {
+        "label": "Felder & Steinofen (120 Hektar)",
+        "desc": "Weichweizen, Gemüse, Obst und Futter aus eigenem Anbau."
+      }
+    },
+    "items": [
+      {
+        "id": "mozzarella",
+        "nome": "Mozzarella & Nodini",
+        "descrizione": "Jeden Morgen von Hand aus frischer Hofmilch gezogen.",
+        "provenienza": "Hofmilch · 0 km",
+        "lavorazione": "Morgendliche Handarbeit"
+      },
+      {
+        "id": "burrata-treccia",
+        "nome": "Burrata & Treccia",
+        "descrizione": "Zarte Filata-Hülle mit cremigem Stracciatella-Kern.",
+        "provenienza": "Hofmilch · 0 km",
+        "lavorazione": "Tägliche Herstellung"
+      },
+      {
+        "id": "primo-sale",
+        "nome": "Primo Sale",
+        "descrizione": "Milder Frischkäse direkt nach der Gerinnung geformt.",
+        "provenienza": "Hofmilch · 0 km",
+        "lavorazione": "Frischkäsebruch"
+      },
+      {
+        "id": "ricotta-fresca",
+        "nome": "Morgen-Ricotta",
+        "descrizione": "Sanft aus warmer Molke gewonnen, cremig und fein.",
+        "provenienza": "Hofmolke · 0 km",
+        "lavorazione": "Warmabschöpfung"
+      },
+      {
+        "id": "scamorza",
+        "nome": "Scamorza Natur & Geräuchert",
+        "descrizione": "Kurz auf Stangen gereifter Filata-Käse.",
+        "provenienza": "Hofmilch · 0 km",
+        "lavorazione": "Kurze Reifung"
+      },
+      {
+        "id": "stagionati",
+        "nome": "Caciocavallo & Reifekäse",
+        "descrizione": "Langsam im Reiferaum der Masseria veredelt.",
+        "provenienza": "Hofmilch · 0 km",
+        "lavorazione": "Hofreifung"
+      },
+      {
+        "id": "bovino-aziendale",
+        "nome": "Rindfleisch-Zuschnitte",
+        "descrizione": "Edle Steaks von unseren mit eigenem Futter aufgezogenen Rindern.",
+        "provenienza": "Eigene Zucht · Noci",
+        "lavorazione": "Zuschnitt & Reifung"
+      },
+      {
+        "id": "bombette",
+        "nome": "Traditionelle Bombette",
+        "descrizione": "Handgerollte Schweineröllchen mit eigenem Käse für die Glut.",
+        "provenienza": "Hofmetzgerei & Käserei",
+        "lavorazione": "Täglich handgemacht"
+      },
+      {
+        "id": "salsiccia-fresca",
+        "nome": "Messergeschnittene Wurst",
+        "descrizione": "Frische Bratwurst nach Art von Noci für den Holzkohlegrill.",
+        "provenienza": "Hofmetzgerei",
+        "lavorazione": "Handwerklich gewürzt"
+      },
+      {
+        "id": "tagli-brace",
+        "nome": "Grillauswahl",
+        "descrizione": "Direkt an der Theke für zuhause oder für das Abendessen gewählt.",
+        "provenienza": "Eigene & lokale Zucht",
+        "lavorazione": "Direktwahl"
+      },
+      {
+        "id": "suini-ovini",
+        "nome": "Schwein & Lamm",
+        "descrizione": "Frische Stücke nach wöchentlicher Verfügbarkeit.",
+        "provenienza": "Murgia-Qualitätskette",
+        "lavorazione": "Traditioneller Schnitt"
+      },
+      {
+        "id": "salumi-masseria",
+        "nome": "Gereifte Hofwurstwaren",
+        "descrizione": "Capocollo und Soppressata an der frischen Murgia-Luft gereift.",
+        "provenienza": "Eigene Herstellung",
+        "lavorazione": "Naturreifung"
+      },
+      {
+        "id": "focaccia-grano",
+        "nome": "Weichweizen-Focaccia",
+        "descrizione": "Mit Mehl von unseren 120 Hektar im Hofofen gebacken.",
+        "provenienza": "Eigener Weichweizen",
+        "lavorazione": "Hofofen"
+      },
+      {
+        "id": "frittelle-calde",
+        "nome": "Krapfen & Bauernbrot",
+        "descrizione": "Warm serviert mit eigenem Mehl gebacken.",
+        "provenienza": "Eigener Weichweizen",
+        "lavorazione": "Täglicher Teig"
+      },
+      {
+        "id": "ortaggi-campo",
+        "nome": "Saisongemüse",
+        "descrizione": "Chicorée, Zucchini, Paprika aus dem hofeigenen Garten.",
+        "provenienza": "Hofgarten & Felder",
+        "lavorazione": "Saisonale Ernte"
+      },
+      {
+        "id": "sottoli-antipasti",
+        "nome": "Eingelegtes & Beilagen",
+        "descrizione": "Gegrilltes Gemüse nach Familienrezept.",
+        "provenienza": "Hofküche",
+        "lavorazione": "Familienrezept"
+      },
+      {
+        "id": "frutta-stagione",
+        "nome": "Obst der Felder",
+        "descrizione": "Frisch gepflückt von den Bäumen des Guts.",
+        "provenienza": "Obstgarten · Noci",
+        "lavorazione": "Erntefrisch"
+      },
+      {
+        "id": "foraggi-cereali",
+        "nome": "Futter & Getreide (120 Ha)",
+        "descrizione": "Eigenes Heu und Getreide für die tägliche Fütterung.",
+        "provenienza": "120 Ha rund um Noci",
+        "lavorazione": "Eigenanbau"
+      }
+    ]
+  },
+  "chiSiamo": {
+    "metaTitle": "Über uns — Masseria Don Gianvito · Noci",
+    "metaDesc": "Geschichte der Masseria Don Gianvito in Noci seit dem 16. Jahrhundert.",
+    "breadcrumb": "Über uns",
+    "eyebrow": "Unsere Geschichte",
+    "titleLine1": "Seit dem 16. Jahrhundert,",
+    "titleLine2": "dieselbe Erde.",
+    "p1": "Masseria Don Gianvito entstand im 16. Jahrhundert. Generation für Generation erzeugt dieses Land alles für den Tisch: eigene Zucht, Käserei, Metzgerei und Agriturismo.",
+    "p2": "Wir importieren nichts von außen. Jedes Gericht erzählt von der täglichen Arbeit vor Ort.",
+    "p3": "Seit {{year}} im Handelsregister eingetragen, verbinden wir Landwirtschaft und Küche in einem geschlossenen Kreislauf."
+  },
+  "doveSiamo": {
+    "metaTitle": "Anfahrt — Masseria Don Gianvito · Noci",
+    "metaDesc": "Wegbeschreibung, Karte und GPS-Koordinaten zur Masseria Don Gianvito in Noci (BA).",
+    "breadcrumb": "Anfahrt",
+    "eyebrow": "So finden Sie uns",
+    "title": "Anfahrt",
+    "p1": "Masseria Don Gianvito liegt an der SP237 (ex SS377) Richtung Mottola, km 6,5, Zona C 76, Noci (BA).",
+    "addressTitle": "Adresse",
+    "coordinatesLabel": "Koordinaten",
+    "openMaps": "In Google Maps öffnen",
+    "callDirections": "Für Wegbeschreibung anrufen",
+    "mapTitle": "Karte Masseria Don Gianvito"
+  },
+  "contatti": {
+    "metaTitle": "Kontakt — Masseria Don Gianvito · Noci",
+    "metaDesc": "Kontaktieren Sie Masseria Don Gianvito in Noci.",
+    "breadcrumb": "Kontakt",
+    "eyebrow": "Schreiben oder rufen Sie uns an",
+    "title": "Kontakt",
+    "phoneTitle": "Telefon",
+    "callNow": "Jetzt anrufen",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "Reservieren Sie einen Tisch oder fragen Sie direkt auf WhatsApp an.",
+    "whatsappBtn": "Über WhatsApp reservieren",
+    "socialTitle": "Soziale Netzwerke",
+    "hoursTitle": "Öffnungszeiten"
+  },
+  "faq": {
+    "metaTitle": "FAQ — Masseria Don Gianvito · Noci",
+    "metaDesc": "Häufig gestellte Fragen zu Reservierungen und Service in der Masseria Don Gianvito.",
+    "breadcrumb": "FAQ",
+    "eyebrow": "Hilfreiche Informationen",
+    "title": "Häufig gestellte Fragen",
+    "items": [
+      {
+        "q": "Wie reserviere ich einen Tisch?",
+        "a": "Über WhatsApp unter +39 333 387 0292 oder telefonisch, idealerweise 2–3 Tage im Voraus."
+      },
+      {
+        "q": "Wie sind die Öffnungszeiten?",
+        "a": "Montag und Dienstag geschlossen. Mittwoch bis Samstag Abendessen; sonn- und feiertags Mittagessen."
+      },
+      {
+        "q": "Gibt es Optionen bei Allergien?",
+        "a": "Ja, bitte teilen Sie uns Unverträglichkeiten bei der Reservierung mit."
+      },
+      {
+        "q": "Gibt es Parkplätze?",
+        "a": "Ja, ein großer kostenloser Parkplatz auf dem Gelände."
+      },
+      {
+        "q": "Sind Haustiere erlaubt?",
+        "a": "Im Außenbereich willkommen; für den Innenbereich kontaktieren Sie uns bitte vorab."
+      },
+      {
+        "q": "Sind alle Produkte aus eigener Herstellung?",
+        "a": "Ja, Viehzucht, Käserei, Metzgerei und Küche befinden sich alle auf dem Hof."
+      },
+      {
+        "q": "Richten Sie private Feiern aus?",
+        "a": "Ja, sprechen Sie uns gerne für ein individuelles Angebot an."
+      },
+      {
+        "q": "Wo genau liegt die Masseria?",
+        "a": "An der SP237 Richtung Mottola km 6,5, Zona C 76, Noci (BA)."
+      }
+    ]
+  },
+  "recensioni": {
+    "metaTitle": "Bewertungen — Masseria Don Gianvito · Noci",
+    "metaDesc": "Erfahrungsberichte unserer Gäste über die Masseria Don Gianvito.",
+    "breadcrumb": "Bewertungen",
+    "eyebrow": "Stimmen unserer Gäste",
+    "title": "Bewertungen",
+    "items": [
+      {
+        "autore": "Marco R.",
+        "testo": "Ein authentisches Erlebnis. Fleisch und Käse aus eigener Herstellung sind außergewöhnlich.",
+        "luogo": "Bari"
+      },
+      {
+        "autore": "Giulia e Francesco",
+        "testo": "Wunderschöne Atmosphäre, herzlicher Service und unvergessliche hausgemachte Orecchiette.",
+        "luogo": "Taranto"
+      },
+      {
+        "autore": "Famiglia De Luca",
+        "testo": "Wir kommen jeden Sonntagmittag mit den Kindern – ehrliche Küche zu fairen Preisen.",
+        "luogo": "Noci"
+      },
+      {
+        "autore": "Alessandro M.",
+        "testo": "Habe Käse und Wurst an der Theke gekauft – herausragende Handwerksqualität.",
+        "luogo": "Alberobello"
+      }
+    ]
+  }
+}

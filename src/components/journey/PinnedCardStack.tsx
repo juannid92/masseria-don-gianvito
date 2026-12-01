@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -17,6 +18,7 @@ interface Moment {
  * Reduced motion / no JS: le card restano una normale colonna leggibile.
  */
 export function PinnedCardStack({ moments, kicker }: { moments: Moment[]; kicker: string }) {
+  const { t } = useTranslation("journey");
   const root = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -89,7 +91,7 @@ export function PinnedCardStack({ moments, kicker }: { moments: Moment[]; kicker
       ref={root}
       className="pinned-stack"
       data-tone="dark"
-      aria-label="Cinque momenti dell'allevamento"
+      aria-label={t("allevamento.stackAria")}
     >
       <div className="pinned-stack-head journey-shell">
         <p className="journey-kicker">{kicker}</p>
@@ -99,7 +101,7 @@ export function PinnedCardStack({ moments, kicker }: { moments: Moment[]; kicker
       </div>
       <div className="pinned-stack-deck journey-shell">
         {moments.map((m, i) => (
-          <article key={m.label} className="pinned-card" style={{ zIndex: i + 1 }}>
+          <article key={i} className="pinned-card" style={{ zIndex: i + 1 }}>
             <div className="pinned-card-photo">
               <div className={"pinned-card-photo-inner" + (m.image ? " journey-photo" : "")}>
                 {m.image ? (
@@ -112,7 +114,9 @@ export function PinnedCardStack({ moments, kicker }: { moments: Moment[]; kicker
                       loading="lazy"
                       decoding="async"
                     />
-                    <small className="journey-photo-credit">{m.label} · Campagne di Noci</small>
+                    <small className="journey-photo-credit">
+                      {m.label} · {t("allevamento.photoCreditLoc")}
+                    </small>
                   </>
                 ) : (
                   <>
@@ -133,8 +137,8 @@ export function PinnedCardStack({ moments, kicker }: { moments: Moment[]; kicker
       </div>
       <div className="pinned-stack-foot journey-shell" aria-hidden="true">
         <div className="pinned-dots">
-          {moments.map((m, i) => (
-            <span key={m.label} className={`pinned-dot${i === 0 ? " is-active" : ""}`} />
+          {moments.map((_, i) => (
+            <span key={i} className={`pinned-dot${i === 0 ? " is-active" : ""}`} />
           ))}
         </div>
         <div className="pinned-bar">

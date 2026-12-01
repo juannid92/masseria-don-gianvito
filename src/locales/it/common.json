@@ -1,49 +1,181 @@
 {
   "nav": {
     "explore": "Esplora",
-    "storia": "La Storia",
+    "storia": "Storia",
     "luogo": "Il Luogo",
     "filiera": "La Filiera",
     "tavola": "La Tavola",
+    "products": "Prodotti",
     "market": "Market",
     "eventi": "Appuntamenti & Menù",
+    "laMasseria": "La Masseria",
     "chiSiamo": "Chi Siamo",
-    "contatti": "Contatti"
+    "doveSiamo": "Dove Siamo",
+    "contatti": "Contatti",
+    "faq": "FAQ",
+    "recensioni": "Recensioni",
+    "close": "Chiudi",
+    "menu": "Menu",
+    "mainNavAria": "Navigazione principale",
+    "mobileNavAria": "Menu mobile",
+    "drawerAria": "Navigazione della masseria",
+    "homeAria": "Masseria Don Gianvito"
+  },
+  "header": {
+    "placeKicker": "Noci · Puglia"
+  },
+  "anime": {
+    "allevamento": {
+      "nome": "Allevamento",
+      "claim": "La terra e gli animali"
+    },
+    "caseificio": {
+      "nome": "Caseificio",
+      "claim": "Il latte diventa formaggio"
+    },
+    "macelleria": {
+      "nome": "Macelleria",
+      "claim": "La carne, scelta al banco"
+    },
+    "agriturismo": {
+      "nome": "Agriturismo",
+      "claim": "Cucina, tavola e brace"
+    }
+  },
+  "atti": {
+    "manifesto": "Manifesto",
+    "storia": "Storia",
+    "luogo": "Il Luogo",
+    "filiera": "La Filiera",
+    "tavola": "La Tavola",
+    "laVoce": "La Voce",
+    "prenota": "Prenota"
+  },
+  "orari": {
+    "lunedi": "Lunedì",
+    "martedi": "Martedì",
+    "mercoledi": "Mercoledì",
+    "giovedi": "Giovedì",
+    "venerdi": "Venerdì",
+    "sabato": "Sabato",
+    "domenica": "Domenica e festivi",
+    "chiuso": "Chiuso",
+    "cena": "Cena",
+    "pranzo": "Pranzo"
   },
   "footer": {
+    "sopratitolo": "Macelleria · Caseificio · Agriturismo · Allevamento",
+    "claimLine1": "Dalla terra",
+    "claimLine2": "alla tavola.",
+    "description": "Masseria Don Gianvito — masseria del Cinquecento a Noci, sulla strada verso Mottola. Allevamento, caseificio, macelleria e agriturismo in un'unica filiera.",
+    "exploreAria": "Esplora",
+    "exploreTitle": "Esplora",
+    "fourSoulsAria": "Le quattro anime",
+    "fourSoulsTitle": "Le quattro anime",
+    "productsTitle": "Prodotti",
+    "productsSub": "Le nostre produzioni",
+    "marketTitle": "Market",
+    "marketSub": "Prodotti tipici",
+    "eventsTitle": "Appuntamenti & Menù",
+    "eventsSub": "Ricorrenze & pranzo della domenica",
+    "visitTitle": "Visita",
+    "openMaps": "Apri in Maps",
+    "newTabSr": "(si apre in una nuova scheda)",
     "contatti": "Contatti",
     "legal": {
       "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "cookie": "Cookie Policy",
+      "preferences": "Preferenze cookie"
     },
     "copyright": "Società agricola semplice"
   },
   "cta": {
     "prenota": "Prenota",
+    "prenotaCap": "PRENOTA",
     "ordina": "Ordina",
     "scriviWhatsapp": "WhatsApp",
     "chiama": "Chiama"
   },
+  "sticky": {
+    "ariaLabel": "Contatti rapidi",
+    "goMarket": "Vai al Market",
+    "bookWhatsapp": "Prenota su WhatsApp",
+    "call": "Chiama {{tel}}"
+  },
   "error": {
     "notFound": {
+      "pageTitle": "Pagina non trovata — Masseria Don Gianvito",
       "title": "Pagina non trovata",
       "message": "La pagina che cerchi non esiste o è stata spostata.",
-      "cta": "Torna alla home"
+      "cta": "Torna alla Home"
     },
     "generic": {
-      "title": "Qualcosa è andato storto",
-      "message": "Si è verificato un errore. Prova a ricaricare la pagina.",
-      "cta": "Riprova"
+      "eyebrow": "Errore imprevisto",
+      "title": "La pagina non si è caricata correttamente",
+      "message": "Si è verificato un problema durante il caricamento. Puoi riprovare oppure tornare alla pagina principale della masseria.",
+      "cta": "Riprova",
+      "home": "Torna alla Home"
     }
   },
   "cookie": {
+    "title": "La tua privacy",
+    "bodyBefore": "Questo sito usa solo strumenti tecnici necessari al funzionamento. Con il tuo consenso carica anche contenuti di terze parti (la mappa di Google Maps), che possono ricevere il tuo indirizzo IP e impostare cookie. Se non scegli, non viene caricato nulla. Puoi cambiare scelta in ogni momento da «Preferenze cookie» in fondo alla pagina. Maggiori informazioni nella",
+    "and": "e nella",
+    "necessaryTitle": "Necessari",
+    "necessaryDesc": "Ricordano la tua scelta su questo avviso. Non si possono disattivare e non tracciano la navigazione.",
+    "alwaysActive": "Sempre attivi",
+    "mapsTitle": "Mappa (Google Maps)",
+    "mapsDesc": "Mostra la posizione della masseria. Google riceve il tuo indirizzo IP e può impostare cookie.",
+    "reject": "RIFIUTA",
+    "save": "SALVA SCELTA",
+    "customize": "PERSONALIZZA",
+    "accept": "ACCETTA",
+    "closeWithoutSaving": "Chiudi senza modificare",
     "banner": {
       "message": "Questo sito usa solo strumenti tecnici necessari al funzionamento. Con il tuo consenso carica anche contenuti di terze parti (la mappa di Google Maps), che possono ricevere il tuo indirizzo IP e impostare cookie.",
       "accept": "Accetta",
       "preferences": "Preferenze cookie"
     }
   },
+  "prenotaForm": {
+    "eyebrow": "Prenota un tavolo",
+    "title": "Compila il form",
+    "nameLabel": "Nome *",
+    "namePlaceholder": "Mario Rossi",
+    "phoneLabel": "Telefono *",
+    "phonePlaceholder": "+39 333 123 4567",
+    "dateLabel": "Data *",
+    "timeLabel": "Orario *",
+    "timePlaceholder": "Seleziona",
+    "guestsLabel": "Persone *",
+    "guestsPlaceholder": "N.",
+    "personSingular": "persona",
+    "personPlural": "persone",
+    "notesLabel": "Note (allergie, occasioni speciali, ...)",
+    "notesPlaceholder": "Eventuali allergie, richieste particolari, festeggiamenti...",
+    "submitBtn": "PRENOTA TRAMITE WHATSAPP",
+    "redirectHint": "Verrai reindirizzato su WhatsApp con il messaggio già compilato.",
+    "privacyBefore": "I dati inseriti restano nel tuo browser e non vengono salvati dal sito: servono solo a preparare il messaggio. Se indichi allergie o intolleranze, acconsenti a che le usiamo per servirti in sicurezza. Titolare: Masseria Don Gianvito. Maggiori informazioni nella",
+    "waIntro": "Ciao, vorrei prenotare.",
+    "waDate": "Data",
+    "waTime": "Orario",
+    "waGuests": "Persone",
+    "waName": "Nome",
+    "waPhone": "Tel",
+    "waNotes": "Note"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "legalLayout": {
+    "lastUpdate": "Ultimo aggiornamento",
+    "backHome": "Torna alla Home"
+  },
   "reviewBadge": {
-    "reviews": "recensioni"
+    "reviews": "recensioni",
+    "ariaLabel": "Leggi le {{count}} recensioni su Google"
+  },
+  "switcher": {
+    "ariaLabel": "Lingua"
   }
 }

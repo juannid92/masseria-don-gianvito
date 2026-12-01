@@ -1,0 +1,240 @@
+{
+  "overlay": {
+    "backToMap": "← The masseria from above",
+    "chapterLabel": "Chapter {{num}} / 04 · {{name}}",
+    "scrollHint": "Scroll to enter the story ↓",
+    "nextLabel": "{{keyword}} · next {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "The journey starts again",
+    "continue": "Continue the path",
+    "navAria": "The chapters of the masseria",
+    "backToMap": "← Back to the map"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "Livestock Farm",
+      "title": [
+        "First of all,",
+        "the earth."
+      ],
+      "keyword": "Origin",
+      "introduction": "Everything starts with the land and the animals. The rest of the masseria depends on this work.",
+      "moments": [
+        {
+          "label": "The land",
+          "title": "A working countryside.",
+          "body": "The masseria stands in the Noci countryside along the road to Mottola. Fodder, soft wheat, vegetables and fruit grow around the estate and sustain all our activities."
+        },
+        {
+          "label": "The animals",
+          "title": "Cattle, sheep, pigs, horses, poultry.",
+          "body": "Animals live on the estate. Our cattle, a cross between Simmental (Pezzata Rossa) and Friesian, provide milk and meat; the rest of our livestock completes the farm's produce."
+        },
+        {
+          "label": "The seasons",
+          "title": "Seasons guide the work.",
+          "body": "What is sown, when milking takes place, what reaches the kitchen: the land and animals decide. The masseria follows their calendar, never the reverse."
+        },
+        {
+          "label": "The hands",
+          "title": "Daily care.",
+          "body": "Livestock care requires presence every day, even before dawn. It is continuous work carried out by people living and working on site."
+        },
+        {
+          "label": "The bond",
+          "title": "Here begins the supply chain.",
+          "body": "The milk collected each morning goes to the dairy; the meat moves to the butcher shop. Everything stays in one place without middlemen."
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "Dairy",
+      "title": [
+        "White",
+        "takes shape."
+      ],
+      "keyword": "Craft",
+      "introduction": "Milk from the masseria becomes cheese in the very same place where it is produced.",
+      "moments": [
+        {
+          "label": "The milk",
+          "title": "Fresh milk every morning.",
+          "body": "Morning milk arrives straight at the dairy. It is the foundation of our entire cheese production and defines its quality."
+        },
+        {
+          "label": "Working the curd",
+          "title": "A step requiring precision.",
+          "body": "Milk turns into curd worked with precise timing and temperature. Here human experience counts more than any machine."
+        },
+        {
+          "label": "The cheeses",
+          "title": "Mozzarella, nodini, primo sale, ricotta.",
+          "body": "The dairy produces mozzarella, nodini, primo sale and ricotta: fresh daily cheeses in quantities tied to available milk."
+        },
+        {
+          "label": "Time",
+          "title": "Each cheese has its own rhythm.",
+          "body": "Fresh cheeses are enjoyed within days, while aged ones require patience. The dairy respects every timing without rushing."
+        },
+        {
+          "label": "The bond",
+          "title": "From dairy to table.",
+          "body": "Dairy products reach our counter and dining room directly. Tasting them at our table means eating food born inside the same farm."
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "Butcher Shop",
+      "title": [
+        "The moment",
+        "of choice."
+      ],
+      "keyword": "Encounter",
+      "introduction": "Farm-raised meat is chosen directly at the display counter, guided by those who know it best.",
+      "moments": [
+        {
+          "label": "The counter",
+          "title": "An open display counter.",
+          "body": "Meat is displayed and chosen by sight. Alongside fresh cuts, the counter offers our own cured meats."
+        },
+        {
+          "label": "The flame",
+          "title": "The wood embers.",
+          "body": "Part of the cuts is grilled over embers in the agriturismo. The fire is lit well ahead because proper grilling takes time."
+        },
+        {
+          "label": "The cut",
+          "title": "The right cut.",
+          "body": "Choosing the cut depends on cooking method: grill, oven or pan. Our butchers advise on both cooking and portions."
+        },
+        {
+          "label": "The people",
+          "title": "Skill and listening.",
+          "body": "Behind the counter are people who know our farm's meat and how to treat it. Good advice is part of our service."
+        },
+        {
+          "label": "The bond",
+          "title": "From counter to dining room.",
+          "body": "You can buy meat to take home or sit in the agriturismo and enjoy it straight off the embers. The origin is the same."
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "Agriturismo",
+      "title": [
+        "Every path",
+        "leads to the table."
+      ],
+      "keyword": "Sharing",
+      "introduction": "The final stop: the table. Here the estate's produce meets genuine hospitality.",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "Livestock Farm — Masseria Don Gianvito · Noci",
+      "description": "Livestock farming at Masseria Don Gianvito in Noci: animals raised on the very fields that feed them."
+    },
+    "breadcrumb": "Livestock Farm",
+    "stats": [
+      "hectares of open pasture",
+      "head of cattle, sheep & pigs",
+      "farming since"
+    ],
+    "stackAria": "Five moments from the livestock farm",
+    "stackKicker": "Five steps from the farm",
+    "photoCreditLoc": "Noci Countryside",
+    "galleryKicker": "From the fields",
+    "galleryTitle": "Life at the masseria.",
+    "photoAlts": [
+      "Masseria fields between Noci and Mottola with fodder and soft wheat",
+      "Pezzata Rossa and Friesian cattle in the farm pastures",
+      "Farm fields following the rhythm of the seasons",
+      "Daily care for the animals every morning",
+      "From milk to dairy, from meat to butcher shop: all in one place"
+    ],
+    "galleryAlts": [
+      "Cultivated lands surrounding the masseria",
+      "Animals in the open enclosures",
+      "Daily work in the fields",
+      "Scenes from livestock farm life",
+      "Landscape of the Murgia plateau",
+      "Countryside details",
+      "The farm in morning light"
+    ],
+    "nextEyebrow": "Next stop",
+    "nextTitleBefore": "From the barn to the",
+    "nextTitleEm": "dairy",
+    "nextBody": "Freshly milked milk crosses the courtyard. Here the story takes a new form."
+  },
+  "caseificio": {
+    "meta": {
+      "title": "Dairy — Masseria Don Gianvito · Noci",
+      "description": "Artisanal dairy in Noci: milk crafted every morning just steps from the barns."
+    },
+    "breadcrumb": "Dairy",
+    "eyebrowProcess": "The process · Five gestures, five waits",
+    "manifesto": "From milk to cheese, every step takes time that cannot be compressed.",
+    "gestiAria": "The five gestures of the dairy",
+    "eyebrowGesti": "The gestures",
+    "morningWork": "Morning crafting",
+    "eyebrowBanco": "The counter",
+    "galleryTitle": "Cheeses of the masseria.",
+    "galleryAlts": [
+      "Mozzarella, burrata and fresh cheeses on display",
+      "Caciocavallo and provola hanging in the chilled counter",
+      "Display case with aged cheeses and price tags",
+      "Cured meats and cheeses served on painted ceramic plates",
+      "Shop interior with shelves of pasta and taralli",
+      "Cheese making inside the masseria workshop",
+      "Chilled counter with ricotta, stracciatella and primo sale",
+      "Full view of the interior with stone arch and scale",
+      "Overview of the Masseria Don Gianvito farm shop"
+    ],
+    "nextEyebrow": "Next stop",
+    "nextTitleBefore": "From cheese to the",
+    "nextTitleEm": "butcher shop",
+    "nextBody": "Meat, embers, knife cuts. Another rhythm, different hands, the same care."
+  },
+  "macelleria": {
+    "meta": {
+      "title": "Butcher Shop — Masseria Don Gianvito · Noci",
+      "description": "Open-counter butcher shop: farm-raised cuts chosen by sight."
+    },
+    "breadcrumb": "Butcher Shop",
+    "words": [
+      "Embers",
+      "Cut",
+      "Dry-aging",
+      "Knife",
+      "Olive wood",
+      "Fire",
+      "Counter",
+      "Trust"
+    ],
+    "eyebrowStations": "The counter · five stations",
+    "stationsTitle": "Five steps, a single supply chain.",
+    "stationsIntro": "From embers to cut, from advice to pairing at the table. Five gestures that set our meat apart.",
+    "photoAlts": [
+      "Butcher counter displaying farm-raised meat and cured meats",
+      "Steaks and bombette grilling over glowing embers",
+      "Fresh meat cuts selected for grilling, oven or pan",
+      "Interior of the butcher counter at Masseria Don Gianvito",
+      "Meat from counter to agriturismo, grilled over embers and served"
+    ],
+    "galleryEyebrow": "From the counter",
+    "galleryTitle": "Meat, on view.",
+    "galleryAlts": [
+      "Preparing cuts at the butcher counter",
+      "Fresh meat selection",
+      "Meat crafting details",
+      "Fresh cuts displayed on the counter",
+      "The masseria butcher shop counter"
+    ],
+    "nextEyebrow": "Next stop",
+    "nextTitleBefore": "From counter to",
+    "nextTitleEm": "table",
+    "nextBody": "The meat is grilled, the cheese is ready, Altamura bread is on the table. Only guests are missing."
+  }
+}

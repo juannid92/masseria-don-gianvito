@@ -1,1 +1,240 @@
-{}
+{
+  "overlay": {
+    "backToMap": "← Die Masseria von oben",
+    "chapterLabel": "Kapitel {{num}} / 04 · {{name}}",
+    "scrollHint": "Scrollen, um in die Geschichte einzutauchen ↓",
+    "nextLabel": "{{keyword}} · weiter {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "Die Reise beginnt neu",
+    "continue": "Weg fortsetzen",
+    "navAria": "Die Kapitel der Masseria",
+    "backToMap": "← Zurück zur Karte"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "Viehzucht",
+      "title": [
+        "Zuerst kommt",
+        "die Erde."
+      ],
+      "keyword": "Ursprung",
+      "introduction": "Alles beginnt mit der Erde und den Tieren. Der Rest der Masseria baut darauf auf.",
+      "moments": [
+        {
+          "label": "Die Erde",
+          "title": "Ein lebendiges Land.",
+          "body": "Futter, Weichweizen, Gemüse und Obst wachsen auf den Feldern rund um Noci."
+        },
+        {
+          "label": "Die Tiere",
+          "title": "Rinder, Schafe, Schweine, Pferde, Geflügel.",
+          "body": "Unsere Rinder liefern Milch und Fleisch direkt für den eigenen Bedarf."
+        },
+        {
+          "label": "Jahreszeiten",
+          "title": "Die Natur gibt den Takt vor.",
+          "body": "Aussaat, Melken und Küche richten sich stets nach dem Kalender der Natur."
+        },
+        {
+          "label": "Die Hände",
+          "title": "Tägliche Sorgfalt.",
+          "body": "Schon vor Sonnenaufgang kümmern wir uns täglich um die Tiere auf dem Hof."
+        },
+        {
+          "label": "Die Verbindung",
+          "title": "Hier startet der Kreislauf.",
+          "body": "Frische Milch geht in die Käserei, Fleisch in die Metzgerei – ohne Zwischenhändler."
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "Käserei",
+      "title": [
+        "Das Weiß",
+        "nimmt Form an."
+      ],
+      "keyword": "Handwerk",
+      "introduction": "Die Milch wird genau dort zu Käse verarbeitet, wo sie gemolken wird.",
+      "moments": [
+        {
+          "label": "Der Rohstoff",
+          "title": "Jeden Morgen frische Milch.",
+          "body": "Die Morgenmilch gelangt direkt in die hofeigene Käserei."
+        },
+        {
+          "label": "Verarbeitung",
+          "title": "Präzises Handwerk.",
+          "body": "Zeit und Temperatur bestimmen den Bruch, geführt von menschlicher Erfahrung."
+        },
+        {
+          "label": "Die Produkte",
+          "title": "Mozzarella, Nodini, Primo Sale, Ricotta.",
+          "body": "Frischkäse nach täglichem Milchanfall handgefertigt."
+        },
+        {
+          "label": "Die Zeit",
+          "title": "Jeder Käse hat seine Reife.",
+          "body": "Frisches genießt man sofort, Gereiftes wartet in Ruhe."
+        },
+        {
+          "label": "Die Verbindung",
+          "title": "Von der Käserei auf den Tisch.",
+          "body": "Direkt an die Theke und in den Speisesaal ohne Umwege."
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "Metzgerei",
+      "title": [
+        "Der Moment",
+        "der Wahl."
+      ],
+      "keyword": "Begegnung",
+      "introduction": "Hofeigenes Fleisch wählt man direkt an der offenen Theke mit fachkundiger Beratung.",
+      "moments": [
+        {
+          "label": "Die Theke",
+          "title": "Eine offene Auslage.",
+          "body": "Frische Stücke und eigene Wurstwaren auf einen Blick."
+        },
+        {
+          "label": "Die Flamme",
+          "title": "Die Glut.",
+          "body": "Ein Teil der Stücke wird im Agriturismo langsam auf Holzkohle gegrillt."
+        },
+        {
+          "label": "Der Schnitt",
+          "title": "Der richtige Zuschnitt.",
+          "body": "Für Grill, Ofen oder Pfanne – unsere Metzger beraten zu Schnitt und Menge."
+        },
+        {
+          "label": "Die Menschen",
+          "title": "Kompetenz und Zuhören.",
+          "body": "Hinter der Theke stehen Menschen, die jedes Stück Fleisch genau kennen."
+        },
+        {
+          "label": "Die Verbindung",
+          "title": "Von der Theke in den Saal.",
+          "body": "Zum Mitnehmen oder direkt gegrillt im Agriturismo."
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "Agriturismo",
+      "title": [
+        "Jeder Weg",
+        "führt an den Tisch."
+      ],
+      "keyword": "Gemeinschaft",
+      "introduction": "Die letzte Etappe: der Tisch, wo Erzeugnisse auf Gastfreundschaft treffen.",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "Viehzucht — Masseria Don Gianvito · Noci",
+      "description": "Viehzucht auf den eigenen Feldern in Noci."
+    },
+    "breadcrumb": "Viehzucht",
+    "stats": [
+      "Hektar offene Weide",
+      "Tiere (Rinder, Schafe, Schweine)",
+      "auf dem Weg seit"
+    ],
+    "stackAria": "Fünf Momente der Viehzucht",
+    "stackKicker": "Fünf Schritte der Zucht",
+    "photoCreditLoc": "Landschaft bei Noci",
+    "galleryKicker": "Von den Feldern",
+    "galleryTitle": "Das Leben auf der Masseria.",
+    "photoAlts": [
+      "Felder der Masseria",
+      "Rinder im Gehege",
+      "Felder im Wandel der Jahreszeiten",
+      "Tägliche Pflege der Tiere",
+      "Ein geschlossener Hofkreislauf"
+    ],
+    "galleryAlts": [
+      "Felder um die Masseria",
+      "Tiere im Freigehege",
+      "Tägliche Feldarbeit",
+      "Einblicke in die Zucht",
+      "Murgia-Landschaft",
+      "Details auf dem Land",
+      "Morgenlicht auf dem Hof"
+    ],
+    "nextEyebrow": "Nächste Etappe",
+    "nextTitleBefore": "Vom Stall in die",
+    "nextTitleEm": "Käserei",
+    "nextBody": "Die frische Milch überquert den Hof und nimmt neue Gestalt an."
+  },
+  "caseificio": {
+    "meta": {
+      "title": "Käserei — Masseria Don Gianvito · Noci",
+      "description": "Handwerkliche Käserei in Noci."
+    },
+    "breadcrumb": "Käserei",
+    "eyebrowProcess": "Der Prozess · Fünf Handgriffe, fünf Wartezeiten",
+    "manifesto": "Von der Milch zum Käse braucht jeder Schritt Zeit, die man nicht abkürzen kann.",
+    "gestiAria": "Die fünf Handgriffe der Käserei",
+    "eyebrowGesti": "Die Handgriffe",
+    "morningWork": "Morgenarbeit",
+    "eyebrowBanco": "Die Theke",
+    "galleryTitle": "Die Käse der Masseria.",
+    "galleryAlts": [
+      "Mozzarella und Burrata",
+      "Caciocavallo und Provola",
+      "Reifekäse-Vitrine",
+      "Wurstwaren und Käse auf Keramik",
+      "Ladeninneres",
+      "Käseherstellung im Labor",
+      "Kühltheke",
+      "Innenansicht mit Steinbogen",
+      "Überblick Hofladen"
+    ],
+    "nextEyebrow": "Nächste Etappe",
+    "nextTitleBefore": "Vom Käse zur",
+    "nextTitleEm": "Metzgerei",
+    "nextBody": "Fleisch, Glut, Schnitt. Ein anderer Rhythmus, dieselbe Sorgfalt."
+  },
+  "macelleria": {
+    "meta": {
+      "title": "Metzgerei — Masseria Don Gianvito · Noci",
+      "description": "Offene Fleischtheke auf der Masseria in Noci."
+    },
+    "breadcrumb": "Metzgerei",
+    "words": [
+      "Glut",
+      "Schnitt",
+      "Reifung",
+      "Messer",
+      "Olivenholz",
+      "Feuer",
+      "Theke",
+      "Vertrauen"
+    ],
+    "eyebrowStations": "Die Theke · fünf Stationen",
+    "stationsTitle": "Fünf Schritte, eine Lieferkette.",
+    "stationsIntro": "Von der Glut zum Schnitt, von der Beratung an den Tisch.",
+    "photoAlts": [
+      "Fleischtheke der Masseria",
+      "Steaks und Bombette auf dem Grill",
+      "Frische Zuschnitte",
+      "Innenansicht der Metzgerei",
+      "Fleisch direkt vom Grill in den Saal"
+    ],
+    "galleryEyebrow": "An der Theke",
+    "galleryTitle": "Fleisch im Blick.",
+    "galleryAlts": [
+      "Vorbereitung der Zuschnitte",
+      "Auswahl frischen Fleisches",
+      "Details der Verarbeitung",
+      "Frische Stücke",
+      "Theke der Hofmetzgerei"
+    ],
+    "nextEyebrow": "Nächste Etappe",
+    "nextTitleBefore": "Von der Theke an den",
+    "nextTitleEm": "Tisch",
+    "nextBody": "Das Fleisch ist gegrillt, der Käse bereit. Nur die Gäste fehlen noch."
+  }
+}

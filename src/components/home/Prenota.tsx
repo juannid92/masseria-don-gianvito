@@ -23,7 +23,7 @@ import { useTranslation } from "react-i18next";
  */
 
 export function Prenota() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
   const [mappaCliccata, setMappaAttiva] = useState(false);
@@ -235,17 +235,17 @@ export function Prenota() {
         {/* 1 — Titolo e occhiello */}
         <div data-prenota-block style={visibile} className="max-w-3xl">
           <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70 md:text-[11px]">
-            {t("home.prenota.eyebrow")}
+            {t("prenota.eyebrow")}
           </p>
           <h2
             id="prenota-titolo"
             className="mt-6 font-display text-[clamp(2.6rem,7vw,5rem)] leading-[0.95] text-[color:var(--oro-su-scuro)]"
           >
-            {t("home.prenota.titleLine1")}
+            {t("prenota.titleLine1")}
             <br />
-            {t("home.prenota.titleLine2")}
+            {t("prenota.titleLine2")}
             <br />
-            {t("home.prenota.titleLine3")}
+            {t("prenota.titleLine3")}
           </h2>
         </div>
 
@@ -259,7 +259,7 @@ export function Prenota() {
           {/* 2 — Quando siamo aperti */}
           <div data-prenota-block style={visibile}>
             <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70">
-              {t("home.prenota.quandoAperti")}
+              {t("prenota.quandoAperti")}
             </p>
             <ul className="mt-6 space-y-3 border-t border-[color:var(--oro-antico)]/35 pt-6">
               {[1, 2, 3].map((i) => (
@@ -267,19 +267,19 @@ export function Prenota() {
                   key={i}
                   className="border-b border-[color:var(--bianco-calce)]/10 pb-3 text-[17px] leading-relaxed text-[color:var(--bianco-calce)] md:text-[19px]"
                 >
-                  {t(`home.prenota.apertura${i}`)}
+                  {t(`prenota.apertura${i}`)}
                 </li>
               ))}
             </ul>
             <p className="mt-5 text-[15px] leading-relaxed text-[color:var(--bianco-calce)]/75">
-              {t("home.prenota.prenotazioneNota")}
+              {t("prenota.prenotazioneNota")}
             </p>
           </div>
 
           {/* 3 — Come si prenota */}
           <div data-prenota-block style={visibile}>
             <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70">
-              {t("home.prenota.comePrenotare")}
+              {t("prenota.comePrenotare")}
             </p>
             <div className="mt-6 border-t border-[color:var(--oro-antico)]/35 pt-6">
               <ul className="space-y-2">
@@ -298,7 +298,7 @@ export function Prenota() {
                     className="inline-flex min-h-[44px] items-center text-[16px] text-[color:var(--bianco-calce)]/80 underline decoration-[color:var(--oro-antico)] underline-offset-4 transition-colors hover:text-[color:var(--bianco-calce)]"
                     aria-expanded={formAperto}
                   >
-                    {formAperto ? t("home.prenota.formClose") : t("home.prenota.whatsappCta")}
+                    {formAperto ? t("prenota.formClose") : t("prenota.whatsappCta")}
                   </button>
                 </li>
               </ul>
@@ -309,13 +309,13 @@ export function Prenota() {
                   onClick={() => setFormAperto(!formAperto)}
                   className="inline-flex min-h-[52px] w-full items-center justify-center bg-[color:var(--oro-antico)] px-7 font-eyebrow text-[11px] tracking-[0.26em] text-[color:var(--carbone)] transition-opacity hover:opacity-90 sm:w-auto"
                 >
-                  {formAperto ? t("home.prenota.btnChiudi") : t("home.prenota.btnPrenota")}
+                  {formAperto ? t("prenota.btnChiudi") : t("prenota.btnPrenota")}
                 </button>
                 <a
                   href={MASSERIA.telefonoHref}
                   className="inline-flex min-h-[52px] w-full items-center justify-center border border-[color:var(--oro-antico)] px-7 font-eyebrow text-[11px] tracking-[0.26em] text-[color:var(--bianco-calce)] transition-colors hover:bg-[color:var(--oro-antico)]/12 sm:w-auto"
                 >
-                  {t("home.prenota.btnChiama")}
+                  {t("prenota.btnChiama")}
                 </a>
               </div>
 
@@ -331,7 +331,7 @@ export function Prenota() {
           {/* 4 — Dove siamo */}
           <div data-prenota-block style={visibile} className="md:col-span-2">
             <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70">
-              {t("home.prenota.doveSiamo")}
+              {t("prenota.doveSiamo")}
             </p>
             <div className="mt-6 grid gap-10 border-t border-[color:var(--oro-antico)]/35 pt-6 md:grid-cols-2 md:gap-16">
               <div>
@@ -348,8 +348,8 @@ export function Prenota() {
                     rel="noreferrer"
                     className="inline-flex min-h-[44px] items-center border-b border-[color:var(--oro-antico)] font-eyebrow text-[10px] tracking-[0.24em] text-[color:var(--bianco-calce)]"
                   >
-                    {t("home.prenota.apriMaps")}
-                    <span className="sr-only">{t("home.prenota.srNewTab")}</span>
+                    {t("prenota.apriMaps")}
+                    <span className="sr-only">{t("prenota.srNewTab")}</span>
                   </a>
                   <a
                     href={MASSERIA.instagram}
@@ -358,7 +358,7 @@ export function Prenota() {
                     className="inline-flex min-h-[44px] items-center text-[16px] text-[color:var(--bianco-calce)]/80 transition-colors hover:text-[color:var(--bianco-calce)]"
                   >
                     Instagram
-                    <span className="sr-only">{t("home.prenota.srNewTab")}</span>
+                    <span className="sr-only">{t("prenota.srNewTab")}</span>
                   </a>
                   <a
                     href={MASSERIA.facebook}
@@ -367,7 +367,7 @@ export function Prenota() {
                     className="inline-flex min-h-[44px] items-center text-[16px] text-[color:var(--bianco-calce)]/80 transition-colors hover:text-[color:var(--bianco-calce)]"
                   >
                     Facebook
-                    <span className="sr-only">{t("home.prenota.srNewTab")}</span>
+                    <span className="sr-only">{t("prenota.srNewTab")}</span>
                   </a>
                 </div>
                 <p className="mt-6 text-[15px] tabular-nums text-[color:var(--bianco-calce)]/70">
@@ -395,10 +395,10 @@ export function Prenota() {
                     className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[color:var(--bianco-calce)]/[0.04] px-6 text-center transition-colors hover:bg-[color:var(--bianco-calce)]/[0.08]"
                   >
                     <span className="font-eyebrow text-[10px] tracking-[0.28em] text-[color:var(--bianco-calce)]">
-                      {t("home.prenota.mostraMappa")}
+                      {t("prenota.mostraMappa")}
                     </span>
                     <span className="max-w-xs text-[15px] leading-relaxed text-[color:var(--bianco-calce)]/75">
-                      {t("home.prenota.mappaDisclaimer")}
+                      {t("prenota.mappaDisclaimer")}
                     </span>
                   </button>
                 )}

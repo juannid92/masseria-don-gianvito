@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import { JOURNEY, chapterPath } from "@/data/journey";
 import type { AnimaId } from "@/data/masseria";
 
@@ -12,6 +13,7 @@ export function ChapterNavigation({
   compact?: boolean;
   tone?: "dark" | "light";
 }) {
+  const { t } = useTranslation("journey");
   const index = JOURNEY.findIndex((c) => c.id === current);
   const next = JOURNEY[(index + 1) % JOURNEY.length];
   return (
@@ -20,27 +22,27 @@ export function ChapterNavigation({
         {!compact && (
           <>
             <p className="journey-kicker">
-              {index === 3 ? "Il viaggio ricomincia" : "Continua il percorso"} · {next.number} / 04
+              {index === 3 ? t("chapterNav.restart") : t("chapterNav.continue")} · {next.number} / 04
             </p>
             <Link className="journey-next-link" to={chapterPath(next.id)}>
-              <span>{next.name}</span>
+              <span>{t(`chapters.${next.id}.name`, { defaultValue: next.name })}</span>
               <span aria-hidden="true">↗</span>
             </Link>
           </>
         )}
-        <nav aria-label="I capitoli della masseria" className="journey-chapter-nav">
+        <nav aria-label={t("chapterNav.navAria")} className="journey-chapter-nav">
           {JOURNEY.map((c) => (
             <Link
               key={c.id}
               to={chapterPath(c.id)}
               aria-current={current === c.id ? "page" : undefined}
             >
-              <span>{c.number}</span> {c.name}
+              <span>{c.number}</span> {t(`chapters.${c.id}.name`, { defaultValue: c.name })}
             </Link>
           ))}
         </nav>
         <Link to="/" hash="mappa" className="journey-text-link">
-          ← Torna alla mappa
+          {t("chapterNav.backToMap")}
         </Link>
       </div>
     </section>

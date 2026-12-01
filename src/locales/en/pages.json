@@ -1,0 +1,277 @@
+{
+  "homeMeta": {
+    "title": "Masseria Don Gianvito — Livestock Farm, Dairy, Butcher Shop & Agriturismo in Noci",
+    "description": "Sixteenth-century masseria in Noci (BA): own livestock, artisanal dairy, open-counter butcher shop and Murgia agriturismo."
+  },
+  "prodotti": {
+    "metaTitle": "Products from Our Dairy, Butcher Shop & Fields — Masseria Don Gianvito",
+    "metaDesc": "Mozzarella, nodini, primo sale, ricotta, aged cheeses, farm-raised beef cuts, cured meats, soft-wheat focaccia and field vegetables in Noci.",
+    "metaOgDesc": "From dairy to butcher shop and fields: the authentic farm-to-table products of Masseria Don Gianvito in Noci.",
+    "breadcrumb": "Products",
+    "heroEyebrow": "The Masseria Supply Chain",
+    "heroTitleBefore": "Products of the",
+    "heroTitleEm": "Masseria.",
+    "heroDesc": "From milk crafted every morning in our dairy to beef from our Pezzata Rossa and Friesian herd, through to soft wheat and vegetables from the fields around Noci.",
+    "ctaEyebrow": "Buy at the Masseria or Order",
+    "ctaTitle": "Visit us on the provincial road to Mottola",
+    "ctaDesc": "Cheese and meat cut availability varies daily based on morning dairy crafting and the butcher counter. Contact us to check availability or book your shopping.",
+    "ctaWhatsapp": "Message us on WhatsApp",
+    "ctaCall": "Call {{tel}}",
+    "shortChain": "Short Supply Chain · Noci",
+    "tabs": {
+      "caseificio": "01 · Dairy",
+      "macelleria": "02 · Butcher Shop",
+      "campi": "03 · Fields & Oven"
+    },
+    "catHeaders": {
+      "caseificio": {
+        "label": "The Estate Dairy",
+        "desc": "We exclusively process milk from our own barns: hand-spun mozzarella, warm ricotta and aged cheeses."
+      },
+      "macelleria": {
+        "label": "Butcher Shop & Grill",
+        "desc": "Meats from our Pezzata Rossa and Friesian herd, counter preparations and traditional Noci cured meats."
+      },
+      "campi": {
+        "label": "Fields & Bakery Oven (120 Hectares)",
+        "desc": "From soft wheat for our focaccia to vegetables, fruit and fodder grown on the land surrounding the masseria."
+      }
+    },
+    "items": [
+      {
+        "id": "mozzarella",
+        "nome": "Mozzarella & Nodini",
+        "descrizione": "Hand-spun every morning from freshly milked milk in our barns, served warm.",
+        "provenienza": "Estate milk · 0 km",
+        "lavorazione": "Morning hand spinning"
+      },
+      {
+        "id": "burrata-treccia",
+        "nome": "Burrata & Treccia",
+        "descrizione": "Delicate spun-curd pouch with creamy stracciatella and fresh cream heart.",
+        "provenienza": "Estate milk · 0 km",
+        "lavorazione": "Daily crafting"
+      },
+      {
+        "id": "primo-sale",
+        "nome": "Primo Sale",
+        "descrizione": "Fresh soft cheese with delicate raw milk notes, basket-moulded immediately after curdling.",
+        "provenienza": "Estate milk · 0 km",
+        "lavorazione": "Fresh basket curd"
+      },
+      {
+        "id": "ricotta-fresca",
+        "nome": "Morning Ricotta",
+        "descrizione": "Obtained from the hot whey skimming, soft and sweet, served warm or used in homemade desserts.",
+        "provenienza": "Dairy whey · 0 km",
+        "lavorazione": "Hot whey skimming"
+      },
+      {
+        "id": "scamorza",
+        "nome": "White & Smoked Scamorza",
+        "descrizione": "Spun-paste cheese hung in pairs to rest for a few days, plain or lightly smoked.",
+        "provenienza": "Estate milk · 0 km",
+        "lavorazione": "Short hanging maturation"
+      },
+      {
+        "id": "stagionati",
+        "nome": "Caciocavallo & Aged Cheeses",
+        "descrizione": "Spun and semi-cooked cheeses aged slowly in the masseria's maturing room.",
+        "provenienza": "Estate milk · 0 km",
+        "lavorazione": "Aged on the estate"
+      },
+      {
+        "id": "bovino-aziendale",
+        "nome": "Estate Beef Cuts (Pezzata Rossa × Friesian)",
+        "descrizione": "Ribeye, entrecôte and prime cuts from our herd fed with fodder from our own fields.",
+        "provenienza": "Own livestock · Noci",
+        "lavorazione": "Counter cut & dry-aging"
+      },
+      {
+        "id": "bombette",
+        "nome": "Traditional Bombette",
+        "descrizione": "Hand-rolled pork parcels stuffed with our dairy cheese, ready for the wood embers.",
+        "provenienza": "In-house butcher & dairy",
+        "lavorazione": "Daily handmade preparation"
+      },
+      {
+        "id": "salsiccia-fresca",
+        "nome": "Knife-Cut Sausage",
+        "descrizione": "Fresh sausage prepared the Noci way with salt, peppercorns and simple herbs for live embers.",
+        "provenienza": "Masseria butcher shop",
+        "lavorazione": "Artisan blend"
+      },
+      {
+        "id": "tagli-brace",
+        "nome": "Grill Selection",
+        "descrizione": "Cuts chosen straight at the counter for takeaway or evening wood-grilling in the agriturismo.",
+        "provenienza": "Own & local farms",
+        "lavorazione": "Selected at counter"
+      },
+      {
+        "id": "suini-ovini",
+        "nome": "Pork & Lamb Meats",
+        "descrizione": "Fresh Murgia pork and lamb cuts prepared according to weekly farm availability.",
+        "provenienza": "Controlled Murgia chain",
+        "lavorazione": "Traditional cutting"
+      },
+      {
+        "id": "salumi-masseria",
+        "nome": "Estate Cured Meats",
+        "descrizione": "Capocollo, soppressata and salami slowly cured in the fresh air of the Murgia plateau.",
+        "provenienza": "Crafted on the estate",
+        "lavorazione": "Natural curing"
+      },
+      {
+        "id": "focaccia-grano",
+        "nome": "Estate Soft-Wheat Focaccia",
+        "descrizione": "Kneaded with flour from soft wheat grown on our 120 hectares and baked in our oven.",
+        "provenienza": "Soft wheat from our fields",
+        "lavorazione": "Masseria oven"
+      },
+      {
+        "id": "frittelle-calde",
+        "nome": "Fritters & Country Bread",
+        "descrizione": "Puffy fritters served hot at the start of the meal and country loaves baked with estate flour.",
+        "provenienza": "Soft wheat from our fields",
+        "lavorazione": "Daily dough"
+      },
+      {
+        "id": "ortaggi-campo",
+        "nome": "Seasonal Field Vegetables",
+        "descrizione": "Wild greens, chicory, courgettes, peppers and seasonal produce harvested around the masseria.",
+        "provenienza": "Estate garden & fields",
+        "lavorazione": "Seasonal harvest"
+      },
+      {
+        "id": "sottoli-antipasti",
+        "nome": "Garden Preserves & Sides",
+        "descrizione": "Grilled aubergines, peppers and rustic sides accompanying cheeses and cured meats.",
+        "provenienza": "Masseria kitchen",
+        "lavorazione": "Family recipe"
+      },
+      {
+        "id": "frutta-stagione",
+        "nome": "Orchard Fruit",
+        "descrizione": "Fresh fruit picked from estate trees to close the agriturismo meal simply.",
+        "provenienza": "Estate orchard · Noci",
+        "lavorazione": "Picked ripe"
+      },
+      {
+        "id": "foraggi-cereali",
+        "nome": "Fodder & Cereals (120 Hectares)",
+        "descrizione": "The invisible heart of our chain: hay and grains grown on site to nourish our herd daily.",
+        "provenienza": "120 hectares around Noci",
+        "lavorazione": "Estate cultivation"
+      }
+    ]
+  },
+  "chiSiamo": {
+    "metaTitle": "About Us — Masseria Don Gianvito · Noci",
+    "metaDesc": "The story of Masseria Don Gianvito: from the sixteenth century to today, a family raising, crafting and cooking in the Murgia of Noci.",
+    "breadcrumb": "About Us",
+    "eyebrow": "Our story",
+    "titleLine1": "Since the 16th century,",
+    "titleLine2": "the same land.",
+    "p1": "Masseria Don Gianvito began as a rural settlement in the sixteenth century. Since then, generation after generation, this land continues to yield what is served at our table: animals are raised here, milk becomes cheese in our dairy, meat is prepared in our butcher shop and cooked in the agriturismo.",
+    "p2": "We import nothing from outside. Every dish reaching the dining room tells of the daily work of the people who live and work here before the table is set.",
+    "p3": "Registered with the Chamber of Commerce since {{year}}, our farm carries forward an agriculture that never separates production from cooking. Livestock farming, dairy, butcher shop and agriturismo are not separate departments: they are steps in one unified chain."
+  },
+  "doveSiamo": {
+    "metaTitle": "Where We Are — Masseria Don Gianvito · Noci",
+    "metaDesc": "How to reach Masseria Don Gianvito in Noci (BA): directions, map and GPS coordinates in the Murgia.",
+    "breadcrumb": "Where We Are",
+    "eyebrow": "Reach us",
+    "title": "Where we are",
+    "p1": "Masseria Don Gianvito is located on SP237 (former SS377) towards Mottola at km 6.5, Zona C 76, Noci (BA), in the heart of the Bari Murgia between Alberobello and Martina Franca.",
+    "addressTitle": "Address",
+    "coordinatesLabel": "Coordinates",
+    "openMaps": "Open in Google Maps",
+    "callDirections": "Call for directions",
+    "mapTitle": "Map of Masseria Don Gianvito"
+  },
+  "contatti": {
+    "metaTitle": "Contact — Masseria Don Gianvito · Noci",
+    "metaDesc": "Contact Masseria Don Gianvito in Noci (BA): book a table, ask about opening hours, menus and services.",
+    "breadcrumb": "Contact",
+    "eyebrow": "Write or call us",
+    "title": "Contact",
+    "phoneTitle": "Phone",
+    "callNow": "Call now",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "Book a table or request information directly on WhatsApp.",
+    "whatsappBtn": "Book on WhatsApp",
+    "socialTitle": "Social",
+    "hoursTitle": "Opening Hours"
+  },
+  "faq": {
+    "metaTitle": "FAQ — Masseria Don Gianvito · Noci",
+    "metaDesc": "Answers to frequently asked questions on bookings, opening hours, menus, parking and services at Masseria Don Gianvito.",
+    "breadcrumb": "FAQ",
+    "eyebrow": "Useful information",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How do I book a table?",
+        "a": "You can book via WhatsApp at +39 333 387 0292 or by calling directly. We recommend booking 2–3 days ahead, especially for Saturday dinner and Sunday lunch."
+      },
+      {
+        "q": "What are your opening hours?",
+        "a": "We are closed Monday and Tuesday. From Wednesday to Saturday we serve dinner; on Sundays and holidays we serve lunch. Contact us for seasonal variations."
+      },
+      {
+        "q": "Do you cater for food intolerances or allergies?",
+        "a": "Yes, we can adapt dishes for intolerances and allergies. Please mention them when booking so we can prepare accordingly."
+      },
+      {
+        "q": "Is parking available?",
+        "a": "Yes, the masseria has ample free private parking inside the property, accessible directly from the provincial road."
+      },
+      {
+        "q": "Are pets allowed?",
+        "a": "Pets are welcome in the outdoor areas of the masseria. For indoor dining please contact us beforehand."
+      },
+      {
+        "q": "Are your products truly farm-made?",
+        "a": "Yes. Masseria Don Gianvito is a complete farm-to-table estate: we raise our animals, make our cheese in the dairy, prepare meat in our butcher shop and cook everything in our agriturismo."
+      },
+      {
+        "q": "Do you host private events or celebrations?",
+        "a": "Yes, we host private events, company dinners and intimate celebrations. Contact us to discuss your needs."
+      },
+      {
+        "q": "Where is the masseria located?",
+        "a": "We are on SP237 (ex SS377) towards Mottola, km 6.5, Zona C 76, Noci (BA). Full directions and map are on the Where We Are page."
+      }
+    ]
+  },
+  "recensioni": {
+    "metaTitle": "Reviews — Masseria Don Gianvito · Noci",
+    "metaDesc": "What guests say about the agriturismo, dairy and butcher shop at Masseria Don Gianvito in Noci.",
+    "breadcrumb": "Reviews",
+    "eyebrow": "Voices of our guests",
+    "title": "Reviews",
+    "items": [
+      {
+        "autore": "Marco R.",
+        "testo": "An authentic experience. The meat from the in-house butcher is extraordinary, and the dairy cheeses have a taste you won't find anywhere else. You can tell everything starts right here.",
+        "luogo": "Bari"
+      },
+      {
+        "autore": "Giulia e Francesco",
+        "testo": "We celebrated our anniversary here. Lovely atmosphere, kind staff and extraordinary food. The homemade orecchiette are unforgettable.",
+        "luogo": "Taranto"
+      },
+      {
+        "autore": "Famiglia De Luca",
+        "testo": "We bring the kids every Sunday for lunch. They love seeing the animals and we enjoy genuine cooking without shortcuts. Fair pricing for the quality.",
+        "luogo": "Noci"
+      },
+      {
+        "autore": "Alessandro M.",
+        "testo": "I bought cheeses and cured meats at the butcher counter. Top-quality artisanal care. I will definitely return.",
+        "luogo": "Alberobello"
+      }
+    ]
+  }
+}

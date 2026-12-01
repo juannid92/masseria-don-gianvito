@@ -1,1 +1,217 @@
-{}
+{
+  "meta": {
+    "title": "Agriturismo — Masseria Don Gianvito · Noci",
+    "description": "Abende auf der Masseria: eine Reise durch Landschaft, Geschichte und authentische Aromen in der Murgia von Noci.",
+    "ogTitle": "Agriturismo — Masseria Don Gianvito"
+  },
+  "breadcrumb": "Agriturismo",
+  "cinema": {
+    "ariaLabel": "Kapitel 04, Agriturismo",
+    "kickerPrefix": "04 · Agriturismo / {{label}}",
+    "scenes": [
+      {
+        "title": "Der Abend beginnt\nauf dem Land.",
+        "desc": "Die Tafel der Masseria.",
+        "label": "Die Ankunft"
+      },
+      {
+        "title": "Das Licht ändert sich.\nDer Rhythmus verlangsamt.",
+        "desc": "Gastfreundschaft im Herzen des Hofes.",
+        "label": "Die Schwelle"
+      },
+      {
+        "title": "Man betritt\nden Innenhof.",
+        "desc": "Ein Arbeitsort, der Gäste willkommen heißt.",
+        "label": "Der Ort"
+      },
+      {
+        "title": "Dann setzt man sich\nan den Tisch.",
+        "desc": "Küche und Glut mit Produkten aus eigenem Anbau.",
+        "label": "Der Tisch"
+      }
+    ]
+  },
+  "storia": {
+    "eyebrow": "SEIT DEM 16. JAHRHUNDERT",
+    "titleBefore": "Dasselbe Haus,",
+    "titleEm": "dieselbe Erde.",
+    "heroAlt": "Luftaufnahme der Masseria Don Gianvito bei Noci",
+    "capitoli": [
+      {
+        "n": "I",
+        "t": "Das Haus",
+        "d": "Dieselben Mauern seit fünf Jahrhunderten.",
+        "alt": "Luftaufnahme der Masseria Don Gianvito"
+      },
+      {
+        "n": "II",
+        "t": "Die Felder",
+        "d": "Das Land, das alles andere ernährt.",
+        "alt": "Bestellte Felder rund um die Masseria"
+      },
+      {
+        "n": "III",
+        "t": "Die Tiere",
+        "d": "Hier aufgezogen, hier gefüttert.",
+        "alt": "Rinder in den Gehegen der Masseria"
+      },
+      {
+        "n": "IV",
+        "t": "Die Arbeit",
+        "d": "Jeden Tag, bevor der Tisch gedeckt wird.",
+        "alt": "Traktor bei der Arbeit auf den Feldern"
+      }
+    ],
+    "p1": "Die Masseria überdauert die Jahrhunderte und bewahrt die Verbindung von Haus, Feldern, Tieren und Arbeit. Heute öffnet der Agriturismo diese Geschichte für Gäste.",
+    "quote": "Der Tisch kommt nach allem anderen: Viehzucht, Käserei, Metzgerei und Küche.",
+    "salaAlt": "Panoramasaal des Agriturismo Masseria Don Gianvito",
+    "convAlt": "Gesellige Momente am Tisch der Masseria"
+  },
+  "tavola": {
+    "eyebrow": "Der Saal · Ein Abendessen in fünf Akten",
+    "titleLine1": "Hier isst man,",
+    "titleLine2": "was hier entsteht.",
+    "captionPrefix": "Die Tafel der Masseria",
+    "galleryEyebrow": "Unsere Gerichte",
+    "galleryTitle": "Von der Erde auf den Tisch.",
+    "tempi": [
+      {
+        "n": "01",
+        "t": "Tischdecken",
+        "d": "Der Tisch ist bei Ankunft der Gäste bereit.",
+        "caption": "Der Saal empfangsbereit",
+        "alt": "Gedeckter Tisch im Saal der Masseria"
+      },
+      {
+        "n": "02",
+        "t": "Vorspeisen",
+        "d": "Milchprodukte, Wurstwaren und Gemüse: in die Mitte gestellt zum Teilen.",
+        "caption": "Hausgemachte Vorspeisen",
+        "alt": "Vorspeisen der Masseria"
+      },
+      {
+        "n": "03",
+        "t": "Erste Gänge",
+        "d": "Hausgemachte Pasta-Gerichte, heiß serviert.",
+        "caption": "Hausgemachte Pasta",
+        "alt": "Traditionelle apulische Pasta"
+      },
+      {
+        "n": "04",
+        "t": "Hauptgänge",
+        "d": "Fleisch aus unserer Metzgerei, auf Holzkohle gegrillt.",
+        "caption": "Grillgerichte der Masseria",
+        "alt": "Gegrillte Fleischgerichte"
+      },
+      {
+        "n": "05",
+        "t": "Dessert",
+        "d": "Abgerundet mit unserem hausgemachten Dessert.",
+        "caption": "Hausgemachtes Dessert",
+        "alt": "Hausgemachtes Dessert"
+      }
+    ],
+    "galleryAlts": [
+      "Carpaccio mit Käsespänen im Innenhof",
+      "Frische Orecchiette mit Stängelkohl",
+      "Hausgemachte Pasta mit Hofsauce",
+      "Rinderkotelett über glühender Holzkohle",
+      "Hausdessert mit Creme und frischem Obst",
+      "Gesellige Momente am Tisch"
+    ]
+  },
+  "carta": {
+    "eyebrow": "Die Speisekarte",
+    "titleLine1": "Jedes Gericht",
+    "titleLine2": "hat eine Herkunft.",
+    "tabsAria": "Menübereiche",
+    "foot": "Küche und Fleischtheke folgen dem Lauf der Jahreszeiten und der täglichen Verfügbarkeit des Hofes.",
+    "origines": {
+      "allevamento": "Viehzucht",
+      "caseificio": "Käserei",
+      "macelleria": "Metzgerei",
+      "campi": "Felder"
+    },
+    "sections": [
+      {
+        "id": "antipasti",
+        "title": "Zum Auftakt",
+        "items": [
+          {
+            "nome": "Morgenfrische Milchprodukte",
+            "nota": "Mozzarella, Nodini, Primo Sale und frischer Ricotta aus unserer Käserei",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Hausgemachte Wurstwaren",
+            "nota": "Auswahl aus eigener Herstellung in der Hofmetzgerei",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Focaccia, Krapfen & Garten",
+            "nota": "Weichweizenmehl vom Hof und saisonales Gemüse",
+            "da": "campi"
+          }
+        ]
+      },
+      {
+        "id": "brace",
+        "title": "Küche & Holzkohlegrill",
+        "items": [
+          {
+            "nome": "Hausgemachte erste Gänge",
+            "nota": "Warme Gerichte der Murgia-Tradition je nach Saison",
+            "da": "campi"
+          },
+          {
+            "nome": "Ausgewählte Stücke von der Theke",
+            "nota": "Hofeigenes Fleisch vom Grill nach Tagesangebot",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Bombette & Grillwurst",
+            "nota": "Thekenspezialitäten langsam über der Glut gegart",
+            "da": "allevamento"
+          }
+        ]
+      },
+      {
+        "id": "fine",
+        "title": "Zum Abschluss",
+        "items": [
+          {
+            "nome": "Gereifte Käsesorten",
+            "nota": "Mit Geduld in unserer Käserei gereift",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Hausdessert",
+            "nota": "In der Küche des Agriturismo zubereitet",
+            "da": "campi"
+          },
+          {
+            "nome": "Saisonobst",
+            "nota": "Auf den Feldern rund um die Masseria geerntet",
+            "da": "campi"
+          }
+        ]
+      }
+    ]
+  },
+  "prenota": {
+    "eyebrow": "Tisch reservieren",
+    "titleLine1": "Ein Tisch",
+    "titleLine2": "in der Masseria.",
+    "whatsappCta": "Auf WhatsApp schreiben",
+    "orCall": "oder rufen Sie {{tel}} an",
+    "openWhenEyebrow": "Öffnungszeiten",
+    "openMaps": "In Maps öffnen ↗"
+  },
+  "fine": {
+    "eyebrow": "Ende des Weges · 04 / 04",
+    "titleBefore": "Vor dem Tisch",
+    "titleEm": "steht die Arbeit der Masseria.",
+    "navAria": "Die anderen Seelen der Masseria",
+    "restart": "← Zurück zur Übersichtskarte"
+  }
+}

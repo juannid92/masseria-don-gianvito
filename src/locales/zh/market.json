@@ -1,1 +1,57 @@
-{}
+{
+  "meta": {
+    "title": "市集 — 农庄特产 · Masseria Don Gianvito",
+    "description": "Masseria Don Gianvito 特色产品：自养鲜肉、工坊奶酪、风干火腿肠、Senatore Cappelli 面粉、手工意面与新鲜烘焙。支持 WhatsApp 下单送货上门。",
+    "ogDescription": "自养牧场鲜肉、内部乳酪工坊奶酪、风干熟肉、面粉与烘焙，支持 Noci 及周边送货上门。",
+    "twitterDescription": "订购鲜肉、13种口味肉卷 Bombette、手工奶酪与农庄特产，送货上门。"
+  },
+  "breadcrumb": "市集",
+  "hero": {
+    "kicker": "送货上门 · Noci 及周边地区",
+    "titleLine1": "农庄",
+    "titleLine2": "特色市集",
+    "desc": "来自我们牧场的鲜肉、自制乳酪工坊奶酪、风干腌肉、Senatore Cappelli 面粉、手工意面及新鲜烘焙。挑选您的清单并送货到家。"
+  },
+  "filters": {
+    "all": "全部",
+    "categories": {
+      "carne": "鲜肉",
+      "formaggi": "奶酪",
+      "salumi": "风干肉品",
+      "farina": "面粉与意面",
+      "panificio": "烘焙坊"
+    }
+  },
+  "item": {
+    "prevVariant": "上一个口味",
+    "nextVariant": "下一个口味",
+    "variantOf": "{{name}} 的 {{label}}",
+    "defaultVariantLabel": "口味",
+    "priceOnRequest": "价格面议",
+    "addAria": "添加 {{name}}",
+    "infoAria": "咨询 {{name}}",
+    "removeOneAria": "减少一份 {{name}}",
+    "addOneAria": "增加一份 {{name}}",
+    "placeholderPhoto": "产品图片 - {{category}}"
+  },
+  "disclaimer": "所标价格均为每公斤参考价，可能会有浮动。下单前请通过 WhatsApp 或电话确认价格与库存。",
+  "fab": {
+    "itemSingular": "件商品",
+    "itemPlural": "件商品"
+  },
+  "drawer": {
+    "title": "您的订单",
+    "closeAria": "关闭购物袋",
+    "totalLabel": "预估总计",
+    "orderWhatsapp": "通过 WhatsApp 下单",
+    "orCall": "或致电 {{tel}}",
+    "confirmNote": "价格与供货情况需经确认。Noci 区域可送货上门。"
+  },
+  "whatsapp": {
+    "orderIntro": "您好，我想从 Masseria Don Gianvito 市集订购：",
+    "totalLabel": "预估总计：€{{total}}",
+    "deliveryNote": "需送货上门。期待您确认库存与配送时间，谢谢！",
+    "onRequest": "面议",
+    "infoMsg": "您好，我想咨询 Masseria Don Gianvito 市集的“{{name}}”，请问价格、库存及配送情况如何？谢谢！"
+  }
+}

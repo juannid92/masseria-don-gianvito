@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Market — Local Products · Masseria Don Gianvito",
+    "description": "Typical products from Masseria Don Gianvito: meat, cheeses, cured meats, Senatore Cappelli flours, artisan pasta and bakery. Order via WhatsApp with home delivery.",
+    "ogDescription": "Meat from our livestock farm, cheese from our dairy, cured meats, flours and bakery with home delivery in Noci and surroundings.",
+    "twitterDescription": "Order meat, 13-flavour bombette, dairy cheeses and local products from Masseria Don Gianvito with home delivery."
+  },
+  "breadcrumb": "Market",
+  "hero": {
+    "kicker": "Home delivery · Noci & surroundings",
+    "titleLine1": "The Market",
+    "titleLine2": "of the Masseria",
+    "desc": "Meat from our livestock, cheeses from our own dairy, aged cured meats, Senatore Cappelli flours, artisan pasta and fresh bakery goods. Build your order and receive it at home."
+  },
+  "filters": {
+    "all": "All",
+    "categories": {
+      "carne": "Meat",
+      "formaggi": "Cheeses",
+      "salumi": "Cured Meats",
+      "farina": "Flours & Pasta",
+      "panificio": "Bakery"
+    }
+  },
+  "item": {
+    "prevVariant": "Previous option",
+    "nextVariant": "Next option",
+    "variantOf": "{{label}} for {{name}}",
+    "defaultVariantLabel": "Flavour",
+    "priceOnRequest": "Price on request",
+    "addAria": "Add {{name}}",
+    "infoAria": "Info about {{name}}",
+    "removeOneAria": "Remove one {{name}}",
+    "addOneAria": "Add one {{name}}",
+    "placeholderPhoto": "Product photo - {{category}}"
+  },
+  "disclaimer": "Prices listed are per kg and subject to change. Confirm price and availability via WhatsApp or phone before ordering.",
+  "fab": {
+    "itemSingular": "item",
+    "itemPlural": "items"
+  },
+  "drawer": {
+    "title": "Your order",
+    "closeAria": "Close cart",
+    "totalLabel": "Estimated total",
+    "orderWhatsapp": "Order on WhatsApp",
+    "orCall": "Or call {{tel}}",
+    "confirmNote": "Price and availability to be confirmed. Home delivery in the Noci area."
+  },
+  "whatsapp": {
+    "orderIntro": "Hello, I would like to order from Masseria Don Gianvito Market:",
+    "totalLabel": "Estimated total: €{{total}}",
+    "deliveryNote": "Home delivery. Looking forward to confirmation of availability and time. Thank you!",
+    "onRequest": "on request",
+    "infoMsg": "Hello, I would like information on \"{{name}}\" from Masseria Don Gianvito Market. Price, availability and home delivery. Thank you!"
+  }
+}

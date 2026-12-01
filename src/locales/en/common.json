@@ -1,49 +1,181 @@
 {
   "nav": {
     "explore": "Explore",
-    "storia": "Our Story",
+    "storia": "Story",
     "luogo": "The Place",
     "filiera": "Supply Chain",
     "tavola": "The Table",
+    "products": "Products",
     "market": "Market",
     "eventi": "Events & Menus",
+    "laMasseria": "The Masseria",
     "chiSiamo": "About Us",
-    "contatti": "Contact"
+    "doveSiamo": "Where We Are",
+    "contatti": "Contact",
+    "faq": "FAQ",
+    "recensioni": "Reviews",
+    "close": "Close",
+    "menu": "Menu",
+    "mainNavAria": "Main navigation",
+    "mobileNavAria": "Mobile menu",
+    "drawerAria": "Masseria navigation",
+    "homeAria": "Masseria Don Gianvito"
+  },
+  "header": {
+    "placeKicker": "Noci · Puglia"
+  },
+  "anime": {
+    "allevamento": {
+      "nome": "Livestock Farm",
+      "claim": "The land and the animals"
+    },
+    "caseificio": {
+      "nome": "Dairy",
+      "claim": "Milk becomes cheese"
+    },
+    "macelleria": {
+      "nome": "Butcher Shop",
+      "claim": "Meat chosen at the counter"
+    },
+    "agriturismo": {
+      "nome": "Agriturismo",
+      "claim": "Kitchen, table and wood grill"
+    }
+  },
+  "atti": {
+    "manifesto": "Manifesto",
+    "storia": "Story",
+    "luogo": "The Place",
+    "filiera": "Supply Chain",
+    "tavola": "The Table",
+    "laVoce": "The Voice",
+    "prenota": "Book"
+  },
+  "orari": {
+    "lunedi": "Monday",
+    "martedi": "Tuesday",
+    "mercoledi": "Wednesday",
+    "giovedi": "Thursday",
+    "venerdi": "Friday",
+    "sabato": "Saturday",
+    "domenica": "Sunday & holidays",
+    "chiuso": "Closed",
+    "cena": "Dinner",
+    "pranzo": "Lunch"
   },
   "footer": {
+    "sopratitolo": "Butcher Shop · Dairy · Agriturismo · Livestock Farm",
+    "claimLine1": "From the earth",
+    "claimLine2": "to the table.",
+    "description": "Masseria Don Gianvito — sixteenth-century masseria in Noci, on the road to Mottola. Livestock farming, dairy, butcher shop and agriturismo in a single supply chain.",
+    "exploreAria": "Explore",
+    "exploreTitle": "Explore",
+    "fourSoulsAria": "The four souls",
+    "fourSoulsTitle": "The four souls",
+    "productsTitle": "Products",
+    "productsSub": "Our own production",
+    "marketTitle": "Market",
+    "marketSub": "Local products",
+    "eventsTitle": "Events & Menus",
+    "eventsSub": "Holidays & Sunday lunch",
+    "visitTitle": "Visit",
+    "openMaps": "Open in Maps",
+    "newTabSr": "(opens in a new tab)",
     "contatti": "Contact",
     "legal": {
       "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "cookie": "Cookie Policy",
+      "preferences": "Cookie preferences"
     },
     "copyright": "Simple agricultural company"
   },
   "cta": {
     "prenota": "Book",
+    "prenotaCap": "BOOK",
     "ordina": "Order",
     "scriviWhatsapp": "WhatsApp",
     "chiama": "Call"
   },
+  "sticky": {
+    "ariaLabel": "Quick contacts",
+    "goMarket": "Go to Market",
+    "bookWhatsapp": "Book on WhatsApp",
+    "call": "Call {{tel}}"
+  },
   "error": {
     "notFound": {
+      "pageTitle": "Page not found — Masseria Don Gianvito",
       "title": "Page not found",
       "message": "The page you are looking for does not exist or has been moved.",
-      "cta": "Back to home"
+      "cta": "Back to Home"
     },
     "generic": {
-      "title": "Something went wrong",
-      "message": "An error occurred. Please try reloading the page.",
-      "cta": "Try again"
+      "eyebrow": "Unexpected error",
+      "title": "The page did not load properly",
+      "message": "Something went wrong while loading. You can try again or return to the masseria home page.",
+      "cta": "Try again",
+      "home": "Back to Home"
     }
   },
   "cookie": {
+    "title": "Your privacy",
+    "bodyBefore": "This site uses only technical tools necessary for its operation. With your consent it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies. If you make no choice, nothing is loaded. You can change your choice anytime from «Cookie preferences» at the bottom of the page. More information in the",
+    "and": "and in the",
+    "necessaryTitle": "Necessary",
+    "necessaryDesc": "Remember your choice on this notice. They cannot be disabled and do not track your browsing.",
+    "alwaysActive": "Always active",
+    "mapsTitle": "Map (Google Maps)",
+    "mapsDesc": "Shows the location of the masseria. Google receives your IP address and may set cookies.",
+    "reject": "REJECT",
+    "save": "SAVE CHOICE",
+    "customize": "CUSTOMIZE",
+    "accept": "ACCEPT",
+    "closeWithoutSaving": "Close without saving",
     "banner": {
       "message": "This site uses only technical tools necessary for its operation. With your consent, it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies.",
       "accept": "Accept",
       "preferences": "Cookie preferences"
     }
   },
+  "prenotaForm": {
+    "eyebrow": "Book a table",
+    "title": "Fill in the form",
+    "nameLabel": "Name *",
+    "namePlaceholder": "John Smith",
+    "phoneLabel": "Phone *",
+    "phonePlaceholder": "+39 333 123 4567",
+    "dateLabel": "Date *",
+    "timeLabel": "Time *",
+    "timePlaceholder": "Select",
+    "guestsLabel": "Guests *",
+    "guestsPlaceholder": "No.",
+    "personSingular": "guest",
+    "personPlural": "guests",
+    "notesLabel": "Notes (allergies, special occasions, ...)",
+    "notesPlaceholder": "Any allergies, special requests, celebrations...",
+    "submitBtn": "BOOK VIA WHATSAPP",
+    "redirectHint": "You will be redirected to WhatsApp with the message pre-filled.",
+    "privacyBefore": "The details entered remain in your browser and are not stored by the site: they are only used to prepare the message. If you specify allergies or intolerances, you consent to our using them to serve you safely. Controller: Masseria Don Gianvito. More details in our",
+    "waIntro": "Hello, I would like to book a table.",
+    "waDate": "Date",
+    "waTime": "Time",
+    "waGuests": "Guests",
+    "waName": "Name",
+    "waPhone": "Phone",
+    "waNotes": "Notes"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "legalLayout": {
+    "lastUpdate": "Last updated",
+    "backHome": "Back to Home"
+  },
   "reviewBadge": {
-    "reviews": "reviews"
+    "reviews": "reviews",
+    "ariaLabel": "Read the {{count}} reviews on Google"
+  },
+  "switcher": {
+    "ariaLabel": "Language"
   }
 }

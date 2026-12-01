@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Events & Menus — Masseria Don Gianvito",
+    "description": "Christmas, St. Stephen's Day, New Year's Day and Sunday lunch menus at Masseria Don Gianvito in Noci. Book on WhatsApp or call +39 333 387 0292.",
+    "ogDescription": "Holiday and Sunday lunch menus at Masseria Don Gianvito in Noci.",
+    "twitterDescription": "Christmas (€60), Boxing Day (€50), New Year's Day (€60) and Sunday lunch (€40) menus at Masseria Don Gianvito."
+  },
+  "breadcrumb": "Events & Menus",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "Events",
+    "titleLine2": "& menus",
+    "lead": "Festive tables and Sunday lunch. Choose the date, read the menu and book with a message or phone call."
+  },
+  "tabs": {
+    "stageAria": "Event menus",
+    "tablistAria": "Choose event",
+    "weekly": "Every week"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "per person · adults",
+    "bookingRequired": "Reservation required"
+  },
+  "book": {
+    "titleBefore": "Reserve your",
+    "titleEm": "seat at the table",
+    "text": "Message us on WhatsApp or call {{tel}}. Let us know the date and number of guests: we will confirm availability.",
+    "bookBtn": "Book {{nome}}",
+    "callBtn": "Call"
+  },
+  "whatsapp": {
+    "msg": "Hello, I would like to book for \"{{nome}}\" ({{data}}) at Masseria Don Gianvito. Party of ___ guests. Thank you."
+  },
+  "items": {
+    "natale": {
+      "nome": "Christmas",
+      "data": "25 December",
+      "tipo": "Lunch menu",
+      "portate": [
+        {
+          "titolo": "Starters",
+          "testo": "House tastings, hot and cold: eleven small courses"
+        },
+        {
+          "titolo": "First courses",
+          "testo": "Two plated pasta courses, served with crudités"
+        },
+        {
+          "titolo": "Main course",
+          "testo": "Mixed wood grill: veal sausage, pork sausage, bombette and lamb"
+        },
+        {
+          "titolo": "Sides",
+          "testo": "Green salad and roasted potatoes"
+        },
+        {
+          "titolo": "Fruit",
+          "testo": "Seasonal fruit"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Christmas sweets"
+        },
+        {
+          "titolo": "Drinks",
+          "testo": "Water, wine, beer, cola and orangeade · coffee or amaro"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "St. Stephen's Day",
+      "data": "26 December",
+      "tipo": "Lunch menu",
+      "portate": [
+        {
+          "titolo": "Starters",
+          "testo": "House tastings, hot and cold: eleven small courses"
+        },
+        {
+          "titolo": "First courses",
+          "testo": "Two plated pasta courses, served with crudités"
+        },
+        {
+          "titolo": "Main course",
+          "testo": "Mixed wood grill: veal sausage, pork sausage, bombette and lamb"
+        },
+        {
+          "titolo": "Sides",
+          "testo": "Green salad and roasted potatoes"
+        },
+        {
+          "titolo": "Fruit",
+          "testo": "Seasonal fruit"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Christmas sweets"
+        },
+        {
+          "titolo": "Drinks",
+          "testo": "Water, wine, beer, cola and orangeade · coffee or amaro"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "New Year's Day",
+      "data": "1 January",
+      "tipo": "Lunch menu",
+      "portate": [
+        {
+          "titolo": "Starters",
+          "testo": "House tastings, hot and cold: eleven small courses"
+        },
+        {
+          "titolo": "First courses",
+          "testo": "Two plated pasta courses, served with crudités"
+        },
+        {
+          "titolo": "Main course",
+          "testo": "Mixed wood grill: veal sausage, pork sausage, bombette and lamb"
+        },
+        {
+          "titolo": "Sides",
+          "testo": "Green salad and roasted potatoes"
+        },
+        {
+          "titolo": "Fruit",
+          "testo": "Seasonal fruit"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Christmas sweets"
+        },
+        {
+          "titolo": "Drinks",
+          "testo": "Water, wine, beer, cola and orangeade · coffee or amaro"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "Sunday",
+      "data": "Every Sunday at lunch",
+      "tipo": "Lunch menu",
+      "portate": [
+        {
+          "titolo": "Starters",
+          "testo": "House tastings, hot and cold: eleven small courses"
+        },
+        {
+          "titolo": "First courses",
+          "testo": "Two pasta tastings, served with crudités"
+        },
+        {
+          "titolo": "Main course",
+          "testo": "Mixed wood grill: veal sausage, pork sausage, bombette and lamb"
+        },
+        {
+          "titolo": "Sides",
+          "testo": "Green salad and roasted potatoes"
+        },
+        {
+          "titolo": "Fruit",
+          "testo": "Plated seasonal fruit"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Homemade pastries"
+        },
+        {
+          "titolo": "Drinks",
+          "testo": "Water, wine, cola, orangeade and beer"
+        }
+      ]
+    }
+  }
+}

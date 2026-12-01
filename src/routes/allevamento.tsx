@@ -1,28 +1,33 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import { Allevamento } from "@/components/journey/Allevamento";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
+import { DEFAULT_LOCALE, getI18n, type Locale } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 
 export const Route = createFileRoute("/allevamento")({
-  head: () => ({
-    meta: [
-      { title: "Allevamento — Masseria Don Gianvito · Noci" },
-      {
-        name: "description",
-        content:
-          "L'allevamento della Masseria Don Gianvito a Noci: animali cresciuti negli stessi campi che li nutrono.",
-      },
-      { property: "og:title", content: "Allevamento — Masseria Don Gianvito" },
-      { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
-      { property: "og:url", content: getAbsoluteUrl("/allevamento") },
-      { property: "og:type", content: "article" },
-    ],
-    links: [{ rel: "canonical", href: getAbsoluteUrl("/allevamento") }],
-  }),
+  head: (ctx) => {
+    const locale =
+      (ctx?.match?.context as { getLocale?: () => Locale } | undefined)?.getLocale?.() ??
+      DEFAULT_LOCALE;
+    const t = getI18n(locale).getFixedT(locale, "journey");
+    return {
+      meta: [
+        { title: t("allevamento.meta.title") },
+        { name: "description", content: t("allevamento.meta.description") },
+        { property: "og:title", content: t("allevamento.meta.title") },
+        { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
+        { property: "og:url", content: getAbsoluteUrl("/allevamento") },
+        { property: "og:type", content: "article" },
+      ],
+      links: [{ rel: "canonical", href: getAbsoluteUrl("/allevamento") }],
+    };
+  },
   component: AllevamentoPage,
 });
 
 function AllevamentoPage() {
+  const { t } = useTranslation(["journey", "common"]);
   return (
     <>
       <script
@@ -52,7 +57,12 @@ function AllevamentoPage() {
           }),
         }}
       />
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Allevamento" }]} />
+      <Breadcrumb
+        items={[
+          { label: t("common:breadcrumb.home"), href: "/" },
+          { label: t("allevamento.breadcrumb") },
+        ]}
+      />
       <Allevamento />
     </>
   );

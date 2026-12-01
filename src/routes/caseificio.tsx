@@ -1,28 +1,33 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import { Caseificio } from "@/components/journey/Caseificio";
 import { SITE_CONFIG, getAbsoluteUrl } from "@/config/site";
+import { DEFAULT_LOCALE, getI18n, type Locale } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 
 export const Route = createFileRoute("/caseificio")({
-  head: () => ({
-    meta: [
-      { title: "Caseificio — Masseria Don Gianvito · Noci" },
-      {
-        name: "description",
-        content:
-          "Caseificio artigianale a Noci: il latte lavorato ogni mattina a pochi metri dalle stalle.",
-      },
-      { property: "og:title", content: "Caseificio — Masseria Don Gianvito" },
-      { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
-      { property: "og:url", content: getAbsoluteUrl("/caseificio") },
-      { property: "og:type", content: "article" },
-    ],
-    links: [{ rel: "canonical", href: getAbsoluteUrl("/caseificio") }],
-  }),
+  head: (ctx) => {
+    const locale =
+      (ctx?.match?.context as { getLocale?: () => Locale } | undefined)?.getLocale?.() ??
+      DEFAULT_LOCALE;
+    const t = getI18n(locale).getFixedT(locale, "journey");
+    return {
+      meta: [
+        { title: t("caseificio.meta.title") },
+        { name: "description", content: t("caseificio.meta.description") },
+        { property: "og:title", content: t("caseificio.meta.title") },
+        { property: "og:image", content: getAbsoluteUrl(SITE_CONFIG.ogImage) },
+        { property: "og:url", content: getAbsoluteUrl("/caseificio") },
+        { property: "og:type", content: "article" },
+      ],
+      links: [{ rel: "canonical", href: getAbsoluteUrl("/caseificio") }],
+    };
+  },
   component: CaseificioPage,
 });
 
 function CaseificioPage() {
+  const { t } = useTranslation(["journey", "common"]);
   return (
     <>
       <script
@@ -53,7 +58,12 @@ function CaseificioPage() {
           }),
         }}
       />
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Caseificio" }]} />
+      <Breadcrumb
+        items={[
+          { label: t("common:breadcrumb.home"), href: "/" },
+          { label: t("caseificio.breadcrumb") },
+        ]}
+      />
       <Caseificio />
     </>
   );

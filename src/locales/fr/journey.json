@@ -1,1 +1,240 @@
-{}
+{
+  "overlay": {
+    "backToMap": "← La masseria vue d'en haut",
+    "chapterLabel": "Chapitre {{num}} / 04 · {{name}}",
+    "scrollHint": "Faites défiler pour entrer dans le récit ↓",
+    "nextLabel": "{{keyword}} · suivant {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "Le voyage recommence",
+    "continue": "Poursuivre le parcours",
+    "navAria": "Les chapitres de la masseria",
+    "backToMap": "← Retour à la carte"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "Élevage",
+      "title": [
+        "Avant tout,",
+        "la terre."
+      ],
+      "keyword": "Origine",
+      "introduction": "Tout commence par la terre et les animaux. Le reste de la masseria dépend de ce travail.",
+      "moments": [
+        {
+          "label": "La terre",
+          "title": "Une campagne qui travaille.",
+          "body": "La masseria s'élève dans la campagne de Noci, route de Mottola. Fourrage, blé tendre, légumes et fruits y poussent."
+        },
+        {
+          "label": "Les animaux",
+          "title": "Bovins, ovins, porcins, équins, volailles.",
+          "body": "Nos bovins croisés Pie Rouge et Frisonne donnent lait et viande; les autres élevages complètent le domaine."
+        },
+        {
+          "label": "Les saisons",
+          "title": "Les saisons guident le travail.",
+          "body": "Ce que l'on sème, la traite, ce qui arrive en cuisine : la nature décide du calendrier."
+        },
+        {
+          "label": "Les mains",
+          "title": "Un soin quotidien.",
+          "body": "L'élevage demande une présence constante dès avant l'aube par ceux qui vivent sur place."
+        },
+        {
+          "label": "Le lien",
+          "title": "Ici commence la filière.",
+          "body": "Le lait du matin part à la fromagerie ; la viande va à la boucherie sans aucun intermédiaire."
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "Fromagerie",
+      "title": [
+        "Le blanc",
+        "prend forme."
+      ],
+      "keyword": "Geste",
+      "introduction": "Le lait de la masseria devient fromage à l'endroit même où il est produit.",
+      "moments": [
+        {
+          "label": "La matière",
+          "title": "Le lait, chaque matin.",
+          "body": "Le lait trait le matin arrive directement à la fromagerie et garantit la qualité des fromages."
+        },
+        {
+          "label": "Le travail",
+          "title": "Un geste qui demande attention.",
+          "body": "Le caillé se travaille à temps et température précis grâce à l'expérience artisanale."
+        },
+        {
+          "label": "Les produits",
+          "title": "Mozzarella, nodini, primo sale, ricotta.",
+          "body": "Des fromages frais préparés chaque jour selon la quantité de lait disponible."
+        },
+        {
+          "label": "Le temps",
+          "title": "Chaque fromage a son rythme.",
+          "body": "Les frais se dégustent vite, d'autres s'affinent lentement sans jamais presser le temps."
+        },
+        {
+          "label": "Le lien",
+          "title": "De la fromagerie à la table.",
+          "body": "Les laitages rejoignent directement le comptoir et la salle de notre restaurant."
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "Boucherie",
+      "title": [
+        "Le moment",
+        "du choix."
+      ],
+      "keyword": "Rencontre",
+      "introduction": "La viande de l'exploitation se choisit au comptoir, à vue, avec les conseils du boucher.",
+      "moments": [
+        {
+          "label": "Le comptoir",
+          "title": "Un étal à vue.",
+          "body": "La viande et les charcuteries maison sont exposées pour être choisies directement."
+        },
+        {
+          "label": "La flamme",
+          "title": "La braise.",
+          "body": "Une partie des pièces est cuite sur les braises de l'agriturismo allumées longtemps à l'avance."
+        },
+        {
+          "label": "La coupe",
+          "title": "La juste découpe.",
+          "body": "Braise, four ou poêle : nos bouchers vous conseillent sur la pièce et les quantités."
+        },
+        {
+          "label": "Les personnes",
+          "title": "Savoir-faire et écoute.",
+          "body": "Derrière le comptoir travaillent ceux qui connaissent parfaitement la viande de la ferme."
+        },
+        {
+          "label": "Le lien",
+          "title": "Du comptoir à la salle.",
+          "body": "Emportez la viande chez vous ou dégustez-la grillée dans notre salle."
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "Agriturismo",
+      "title": [
+        "Chaque chemin",
+        "mène à table."
+      ],
+      "keyword": "Partage",
+      "introduction": "Dernière étape : la table, où la production rencontre l'hospitalité.",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "Élevage — Masseria Don Gianvito · Noci",
+      "description": "L'élevage de la Masseria Don Gianvito à Noci."
+    },
+    "breadcrumb": "Élevage",
+    "stats": [
+      "hectares de pâturage ouvert",
+      "têtes entre bovins, ovins, porcins",
+      "en activité depuis"
+    ],
+    "stackAria": "Cinq moments de l'élevage",
+    "stackKicker": "Cinq étapes depuis l'élevage",
+    "photoCreditLoc": "Campagne de Noci",
+    "galleryKicker": "Des champs",
+    "galleryTitle": "La vie à la masseria.",
+    "photoAlts": [
+      "Les terres de la masseria entre Noci et Mottola",
+      "Bovins Pie Rouge et Frisonne dans les enclos",
+      "Les champs de la masseria au fil des saisons",
+      "Le soin quotidien des animaux chaque matin",
+      "Du lait à la fromagerie, de la viande à la boucherie"
+    ],
+    "galleryAlts": [
+      "Terres cultivées autour de la masseria",
+      "Animaux dans les enclos en plein air",
+      "Travail quotidien dans les champs",
+      "Scènes de vie à l'élevage",
+      "Paysage des Murges",
+      "Détails de la campagne",
+      "L'élevage dans la lumière du matin"
+    ],
+    "nextEyebrow": "Étape suivante",
+    "nextTitleBefore": "De l'étable à la",
+    "nextTitleEm": "fromagerie",
+    "nextBody": "Le lait tout juste trait traverse la cour pour prendre forme."
+  },
+  "caseificio": {
+    "meta": {
+      "title": "Fromagerie — Masseria Don Gianvito · Noci",
+      "description": "Fromagerie artisanale à Noci."
+    },
+    "breadcrumb": "Fromagerie",
+    "eyebrowProcess": "Le processus · Cinq gestes, cinq attentes",
+    "manifesto": "Du lait au fromage, chaque étape demande un temps incompressible.",
+    "gestiAria": "Les cinq gestes de la fromagerie",
+    "eyebrowGesti": "Les gestes",
+    "morningWork": "Travail du matin",
+    "eyebrowBanco": "Le comptoir",
+    "galleryTitle": "Les fromages de la masseria.",
+    "galleryAlts": [
+      "Mozzarella, burrata et fromages frais exposés",
+      "Caciocavallo et provola suspendus",
+      "Vitrine de fromages affinés",
+      "Charcuteries et fromages sur plats en céramique",
+      "Intérieur de la boutique avec pâtes et taralli",
+      "Fabrication des fromages au laboratoire",
+      "Comptoir frais avec ricotta, stracciatella et primo sale",
+      "Vue intérieure avec arche en pierre",
+      "Panorama de la boutique Masseria Don Gianvito"
+    ],
+    "nextEyebrow": "Étape suivante",
+    "nextTitleBefore": "Du fromage à la",
+    "nextTitleEm": "boucherie",
+    "nextBody": "La viande, la braise, la coupe. Un autre rythme, le même soin."
+  },
+  "macelleria": {
+    "meta": {
+      "title": "Boucherie — Masseria Don Gianvito · Noci",
+      "description": "Boucherie à étal ouvert à Noci."
+    },
+    "breadcrumb": "Boucherie",
+    "words": [
+      "Braise",
+      "Coupe",
+      "Maturation",
+      "Couteau",
+      "Olivier",
+      "Feu",
+      "Comptoir",
+      "Confiance"
+    ],
+    "eyebrowStations": "Le comptoir · cinq stations",
+    "stationsTitle": "Cinq passages, une seule filière.",
+    "stationsIntro": "De la braise à la coupe, du conseil à la table. Cinq gestes essentiels.",
+    "photoAlts": [
+      "Le comptoir de boucherie avec viandes et charcuteries",
+      "Côtes et bombette sur la grille au-dessus des braises",
+      "Coupes fraîches choisies au comptoir",
+      "Intérieur de la boucherie Masseria Don Gianvito",
+      "La viande du comptoir à l'agriturismo"
+    ],
+    "galleryEyebrow": "Du comptoir",
+    "galleryTitle": "La viande, à vue.",
+    "galleryAlts": [
+      "Préparation des coupes au comptoir",
+      "Sélection de viande fraîche",
+      "Détails de découpe artisanale",
+      "Morceaux frais exposés",
+      "Le comptoir de boucherie de la masseria"
+    ],
+    "nextEyebrow": "Étape suivante",
+    "nextTitleBefore": "Du comptoir à la",
+    "nextTitleEm": "table",
+    "nextBody": "La viande est grillée, le fromage est prêt. Il ne manque plus que vous."
+  }
+}

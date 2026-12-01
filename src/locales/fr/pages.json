@@ -1,0 +1,277 @@
+{
+  "homeMeta": {
+    "title": "Masseria Don Gianvito — Élevage, fromagerie, boucherie et agriturismo à Noci",
+    "description": "Masseria du XVIe siècle à Noci (BA) : élevage propre, fromagerie artisanale, boucherie à vue et agriturismo."
+  },
+  "prodotti": {
+    "metaTitle": "Produits de la Fromagerie, Boucherie et des Champs — Masseria Don Gianvito",
+    "metaDesc": "Mozzarella, nodini, primo sale, ricotta, fromages affinés, viandes bovines propres, charcuterie et boulangerie à Noci.",
+    "metaOgDesc": "De la fromagerie à la boucherie et aux champs : les produits authentiques de Masseria Don Gianvito.",
+    "breadcrumb": "Produits",
+    "heroEyebrow": "La Filière de la Masseria",
+    "heroTitleBefore": "Les Produits de la",
+    "heroTitleEm": "Masseria.",
+    "heroDesc": "Du lait travaillé chaque matin en fromagerie à la viande de notre élevage, jusqu'au blé tendre et aux légumes des champs autour de Noci.",
+    "ctaEyebrow": "Acheter sur place ou Commander",
+    "ctaTitle": "Rendez-nous visite sur la route de Mottola",
+    "ctaDesc": "La disponibilité des fromages et des viandes varie chaque jour. Contactez-nous pour vérifier ou réserver votre commande.",
+    "ctaWhatsapp": "Écrire sur WhatsApp",
+    "ctaCall": "Appeler {{tel}}",
+    "shortChain": "Circuit Court · Noci",
+    "tabs": {
+      "caseificio": "01 · Fromagerie",
+      "macelleria": "02 · Boucherie",
+      "campi": "03 · Champs & Four"
+    },
+    "catHeaders": {
+      "caseificio": {
+        "label": "La Fromagerie sur place",
+        "desc": "Nous transformons uniquement le lait de nos étables : pâte filée à la main, ricotta chaude et fromages affinés."
+      },
+      "macelleria": {
+        "label": "Boucherie et Grill",
+        "desc": "Viandes de notre élevage bovin, préparations artisanales et charcuterie traditionnelle de Noci."
+      },
+      "campi": {
+        "label": "Champs et Four (120 Hectares)",
+        "desc": "Du blé tendre de notre focaccia aux légumes, fruits et fourrages cultivés autour de la masseria."
+      }
+    },
+    "items": [
+      {
+        "id": "mozzarella",
+        "nome": "Mozzarella et Nodini",
+        "descrizione": "Pâte filée à la main chaque matin avec le lait fraîchement trait à la ferme.",
+        "provenienza": "Lait du domaine · 0 km",
+        "lavorazione": "Filage manuel matinal"
+      },
+      {
+        "id": "burrata-treccia",
+        "nome": "Burrata et Treccia",
+        "descrizione": "Fine enveloppe de pâte filée au cœur crémeux de stracciatella et crème fraîche.",
+        "provenienza": "Lait du domaine · 0 km",
+        "lavorazione": "Fabrication quotidienne"
+      },
+      {
+        "id": "primo-sale",
+        "nome": "Primo Sale",
+        "descrizione": "Fromage frais à pâte tendre, moulé en faisselle juste après caillage.",
+        "provenienza": "Lait du domaine · 0 km",
+        "lavorazione": "Caillé frais en faisselle"
+      },
+      {
+        "id": "ricotta-fresca",
+        "nome": "Ricotta du Matin",
+        "descrizione": "Issue du petit-lait chaud, douce et onctueuse, servie tiède.",
+        "provenienza": "Petit-lait du domaine · 0 km",
+        "lavorazione": "Affleurement à chaud"
+      },
+      {
+        "id": "scamorza",
+        "nome": "Scamorza Blanche et Fumée",
+        "descrizione": "Pâte filée séchée quelques jours par paires, nature ou légèrement fumée.",
+        "provenienza": "Lait du domaine · 0 km",
+        "lavorazione": "Courte maturation"
+      },
+      {
+        "id": "stagionati",
+        "nome": "Caciocavallo et Affinés",
+        "descrizione": "Fromages affinés lentement dans la cave de la masseria.",
+        "provenienza": "Lait du domaine · 0 km",
+        "lavorazione": "Affinage au domaine"
+      },
+      {
+        "id": "bovino-aziendale",
+        "nome": "Coupes Bovines (Pie Rouge × Frisonne)",
+        "descrizione": "Côtes et morceaux nobles issus de notre troupeau nourri avec nos fourrages.",
+        "provenienza": "Élevage propre · Noci",
+        "lavorazione": "Découpe & maturation"
+      },
+      {
+        "id": "bombette",
+        "nome": "Bombette Traditionnelles",
+        "descrizione": "Roulés préparés à la main au comptoir avec notre fromage, prêts pour la braise.",
+        "provenienza": "Boucherie & fromagerie internes",
+        "lavorazione": "Fait main chaque jour"
+      },
+      {
+        "id": "salsiccia-fresca",
+        "nome": "Saucisse au Couteau",
+        "descrizione": "Saucisse fraîche façon Noci au sel et poivre en grains pour la braise.",
+        "provenienza": "Boucherie de la masseria",
+        "lavorazione": "Mélange artisanal"
+      },
+      {
+        "id": "tagli-brace",
+        "nome": "Sélection pour la Braise",
+        "descrizione": "Morceaux choisis au comptoir à emporter ou grillés le soir à l'agriturismo.",
+        "provenienza": "Élevage propre et local",
+        "lavorazione": "Choix direct au comptoir"
+      },
+      {
+        "id": "suini-ovini",
+        "nome": "Viandes de Porc et d'Agneau",
+        "descrizione": "Coupes fraîches de porc et d'agneau de la Murgia selon arrivage hebdomadaire.",
+        "provenienza": "Filière contrôlée",
+        "lavorazione": "Découpe traditionnelle"
+      },
+      {
+        "id": "salumi-masseria",
+        "nome": "Charcuterie Affinée Maison",
+        "descrizione": "Capocollo et soppressata affinés naturellement à l'air du plateau des trulli.",
+        "provenienza": "Élaboré sur place",
+        "lavorazione": "Séchage naturel"
+      },
+      {
+        "id": "focaccia-grano",
+        "nome": "Focaccia de Blé Tendre",
+        "descrizione": "Pétrie avec la farine de blé cultivée sur nos 120 hectares et cuite au four.",
+        "provenienza": "Blé tendre de nos champs",
+        "lavorazione": "Four de la masseria"
+      },
+      {
+        "id": "frittelle-calde",
+        "nome": "Beignets et Pains Maison",
+        "descrizione": "Beignets servis chauds en début de repas et pains rustiques maison.",
+        "provenienza": "Blé tendre de nos champs",
+        "lavorazione": "Pâte du jour"
+      },
+      {
+        "id": "ortaggi-campo",
+        "nome": "Légumes de Saison",
+        "descrizione": "Chicorée, courgettes, poivrons et légumes récoltés autour de la masseria.",
+        "provenienza": "Potager et champs",
+        "lavorazione": "Récolte de saison"
+      },
+      {
+        "id": "sottoli-antipasti",
+        "nome": "Conserves et Accompagnements",
+        "descrizione": "Légumes grillés et préparations paysannes accompagnant fromages et salaisons.",
+        "provenienza": "Cuisine de la masseria",
+        "lavorazione": "Recette familiale"
+      },
+      {
+        "id": "frutta-stagione",
+        "nome": "Fruits du Verger",
+        "descrizione": "Fruits frais cueillis dans le verger de la propriété.",
+        "provenienza": "Verger propre · Noci",
+        "lavorazione": "Cueillette à maturité"
+      },
+      {
+        "id": "foraggi-cereali",
+        "nome": "Fourrages et Céréales (120 Ha)",
+        "descrizione": "Foin et céréales cultivés sur place pour nourrir notre troupeau chaque jour.",
+        "provenienza": "120 ha autour de Noci",
+        "lavorazione": "Culture du domaine"
+      }
+    ]
+  },
+  "chiSiamo": {
+    "metaTitle": "À propos — Masseria Don Gianvito · Noci",
+    "metaDesc": "L'histoire de la Masseria Don Gianvito : du XVIe siècle à aujourd'hui à Noci.",
+    "breadcrumb": "À propos",
+    "eyebrow": "Notre histoire",
+    "titleLine1": "Depuis le XVIe siècle,",
+    "titleLine2": "la même terre.",
+    "p1": "La Masseria Don Gianvito est née comme domaine rural au XVIe siècle. Depuis lors, génération après génération, cette terre produit tout ce qui arrive à table : élevage sur place, fromagerie interne, boucherie et agriturismo.",
+    "p2": "Nous n'importons rien de l'extérieur. Chaque plat raconte le travail quotidien de ceux qui vivent et travaillent ici.",
+    "p3": "Inscrite à la Chambre de Commerce depuis {{year}}, la masseria perpétue une agriculture qui ne sépare jamais la production de la cuisine."
+  },
+  "doveSiamo": {
+    "metaTitle": "Nous trouver — Masseria Don Gianvito · Noci",
+    "metaDesc": "Itinéraire, carte et coordonnées GPS de la Masseria Don Gianvito à Noci (BA).",
+    "breadcrumb": "Nous trouver",
+    "eyebrow": "Nous rejoindre",
+    "title": "Où nous sommes",
+    "p1": "La Masseria Don Gianvito se trouve sur la SP237 (ex SS377) direction Mottola, km 6,5, Zona C 76, à Noci (BA), au cœur de la Murgia.",
+    "addressTitle": "Adresse",
+    "coordinatesLabel": "Coordonnées",
+    "openMaps": "Ouvrir dans Google Maps",
+    "callDirections": "Appeler pour l'itinéraire",
+    "mapTitle": "Carte Masseria Don Gianvito"
+  },
+  "contatti": {
+    "metaTitle": "Contact — Masseria Don Gianvito · Noci",
+    "metaDesc": "Contactez Masseria Don Gianvito à Noci : réservations, horaires, menus et services.",
+    "breadcrumb": "Contact",
+    "eyebrow": "Écrivez ou appelez-nous",
+    "title": "Contact",
+    "phoneTitle": "Téléphone",
+    "callNow": "Appeler",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "Réservez une table ou demandez des informations directement sur WhatsApp.",
+    "whatsappBtn": "Réserver sur WhatsApp",
+    "socialTitle": "Réseaux sociaux",
+    "hoursTitle": "Horaires"
+  },
+  "faq": {
+    "metaTitle": "FAQ — Masseria Don Gianvito · Noci",
+    "metaDesc": "Réponses aux questions fréquentes sur les réservations, horaires et services.",
+    "breadcrumb": "FAQ",
+    "eyebrow": "Informations utiles",
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Comment réserver une table ?",
+        "a": "Vous pouvez réserver via WhatsApp au +39 333 387 0292 ou par téléphone, idéalement 2 à 3 jours à l'avance."
+      },
+      {
+        "q": "Quels sont les horaires d'ouverture ?",
+        "a": "Fermé lundi et mardi. Dîner du mercredi au samedi ; déjeuner le dimanche et les jours fériés."
+      },
+      {
+        "q": "Proposez-vous des options pour allergies ?",
+        "a": "Oui, merci de nous signaler vos intolérances lors de la réservation."
+      },
+      {
+        "q": "Y a-t-il un parking ?",
+        "a": "Oui, grand parking gratuit sur la propriété."
+      },
+      {
+        "q": "Les animaux sont-ils admis ?",
+        "a": "Oui dans les espaces extérieurs ; contactez-nous pour l'intérieur."
+      },
+      {
+        "q": "Vos produits sont-ils vraiment faits maison ?",
+        "a": "Oui, toute la filière (élevage, fromagerie, boucherie et cuisine) est intégrée sur place."
+      },
+      {
+        "q": "Organisez-vous des événements privés ?",
+        "a": "Oui, contactez-nous pour un devis personnalisé."
+      },
+      {
+        "q": "Où se situe exactement la masseria ?",
+        "a": "Sur la SP237 ex SS377 vers Mottola km 6,5, Zona C 76, Noci (BA)."
+      }
+    ]
+  },
+  "recensioni": {
+    "metaTitle": "Avis — Masseria Don Gianvito · Noci",
+    "metaDesc": "Ce que disent nos hôtes de la Masseria Don Gianvito à Noci.",
+    "breadcrumb": "Avis",
+    "eyebrow": "La voix de nos hôtes",
+    "title": "Avis",
+    "items": [
+      {
+        "autore": "Marco R.",
+        "testo": "Une expérience authentique. La viande de la boucherie et les fromages de la fromagerie sont exceptionnels.",
+        "luogo": "Bari"
+      },
+      {
+        "autore": "Giulia e Francesco",
+        "testo": "Nous avons fêté notre anniversaire ici. Cadre magnifique, accueil chaleureux et orecchiette inoubliables.",
+        "luogo": "Taranto"
+      },
+      {
+        "autore": "Famiglia De Luca",
+        "testo": "Nous venons chaque dimanche midi avec les enfants : vraie cuisine du terroir et rapport qualité-prix honnête.",
+        "luogo": "Noci"
+      },
+      {
+        "autore": "Alessandro M.",
+        "testo": "J'ai acheté fromages et charcuteries au comptoir. Soin artisanal remarquable.",
+        "luogo": "Alberobello"
+      }
+    ]
+  }
+}

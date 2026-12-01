@@ -1,1 +1,177 @@
-{}
+{
+  "meta": {
+    "title": "节庆活动与菜单 — Masseria Don Gianvito",
+    "description": "位于 Noci 的 Masseria Don Gianvito 圣诞、节礼日、元旦及周日午餐菜单。通过 WhatsApp 或致电 333 387 0292 预订。",
+    "ogDescription": "Masseria Don Gianvito 节庆活动与周日午餐菜单海报。",
+    "twitterDescription": "圣诞菜单 (€60)、节礼日 (€50)、元旦 (€60) 与周日午餐 (€40)。"
+  },
+  "breadcrumb": "节庆与菜单",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "节庆活动",
+    "titleLine2": "& 菜单",
+    "lead": "节庆盛宴与周日午餐。选择日期、浏览菜单，通过消息或电话轻松预订。"
+  },
+  "tabs": {
+    "stageAria": "活动菜单",
+    "tablistAria": "选择活动",
+    "weekly": "每周日"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "每位 · 成人",
+    "bookingRequired": "需提前预订"
+  },
+  "book": {
+    "titleBefore": "预订您的",
+    "titleEm": "农庄餐位",
+    "text": "请发送 WhatsApp 消息或致电 {{tel}}，告诉我们活动日期与用餐人数，我们将为您确认餐位。",
+    "bookBtn": "预订 {{nome}}",
+    "callBtn": "致电"
+  },
+  "whatsapp": {
+    "msg": "您好，我想预订 Masseria Don Gianvito 的“{{nome}}”({{data}})，共 ___ 位。谢谢。"
+  },
+  "items": {
+    "natale": {
+      "nome": "圣诞节",
+      "data": "12月25日",
+      "tipo": "午餐菜单",
+      "portate": [
+        {
+          "titolo": "前菜",
+          "testo": "农庄冷热风味拼盘：十一道精致小食"
+        },
+        {
+          "titolo": "头盘主食",
+          "testo": "两道手工意面佐生鲜时蔬"
+        },
+        {
+          "titolo": "主菜",
+          "testo": "炭烤拼盘：小牛肉肠、猪肉肠、Bombette 肉卷与羊肉"
+        },
+        {
+          "titolo": "配菜",
+          "testo": "生菜沙拉与烤土豆"
+        },
+        {
+          "titolo": "水果",
+          "testo": "时令鲜果"
+        },
+        {
+          "titolo": "甜点",
+          "testo": "圣诞节庆甜点"
+        },
+        {
+          "titolo": "饮品",
+          "testo": "水、葡萄酒、啤酒、可乐、橙汁 · 咖啡或利口酒"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "圣斯德望日",
+      "data": "12月26日",
+      "tipo": "午餐菜单",
+      "portate": [
+        {
+          "titolo": "前菜",
+          "testo": "农庄冷热风味拼盘：十一道精致小食"
+        },
+        {
+          "titolo": "头盘主食",
+          "testo": "两道手工意面佐生鲜时蔬"
+        },
+        {
+          "titolo": "主菜",
+          "testo": "炭烤拼盘：小牛肉肠、猪肉肠、Bombette 肉卷与羊肉"
+        },
+        {
+          "titolo": "配菜",
+          "testo": "生菜沙拉与烤土豆"
+        },
+        {
+          "titolo": "水果",
+          "testo": "时令鲜果"
+        },
+        {
+          "titolo": "甜点",
+          "testo": "圣诞节庆甜点"
+        },
+        {
+          "titolo": "饮品",
+          "testo": "水、葡萄酒、啤酒、可乐、橙汁 · 咖啡或利口酒"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "元旦",
+      "data": "1月1日",
+      "tipo": "午餐菜单",
+      "portate": [
+        {
+          "titolo": "前菜",
+          "testo": "农庄冷热风味拼盘：十一道精致小食"
+        },
+        {
+          "titolo": "头盘主食",
+          "testo": "两道手工意面佐生鲜时蔬"
+        },
+        {
+          "titolo": "主菜",
+          "testo": "炭烤拼盘：小牛肉肠、猪肉肠、Bombette 肉卷与羊肉"
+        },
+        {
+          "titolo": "配菜",
+          "testo": "生菜沙拉与烤土豆"
+        },
+        {
+          "titolo": "水果",
+          "testo": "时令鲜果"
+        },
+        {
+          "titolo": "甜点",
+          "testo": "圣诞节庆甜点"
+        },
+        {
+          "titolo": "饮品",
+          "testo": "水、葡萄酒、啤酒、可乐、橙汁 · 咖啡或利口酒"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "周日午餐",
+      "data": "每周日午间",
+      "tipo": "午餐菜单",
+      "portate": [
+        {
+          "titolo": "前菜",
+          "testo": "农庄冷热风味拼盘：十一道精致小食"
+        },
+        {
+          "titolo": "头盘主食",
+          "testo": "两道手工意面赏味佐生鲜时蔬"
+        },
+        {
+          "titolo": "主菜",
+          "testo": "炭烤拼盘：小牛肉肠、猪肉肠、Bombette 肉卷与羊肉"
+        },
+        {
+          "titolo": "配菜",
+          "testo": "生菜沙拉与烤土豆"
+        },
+        {
+          "titolo": "水果",
+          "testo": "时令鲜果盘"
+        },
+        {
+          "titolo": "甜点",
+          "testo": "自制风味小点"
+        },
+        {
+          "titolo": "饮品",
+          "testo": "水、葡萄酒、可乐、橙汁与啤酒"
+        }
+      ]
+    }
+  }
+}

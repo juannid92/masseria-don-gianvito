@@ -1,23 +1,51 @@
 import { createStart, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
-import { SUPPORTED_LOCALES, DEFAULT_LOCALE } from "./lib/i18n";
+import { DEFAULT_LOCALE, isValidLocale } from "./lib/i18n";
+
+function getCookieValue(cookieHeader: string | null, name: string): string | null {
+  if (!cookieHeader) return null;
+  for (const part of cookieHeader.split(";")) {
+    const [k, ...v] = part.trim().split("=");
+    if (k === name) return decodeURIComponent(v.join("="));
+  }
+  return null;
+}
 
 const localeMiddleware = createMiddleware().server(async ({ request, next }) => {
   const url = new URL(request.url);
+
+  // Canonicalize explicit `/it` or `/it/*` URLs to prefixless Italian routes.
+  if (url.pathname === "/it" || url.pathname.startsWith("/it/")) {
+    const targetPath = url.pathname.slice(3) || "/";
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `${targetPath}${url.search}` },
+    });
+  }
+
   if (url.pathname !== "/") return next();
+
+  // Respect explicit user preference saved in cookie first so choosing IT never redirects back.
+  const cookieLang = getCookieValue(request.headers.get("Cookie"), "i18n_lang")?.toLowerCase();
+  if (cookieLang && isValidLocale(cookieLang)) {
+    if (cookieLang === DEFAULT_LOCALE) return next();
+    return new Response(null, {
+      status: 302,
+      headers: { Location: `/${cookieLang}${url.search}` },
+    });
+  }
 
   const acceptLanguage = request.headers.get("Accept-Language");
   if (!acceptLanguage) return next();
 
-  // shortcut: only checks first language tag; upgrade to full negotiation when needed
   const firstLang = acceptLanguage.split(",")[0]?.split("-")[0]?.trim().toLowerCase();
   if (!firstLang || firstLang === DEFAULT_LOCALE) return next();
 
-  if ((SUPPORTED_LOCALES as readonly string[]).includes(firstLang)) {
+  if (isValidLocale(firstLang)) {
     return new Response(null, {
       status: 302,
-      headers: { Location: `/${firstLang}/` },
+      headers: { Location: `/${firstLang}${url.search}` },
     });
   }
 

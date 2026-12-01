@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -11,11 +12,35 @@ import { ChapterNavigation } from "./ChapterNavigation";
 
 const MACELLERIA = JOURNEY.find((c) => c.id === "macelleria")!;
 const NEXT = "agriturismo" as const;
-const WORDS = ["Brace", "Taglio", "Frollatura", "Coltello", "Ulivo", "Fuoco", "Banco", "Fiducia"];
+
+const STATION_PHOTOS = [
+  "/images/macelleria/macelleria-banco-esposizione-01.webp",
+  "/images/macelleria/macelleria-brace-cottura-01.webp",
+  "/images/macelleria/macelleria-tagli-freschi-01.webp",
+  "/images/macelleria/macelleria-banco-lavorazione-01.webp",
+  "/images/macelleria/macelleria-banco-sala-01.webp",
+];
+
+const GALLERY_PHOTOS = [
+  "/images/macelleria/macelleria-preparazione-tagli-01.jpeg",
+  "/images/macelleria/macelleria-selezione-carne-01.jpeg",
+  "/images/macelleria/macelleria-lavorazione-dettagli-01.jpeg",
+  "/images/macelleria/macelleria-tagli-freschi-01.jpeg",
+  "/images/macelleria/macelleria-banco-sala-01.jpeg",
+];
+
+type MomentCopy = { label: string; title: string; body: string };
 
 /** Capitolo Macelleria: hero 3D della brace, nastro di parole, stazioni con numero sticky e tagli. */
 export function Macelleria() {
+  const { t } = useTranslation("journey");
   const root = useRef<HTMLElement>(null);
+  const words = t("macelleria.words", { returnObjects: true }) as string[];
+  const moments = t("chapters.macelleria.moments", { returnObjects: true }) as MomentCopy[];
+  const photoAlts = t("macelleria.photoAlts", { returnObjects: true }) as string[];
+  const galleryAlts = t("macelleria.galleryAlts", { returnObjects: true }) as string[];
+  const momentsRef = useRef(moments);
+  momentsRef.current = moments;
   useJourneyMotion(root);
 
   useGSAP(
@@ -91,7 +116,7 @@ export function Macelleria() {
                   onStart: () => void (big.textContent = n),
                 },
               );
-              if (label) label.textContent = MACELLERIA.moments[i].label;
+              if (label) label.textContent = momentsRef.current[i]?.label ?? "";
             },
           });
         });
@@ -168,7 +193,7 @@ export function Macelleria() {
       <section className="macelleria-ribbon" data-tone="light" aria-hidden="true">
         {[0, 1].map((r) => (
           <div key={r} className="macelleria-ribbon-row">
-            {[...WORDS, ...WORDS].map((w, i) => (
+            {[...words, ...words].map((w, i) => (
               <span key={i}>
                 {w}
                 <i>✕</i>
@@ -181,61 +206,36 @@ export function Macelleria() {
       <section className="macelleria-stations" data-tone="dark">
         <div className="journey-shell macelleria-stations-grid">
           <aside className="macelleria-bignum" aria-hidden="true">
-            <p className="macelleria-eyebrow">Il banco · cinque stazioni</p>
+            <p className="macelleria-eyebrow">{t("macelleria.eyebrowStations")}</p>
             <div className="macelleria-bignum-window">
               <span className="macelleria-bignum-value">01</span>
             </div>
-            <p className="macelleria-bignum-label">{MACELLERIA.moments[0].label}</p>
+            <p className="macelleria-bignum-label">{moments[0]?.label}</p>
             <div className="macelleria-vein">
               <span className="macelleria-vein-fill" />
             </div>
           </aside>
           <div className="macelleria-station-list">
             <header className="macelleria-stations-intro">
-              <h2>Cinque passaggi, un’unica filiera.</h2>
-              <p>
-                Dalla brace al taglio, dal consiglio all’abbinamento in tavola. Cinque gesti che
-                rendono diversa la carne di questa masseria.
-              </p>
+              <h2>{t("macelleria.stationsTitle")}</h2>
+              <p>{t("macelleria.stationsIntro")}</p>
             </header>
-            {MACELLERIA.moments.map((m, i) => {
-              const photos: Record<number, { src: string; alt: string }> = {
-                0: {
-                  src: "/images/macelleria/macelleria-banco-esposizione-01.webp",
-                  alt: "Il banco della macelleria con la carne e i salumi esposti a vista",
-                },
-                1: {
-                  src: "/images/macelleria/macelleria-brace-cottura-01.webp",
-                  alt: "Bistecche e bombette sulla griglia sopra la brace accesa",
-                },
-                2: {
-                  src: "/images/macelleria/macelleria-tagli-freschi-01.webp",
-                  alt: "Tagli di carne fresca selezionati al banco per brace, forno o padella",
-                },
-                3: {
-                  src: "/images/macelleria/macelleria-banco-lavorazione-01.webp",
-                  alt: "L'interno della macelleria e del banco Masseria Don Gianvito",
-                },
-                4: {
-                  src: "/images/macelleria/macelleria-banco-sala-01.webp",
-                  alt: "La carne dal banco all'agriturismo, cotta alla brace e servita in sala",
-                },
-              };
-              const photo = photos[i];
+            {moments.map((m, i) => {
+              const photoSrc = STATION_PHOTOS[i];
               return (
-                <article key={m.label} className="macelleria-station">
+                <article key={i} className="macelleria-station">
                   <div
                     className={
                       "macelleria-station-cut" +
-                      (photo ? " macelleria-station-cut--photo journey-photo" : "")
+                      (photoSrc ? " macelleria-station-cut--photo journey-photo" : "")
                     }
-                    aria-hidden={photo ? undefined : true}
+                    aria-hidden={photoSrc ? undefined : true}
                   >
-                    {photo ? (
+                    {photoSrc ? (
                       <>
                         <img
-                          src={photo.src}
-                          alt={photo.alt}
+                          src={photoSrc}
+                          alt={photoAlts[i] ?? m.label}
                           width={1264}
                           height={848}
                           loading="lazy"
@@ -248,7 +248,7 @@ export function Macelleria() {
                     ) : (
                       <>
                         <span>{String(i + 1).padStart(2, "0")}</span>
-                        <small>{m.label} · Macelleria della masseria</small>
+                        <small>{m.label} · Masseria Don Gianvito</small>
                       </>
                     )}
                   </div>
@@ -266,43 +266,22 @@ export function Macelleria() {
 
       <section className="macelleria-gallery-pinned" data-tone="dark">
         <div className="journey-shell macelleria-gallery-pinned-head">
-          <p className="macelleria-eyebrow">Dal banco</p>
-          <h2>La carne, a vista.</h2>
+          <p className="macelleria-eyebrow">{t("macelleria.galleryEyebrow")}</p>
+          <h2>{t("macelleria.galleryTitle")}</h2>
         </div>
         <div className="macelleria-gallery-pinned-deck journey-shell">
-          {[
-            {
-              src: "/images/macelleria/macelleria-preparazione-tagli-01.jpeg",
-              alt: "Preparazione dei tagli al banco",
-            },
-            {
-              src: "/images/macelleria/macelleria-selezione-carne-01.jpeg",
-              alt: "Selezione della carne fresca",
-            },
-            {
-              src: "/images/macelleria/macelleria-lavorazione-dettagli-01.jpeg",
-              alt: "Dettagli della lavorazione della carne",
-            },
-            {
-              src: "/images/macelleria/macelleria-tagli-freschi-01.jpeg",
-              alt: "Tagli freschi esposti sul banco",
-            },
-            {
-              src: "/images/macelleria/macelleria-banco-sala-01.jpeg",
-              alt: "Il banco della macelleria della masseria",
-            },
-          ].map((foto, i) => (
+          {GALLERY_PHOTOS.map((src, i) => (
             <figure key={i} className="macelleria-gallery-card" style={{ zIndex: i + 1 }}>
               <div className="macelleria-gallery-card-inner journey-photo">
                 <img
-                  src={foto.src}
-                  alt={foto.alt}
+                  src={src}
+                  alt={galleryAlts[i] ?? ""}
                   width={1264}
                   height={848}
                   loading="lazy"
                   decoding="async"
                 />
-                <small className="journey-photo-credit">{foto.alt}</small>
+                <small className="journey-photo-credit">{galleryAlts[i] ?? ""}</small>
               </div>
             </figure>
           ))}
@@ -315,16 +294,14 @@ export function Macelleria() {
         data-journey-reveal
       >
         <div className="journey-shell">
-          <p className="macelleria-eyebrow">Prossima tappa</p>
+          <p className="macelleria-eyebrow">{t("macelleria.nextEyebrow")}</p>
           <Link to={chapterPath(NEXT)} className="journey-next-link">
             <span className="journey-next-title">
-              Dal banco alla <em>tavola</em>
+              {t("macelleria.nextTitleBefore")} <em>{t("macelleria.nextTitleEm")}</em>
             </span>
             <span aria-hidden="true">→</span>
           </Link>
-          <p className="journey-next-body">
-            La carne è cotta, il formaggio è pronto, il pane è di Altamura. Mancano le persone.
-          </p>
+          <p className="journey-next-body">{t("macelleria.nextBody")}</p>
         </div>
       </section>
 

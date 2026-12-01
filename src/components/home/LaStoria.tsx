@@ -62,7 +62,7 @@ const LUCE: Record<Momento["id"], string> = {
 };
 
 export function LaStoria() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -287,7 +287,7 @@ export function LaStoria() {
       data-act="storia"
       data-tone="dark"
       ref={rootRef}
-      aria-label={t("home.storia.ariaLabel")}
+      aria-label={t("storia.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--pietra-800)] [@media(min-width:900px)]:h-[320dvh]"
     >
       <div
@@ -362,13 +362,13 @@ export function LaStoria() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {t("home.storia.eyebrow")}
+            {t("storia.eyebrow")}
           </p>
           <h2 className="mt-6 font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.95] text-[color:var(--bianco-calce)] md:mt-10 [@media(max-height:520px)]:mt-3 [@media(max-height:520px)]:text-[clamp(1.8rem,4.4vw,2.6rem)]">
-            <span className="block">{t("home.storia.titleLine1")}</span>
-            <span className="ml-[4%] block md:ml-[9%]">{t("home.storia.titleLine2")}</span>
+            <span className="block">{t("storia.titleLine1")}</span>
+            <span className="ml-[4%] block md:ml-[9%]">{t("storia.titleLine2")}</span>
             <span className="ml-[1%] block italic text-[color:var(--oro-su-scuro)] md:ml-[3%]">
-              {t("home.storia.titleLine3")}
+              {t("storia.titleLine3")}
             </span>
           </h2>
         </div>
@@ -451,16 +451,16 @@ export function LaStoria() {
               >
                 <div className="max-w-[46ch]">
                   <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/70">
-                    {t(`home.storia.momento${m.i18nIndex}Occhiello`)}
+                    {t(`storia.momento${m.i18nIndex}Occhiello`)}
                   </p>
                   <h3 className="mt-5 font-display text-[clamp(1.9rem,4.4vw,3.6rem)] leading-[1] text-[color:var(--bianco-calce)] [@media(max-height:520px)]:text-[clamp(1.5rem,3.4vw,2.1rem)]">
-                    <span className="block">{t(`home.storia.momento${m.i18nIndex}Titolo1`)}</span>
+                    <span className="block">{t(`storia.momento${m.i18nIndex}Titolo1`)}</span>
                     <span className="ml-[3%] block">
-                      {t(`home.storia.momento${m.i18nIndex}Titolo2`)}
+                      {t(`storia.momento${m.i18nIndex}Titolo2`)}
                     </span>
                   </h3>
                   <p className="mt-6 max-w-[42ch] text-[16px] leading-relaxed text-[color:var(--bianco-calce)]/80 md:text-[17px]">
-                    {t(`home.storia.momento${m.i18nIndex}Testo`)}
+                    {t(`storia.momento${m.i18nIndex}Testo`)}
                   </p>
                 </div>
               </div>
@@ -475,7 +475,7 @@ export function LaStoria() {
                 className="max-w-[26ch] font-display text-[clamp(1.6rem,3.2vw,2.6rem)] italic leading-[1.12] text-[color:var(--bianco-calce)]/90"
                 style={{ opacity: vis }}
               >
-                {t("home.storia.chiusura")}
+                {t("storia.chiusura")}
               </p>
             </div>
           </div>
@@ -518,7 +518,7 @@ export function LaStoria() {
               className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--pietra-800)]/75 md:text-[10px]"
               style={{ opacity: vis }}
             >
-              {t("home.storia.occhiello03")}
+              {t("storia.occhiello03")}
             </p>
           </div>
         </div>

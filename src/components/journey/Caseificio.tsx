@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -13,10 +14,28 @@ const CASEIFICIO = JOURNEY.find((c) => c.id === "caseificio")!;
 const NEXT = "macelleria" as const;
 const ROMAN = ["I", "II", "III", "IV", "V"];
 
+const GALLERY_PHOTOS = [
+  "/images/caseificio/caseificio-formaggi-freschi-01.jpeg",
+  "/images/caseificio/caseificio-caciocavallo-provola-01.jpeg",
+  "/images/caseificio/caseificio-vetrina-formaggi-01.jpeg",
+  "/images/caseificio/caseificio-salumi-formaggi-01.jpeg",
+  "/images/caseificio/caseificio-interno-negozio-01.jpeg",
+  "/images/caseificio/caseificio-lavorazione-01.jpeg",
+  "/images/caseificio/caseificio-banco-esposizione-01.jpeg",
+  "/images/caseificio/caseificio-interno-completo-01.jpeg",
+  "/images/caseificio/caseificio-panoramica-01.jpeg",
+];
+
+type MomentCopy = { label: string; title: string; body: string };
+
 /** Capitolo Caseificio: hero 3D del latte, manifesto centrato, 5 gesti in scroll orizzontale. */
 export function Caseificio() {
+  const { t } = useTranslation("journey");
   const root = useRef<HTMLElement>(null);
   useJourneyMotion(root);
+
+  const moments = t("chapters.caseificio.moments", { returnObjects: true }) as MomentCopy[];
+  const galleryAlts = t("caseificio.galleryAlts", { returnObjects: true }) as string[];
 
   useGSAP(
     () => {
@@ -146,8 +165,7 @@ export function Caseificio() {
     { scope: root },
   );
 
-  const manifesto =
-    "Dal latte al formaggio, ogni passaggio ha un tempo che non può essere compresso.";
+  const manifesto = t("caseificio.manifesto");
 
   return (
     <article ref={root} className="journey-story journey-story--caseificio">
@@ -158,7 +176,7 @@ export function Caseificio() {
 
       <section className="caseificio-manifesto" data-tone="light">
         <div className="journey-shell">
-          <p className="caseificio-eyebrow">Il processo · Cinque gesti, cinque attese</p>
+          <p className="caseificio-eyebrow">{t("caseificio.eyebrowProcess")}</p>
           <p className="caseificio-manifesto-text">
             {manifesto.split(" ").map((w, i) => (
               <span key={i} className="caseificio-manifesto-word">
@@ -185,20 +203,22 @@ export function Caseificio() {
       <section
         className="caseificio-gesti"
         data-tone="light"
-        aria-label="I cinque gesti del caseificio"
+        aria-label={t("caseificio.gestiAria")}
       >
         <div className="caseificio-gesti-head journey-shell">
-          <p className="caseificio-eyebrow">I gesti</p>
+          <p className="caseificio-eyebrow">{t("caseificio.eyebrowGesti")}</p>
           <p className="caseificio-counter" aria-hidden="true">
             <span className="caseificio-current">I</span> — V
           </p>
         </div>
         <div className="caseificio-track">
-          {CASEIFICIO.moments.map((m, i) => (
-            <article key={m.label} className="caseificio-panel">
+          {moments.map((m, i) => (
+            <article key={i} className="caseificio-panel">
               <div className="caseificio-form" aria-hidden="true">
                 <span>{ROMAN[i]}</span>
-                <small>{m.label} · Lavorazione del mattino</small>
+                <small>
+                  {m.label} · {t("caseificio.morningWork")}
+                </small>
               </div>
               <div className="caseificio-panel-text">
                 <p className="caseificio-panel-label">
@@ -219,50 +239,13 @@ export function Caseificio() {
       <section className="caseificio-gallery" data-tone="light">
         <div className="journey-shell">
           <header className="caseificio-gallery-header">
-            <p className="caseificio-eyebrow">Il banco</p>
-            <h2>I formaggi della masseria.</h2>
+            <p className="caseificio-eyebrow">{t("caseificio.eyebrowBanco")}</p>
+            <h2>{t("caseificio.galleryTitle")}</h2>
           </header>
           <div className="caseificio-gallery-grid">
-            {[
-              {
-                src: "/images/caseificio/caseificio-formaggi-freschi-01.jpeg",
-                alt: "Mozzarelle, burrate e formaggi freschi in esposizione",
-              },
-              {
-                src: "/images/caseificio/caseificio-caciocavallo-provola-01.jpeg",
-                alt: "Caciocavallo e provola appesi nel banco frigo",
-              },
-              {
-                src: "/images/caseificio/caseificio-vetrina-formaggi-01.jpeg",
-                alt: "Vetrina con formaggi stagionati e cartellini dei prezzi",
-              },
-              {
-                src: "/images/caseificio/caseificio-salumi-formaggi-01.jpeg",
-                alt: "Salumi e formaggi esposti su piatti di ceramica decorata",
-              },
-              {
-                src: "/images/caseificio/caseificio-interno-negozio-01.jpeg",
-                alt: "Interno del negozio con scaffali di pasta e taralli",
-              },
-              {
-                src: "/images/caseificio/caseificio-lavorazione-01.jpeg",
-                alt: "Lavorazione dei formaggi nel laboratorio della masseria",
-              },
-              {
-                src: "/images/caseificio/caseificio-banco-esposizione-01.jpeg",
-                alt: "Banco frigo con ricotta, stracciatella e primo sale",
-              },
-              {
-                src: "/images/caseificio/caseificio-interno-completo-01.jpeg",
-                alt: "Vista completa dell'interno con arco in pietra e bilancia",
-              },
-              {
-                src: "/images/caseificio/caseificio-panoramica-01.jpeg",
-                alt: "Panoramica del punto vendita Masseria Don Gianvito",
-              },
-            ].map((foto, i) => (
+            {GALLERY_PHOTOS.map((src, i) => (
               <figure key={i} className="caseificio-gallery-item">
-                <img src={foto.src} alt={foto.alt} loading="lazy" decoding="async" />
+                <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
               </figure>
             ))}
           </div>
@@ -275,16 +258,14 @@ export function Caseificio() {
         data-journey-reveal
       >
         <div className="journey-shell">
-          <p className="caseificio-eyebrow">Prossima tappa</p>
+          <p className="caseificio-eyebrow">{t("caseificio.nextEyebrow")}</p>
           <Link to={chapterPath(NEXT)} className="journey-next-link">
             <span className="journey-next-title">
-              Dal formaggio alla <em>macelleria</em>
+              {t("caseificio.nextTitleBefore")} <em>{t("caseificio.nextTitleEm")}</em>
             </span>
             <span aria-hidden="true">→</span>
           </Link>
-          <p className="journey-next-body">
-            La carne, la brace, il taglio. Un altro ritmo, altre mani, la stessa cura.
-          </p>
+          <p className="journey-next-body">{t("caseificio.nextBody")}</p>
         </div>
       </section>
 

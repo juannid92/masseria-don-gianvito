@@ -11,7 +11,7 @@ import { useTranslation } from "react-i18next";
  * Nessuna fotografia: materia, luce, tipografia.
  */
 export function IlManifesto() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -209,7 +209,7 @@ export function IlManifesto() {
       data-act="manifesto"
       data-tone="light"
       ref={rootRef}
-      aria-label={t("home.manifesto.ariaLabel")}
+      aria-label={t("manifesto.ariaLabel")}
       className="relative isolate w-full"
     >
       <div
@@ -277,22 +277,22 @@ export function IlManifesto() {
                 className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/85 md:text-[11px]"
                 style={{ opacity: vis }}
               >
-                {t("home.manifesto.eyebrow01")}
+                {t("manifesto.eyebrow01")}
               </p>
 
               <h2 className="mt-8 font-display text-[clamp(2.6rem,7.4vw,6.4rem)] leading-[0.94] text-[color:var(--carbone)] md:mt-12 [@media(max-height:520px)]:mt-4 [@media(max-height:520px)]:text-[clamp(1.9rem,4.6vw,2.9rem)]">
                 <span data-riga className="block" style={{ opacity: vis }}>
-                  {t("home.manifesto.titleLine1")}
+                  {t("manifesto.titleLine1")}
                 </span>
                 <span data-riga className="ml-[5%] block md:ml-[11%]" style={{ opacity: vis }}>
-                  {t("home.manifesto.titleLine2")}
+                  {t("manifesto.titleLine2")}
                 </span>
                 <span
                   data-riga
                   className="ml-[2%] block italic text-[color:var(--oro-antico-testo)] md:ml-[4%]"
                   style={{ opacity: vis }}
                 >
-                  {t("home.manifesto.titleLine3")}
+                  {t("manifesto.titleLine3")}
                 </span>
               </h2>
             </div>
@@ -303,14 +303,14 @@ export function IlManifesto() {
                 className="max-w-[42ch] text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]"
                 style={{ opacity: vis }}
               >
-                {t("home.manifesto.sostegno")}
+                {t("manifesto.sostegno")}
               </p>
               <p
                 data-chiusura
                 className="mt-12 text-[16px] leading-relaxed tracking-[0.04em] text-[color:var(--pietra-800)]/80 md:mt-20 md:text-[16px]"
                 style={{ opacity: vis }}
               >
-                {t("home.manifesto.chiusura")}
+                {t("manifesto.chiusura")}
               </p>
             </div>
           </div>
@@ -336,7 +336,7 @@ export function IlManifesto() {
               className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--bianco-calce)]/90 md:text-[12px]"
               style={{ opacity: vis }}
             >
-              {t("home.manifesto.occhiello02")}
+              {t("manifesto.occhiello02")}
             </p>
           </div>
         </div>

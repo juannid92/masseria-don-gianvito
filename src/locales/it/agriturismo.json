@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "title": "Agriturismo — Masseria Don Gianvito · Noci",
+    "description": "La sera alla Masseria: un viaggio tra campagna, storia e sapori autentici nelle Murge di Noci.",
+    "ogTitle": "Agriturismo — Masseria Don Gianvito"
+  },
+  "breadcrumb": "Agriturismo",
+  "cinema": {
+    "ariaLabel": "Capitolo 04, Agriturismo",
+    "kickerPrefix": "04 · Agriturismo / {{label}}",
+    "scenes": [
+      {
+        "title": "La sera comincia\ndalla campagna.",
+        "desc": "La tavola della masseria.",
+        "label": "L’arrivo"
+      },
+      {
+        "title": "La luce cambia.\nIl ritmo rallenta.",
+        "desc": "Ospitalità nel cuore dell’azienda.",
+        "label": "La soglia"
+      },
+      {
+        "title": "Si entra\nnel cortile.",
+        "desc": "Un luogo di lavoro che accoglie gli ospiti.",
+        "label": "Il luogo"
+      },
+      {
+        "title": "Poi ci si siede\na tavola.",
+        "desc": "Cucina e brace, con i prodotti della masseria.",
+        "label": "La tavola"
+      }
+    ]
+  },
+  "storia": {
+    "eyebrow": "DAL CINQUECENTO",
+    "titleBefore": "La stessa casa,",
+    "titleEm": "la stessa terra.",
+    "heroAlt": "Veduta aerea della Masseria Don Gianvito nelle campagne di Noci",
+    "capitoli": [
+      {
+        "n": "I",
+        "t": "La casa",
+        "d": "Le stesse mura, da cinque secoli.",
+        "alt": "Vista aerea della Masseria Don Gianvito"
+      },
+      {
+        "n": "II",
+        "t": "I campi",
+        "d": "La terra che dà da mangiare a tutto il resto.",
+        "alt": "Campi coltivati intorno alla masseria"
+      },
+      {
+        "n": "III",
+        "t": "Gli animali",
+        "d": "Allevati qui, nutriti qui.",
+        "alt": "Bovini allevati nei recinti della masseria"
+      },
+      {
+        "n": "IV",
+        "t": "Il lavoro",
+        "d": "Ogni giorno, prima che si apra la tavola.",
+        "alt": "Trattore e seminatrice al lavoro nei campi della masseria"
+      }
+    ],
+    "p1": "La masseria attraversa i secoli conservando il rapporto fra casa, campi, animali e lavoro. Oggi l’Agriturismo è il punto in cui questa storia si apre agli ospiti.",
+    "quote": "La tavola arriva dopo tutto il resto: allevamento, caseificio, macelleria e cucina.",
+    "salaAlt": "Sala panoramica dell'agriturismo Masseria Don Gianvito",
+    "convAlt": "Momenti di convivialità alla tavola della masseria"
+  },
+  "tavola": {
+    "eyebrow": "La sala · Una cena in cinque tempi",
+    "titleLine1": "Qui si mangia",
+    "titleLine2": "quello che nasce qui.",
+    "captionPrefix": "La tavola della masseria",
+    "galleryEyebrow": "I nostri piatti",
+    "galleryTitle": "Dalla terra alla tavola.",
+    "tempi": [
+      {
+        "n": "01",
+        "t": "Si apparecchia",
+        "d": "Il tavolo è pronto all'arrivo degli ospiti.",
+        "caption": "La sala pronta ad accogliere",
+        "alt": "Tavola apparecchiata nella sala della masseria"
+      },
+      {
+        "n": "02",
+        "t": "Gli antipasti",
+        "d": "Latticini, salumi e verdure: si portano al centro, da dividere.",
+        "caption": "Antipasti della casa",
+        "alt": "Antipasti della masseria serviti in tavola"
+      },
+      {
+        "n": "03",
+        "t": "I primi",
+        "d": "Primi piatti della cucina di casa, serviti caldi.",
+        "caption": "I primi della casa",
+        "alt": "Primi piatti della tradizione pugliese serviti in tavola"
+      },
+      {
+        "n": "04",
+        "t": "I secondi",
+        "d": "La carne della macelleria della masseria, cotta alla brace.",
+        "caption": "I secondi della masseria",
+        "alt": "Secondi di carne della macelleria della masseria"
+      },
+      {
+        "n": "05",
+        "t": "Il dolce",
+        "d": "Si chiude con il dolce della casa.",
+        "caption": "Il dolce della casa",
+        "alt": "Dolce della casa a fine pasto"
+      }
+    ],
+    "galleryAlts": [
+      "Carpaccio con scaglie e salsa gialla nel cortile",
+      "Orecchiette fresche con cime di rapa",
+      "Pasta fatta in casa con sugo della masseria",
+      "Costata di manzo sulla brace ardente",
+      "Dolce della casa con crema e frutta fresca",
+      "Momenti di convivialità intorno alla tavola"
+    ]
+  },
+  "carta": {
+    "eyebrow": "La carta",
+    "titleLine1": "Ogni piatto",
+    "titleLine2": "ha una provenienza.",
+    "tabsAria": "Sezioni del menù",
+    "foot": "Le proposte della cucina e i tagli al banco seguono il ritmo delle stagioni e la disponibilità quotidiana della masseria.",
+    "origines": {
+      "allevamento": "Allevamento",
+      "caseificio": "Caseificio",
+      "macelleria": "Macelleria",
+      "campi": "I campi"
+    },
+    "sections": [
+      {
+        "id": "antipasti",
+        "title": "Per cominciare",
+        "items": [
+          {
+            "nome": "Latticini del mattino",
+            "nota": "Mozzarella, nodini, primo sale e ricotta fresca del caseificio",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Salumi della casa",
+            "nota": "Selezione di salumi lavorati nella macelleria della masseria",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Focaccia, frittelle e orto",
+            "nota": "Farina del grano tenero aziendale e verdure secondo stagione",
+            "da": "campi"
+          }
+        ]
+      },
+      {
+        "id": "brace",
+        "title": "Cucina e brace",
+        "items": [
+          {
+            "nome": "Primi della cucina di casa",
+            "nota": "Piatti caldi della tradizione murgiana secondo stagione",
+            "da": "campi"
+          },
+          {
+            "nome": "Tagli scelti al banco",
+            "nota": "Carni dell’azienda cotte alla brace, secondo disponibilità del giorno",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Bombette e salsiccia alla brace",
+            "nota": "Preparazioni del banco cotte lentamente sulla brace",
+            "da": "allevamento"
+          }
+        ]
+      },
+      {
+        "id": "fine",
+        "title": "Per finire",
+        "items": [
+          {
+            "nome": "Formaggi stagionati",
+            "nota": "Affinati con attesa nel caseificio aziendale",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Dolce della casa",
+            "nota": "Preparato nella cucina dell’agriturismo",
+            "da": "campi"
+          },
+          {
+            "nome": "Frutta di stagione",
+            "nota": "Raccolta nei terreni intorno alla masseria",
+            "da": "campi"
+          }
+        ]
+      }
+    ]
+  },
+  "prenota": {
+    "eyebrow": "Prenota un tavolo",
+    "titleLine1": "Un tavolo",
+    "titleLine2": "alla masseria.",
+    "whatsappCta": "Scrivi su WhatsApp",
+    "orCall": "oppure chiama il {{tel}}",
+    "openWhenEyebrow": "Quando siamo aperti",
+    "openMaps": "Apri in Maps ↗"
+  },
+  "fine": {
+    "eyebrow": "Fine del percorso · 04 / 04",
+    "titleBefore": "Prima della tavola",
+    "titleEm": "c’è il lavoro della masseria.",
+    "navAria": "Le altre anime della masseria",
+    "restart": "← Ricomincia dalla mappa"
+  }
+}

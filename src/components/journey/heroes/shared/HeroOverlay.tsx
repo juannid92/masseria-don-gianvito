@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type RefObject } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { chapterPath, type JourneyChapter } from "@/data/journey";
@@ -78,9 +79,20 @@ function useHeadingReveal({ ref, type, stagger, duration, y, reduced }: TextReve
 
 /** Overlay testuale sopra il Canvas R3F: kicker, titolo, intro, scroll hint. */
 export function HeroOverlay({ chapter, next, chars = false, align = "left" }: Props) {
+  const { t } = useTranslation("journey");
   const headingRef = useRef<HTMLHeadingElement>(null);
   const reduced = useReducedMotion();
   const [mouse, setMouse] = useState({ x: 0, y: 0 });
+  const localizedName = t(`chapters.${chapter.id}.name`, { defaultValue: chapter.name });
+  const localizedTitle = t(`chapters.${chapter.id}.title`, { returnObjects: true }) as
+    | [string, string]
+    | string;
+  const titlePair = Array.isArray(localizedTitle) ? localizedTitle : chapter.title;
+  const localizedKeyword = t(`chapters.${chapter.id}.keyword`, { defaultValue: chapter.keyword });
+  const localizedIntro = t(`chapters.${chapter.id}.introduction`, {
+    defaultValue: chapter.introduction,
+  });
+  const nextName = next ? t(`chapters.${next}.name`, { defaultValue: next }) : undefined;
 
   useHeadingReveal({
     ref: headingRef,
@@ -115,27 +127,27 @@ export function HeroOverlay({ chapter, next, chars = false, align = "left" }: Pr
       }}
     >
       <Link to="/" hash="mappa" className="journey-text-link">
-        ← La masseria dall'alto
+        {t("overlay.backToMap")}
       </Link>
       <div data-journey-reveal className="journey-chapter-heading">
         <p className="journey-kicker">
-          Capitolo {chapter.number} / 04 · {chapter.name}
+          {t("overlay.chapterLabel", { num: chapter.number, name: localizedName })}
         </p>
         <h1 ref={headingRef}>
-          {chapter.title[0]}
+          {titlePair[0]}
           <br />
-          <em>{chapter.title[1]}</em>
+          <em>{titlePair[1]}</em>
         </h1>
-        <p className="journey-intro">{chapter.introduction}</p>
+        <p className="journey-intro">{localizedIntro}</p>
       </div>
       <div className="journey-hero-bottom">
-        <span>Scorri per entrare nel racconto ↓</span>
+        <span>{t("overlay.scrollHint")}</span>
         {next ? (
           <Link to={chapterPath(next)} className="journey-text-link">
-            {chapter.keyword} · prossimo {next} →
+            {t("overlay.nextLabel", { keyword: localizedKeyword, next: nextName })}
           </Link>
         ) : (
-          <span>{chapter.keyword}</span>
+          <span>{localizedKeyword}</span>
         )}
       </div>
     </div>

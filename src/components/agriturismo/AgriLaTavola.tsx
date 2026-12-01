@@ -1,65 +1,48 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
-/* Fotografia della tavola: la foto cambia al passaggio del mouse o al click sul titolo corrispondente. */
-const TEMPI = [
-  {
-    n: "01",
-    t: "Si apparecchia",
-    d: "Il tavolo è pronto all'arrivo degli ospiti.",
-    img: "/images/agriturismo/tavola-si-apparecchia-01.jpeg",
-    alt: "Tavola apparecchiata nella sala della masseria",
-    caption: "La sala pronta ad accogliere",
-  },
-  {
-    n: "02",
-    t: "Gli antipasti",
-    d: "Latticini, salumi e verdure: si portano al centro, da dividere.",
-    img: "/images/agriturismo/tavola-antipasti-01.jpeg",
-    alt: "Antipasti della masseria serviti in tavola",
-    caption: "Antipasti della casa",
-  },
-  {
-    n: "03",
-    t: "I primi",
-    d: "Primi piatti della cucina di casa, serviti caldi.",
-    img: "/images/agriturismo/tavola-primi-01.jpeg",
-    alt: "Primi piatti della tradizione pugliese serviti in tavola",
-    caption: "I primi della casa",
-  },
-  {
-    n: "04",
-    t: "I secondi",
-    d: "La carne della macelleria della masseria, cotta alla brace.",
-    img: "/images/agriturismo/tavola-secondi-01.jpeg",
-    alt: "Secondi di carne della macelleria della masseria",
-    caption: "I secondi della masseria",
-  },
-  {
-    n: "05",
-    t: "Il dolce",
-    d: "Si chiude con il dolce della casa.",
-    img: "/images/agriturismo/tavola-dolci-01.jpeg",
-    alt: "Dolce della casa a fine pasto",
-    caption: "Il dolce della casa",
-  },
+const TEMPI_IMGS = [
+  "/images/agriturismo/tavola-si-apparecchia-01.jpeg",
+  "/images/agriturismo/tavola-antipasti-01.jpeg",
+  "/images/agriturismo/tavola-primi-01.jpeg",
+  "/images/agriturismo/tavola-secondi-01.jpeg",
+  "/images/agriturismo/tavola-dolci-01.jpeg",
 ];
 
+const GALLERY_IMGS = [
+  "/images/agriturismo/agriturismo-antipasti-cortile-01.jpeg",
+  "/images/agriturismo/agriturismo-primi-piatti-03.jpeg",
+  "/images/agriturismo/agriturismo-primi-piatti-04.jpeg",
+  "/images/agriturismo/agriturismo-carne-brace-01.jpeg",
+  "/images/agriturismo/agriturismo-dessert-03.jpeg",
+  "/images/agriturismo/agriturismo-convivialita-01.jpeg",
+];
+
+type TempoCopy = { n: string; t: string; d: string; caption: string; alt: string };
+
 export function AgriLaTavola() {
+  const { t } = useTranslation("agriturismo");
   const [activeIndex, setActiveIndex] = useState(0);
-  const active = TEMPI[activeIndex];
+  const rawTempi = t("tavola.tempi", { returnObjects: true }) as TempoCopy[];
+  const tempi = rawTempi.map((item, idx) => ({
+    ...item,
+    img: TEMPI_IMGS[idx] ?? TEMPI_IMGS[0],
+  }));
+  const galleryAlts = t("tavola.galleryAlts", { returnObjects: true }) as string[];
+  const active = tempi[activeIndex] ?? tempi[0];
 
   return (
     <section className="agri-tav" data-tone="dark" id="la-tavola">
       <div className="agri-tav-pin">
         <div className="agri-tav-text">
-          <p className="agri-tav-eyebrow">La sala · Una cena in cinque tempi</p>
+          <p className="agri-tav-eyebrow">{t("tavola.eyebrow")}</p>
           <h2>
-            Qui si mangia
+            {t("tavola.titleLine1")}
             <br />
-            <em>quello che nasce qui.</em>
+            <em>{t("tavola.titleLine2")}</em>
           </h2>
           <ol>
-            {TEMPI.map((s, i) => (
+            {tempi.map((s, i) => (
               <li
                 key={s.n}
                 className={"agri-tav-step" + (i === activeIndex ? " is-on" : "")}
@@ -99,7 +82,7 @@ export function AgriLaTavola() {
             />
           </div>
           <figcaption>
-            La tavola della masseria <span>{active.caption}</span>
+            {t("tavola.captionPrefix")} <span>{active.caption}</span>
           </figcaption>
         </figure>
       </div>
@@ -107,38 +90,13 @@ export function AgriLaTavola() {
       <section className="agri-tav-gallery" data-tone="light">
         <div className="journey-shell">
           <header className="agri-tav-gallery-header">
-            <p className="agri-tav-eyebrow">I nostri piatti</p>
-            <h2>Dalla terra alla tavola.</h2>
+            <p className="agri-tav-eyebrow">{t("tavola.galleryEyebrow")}</p>
+            <h2>{t("tavola.galleryTitle")}</h2>
           </header>
           <div className="agri-tav-gallery-grid">
-            {[
-              {
-                src: "/images/agriturismo/agriturismo-antipasti-cortile-01.jpeg",
-                alt: "Carpaccio con scaglie e salsa gialla nel cortile",
-              },
-              {
-                src: "/images/agriturismo/agriturismo-primi-piatti-03.jpeg",
-                alt: "Orecchiette fresche con cime di rapa",
-              },
-              {
-                src: "/images/agriturismo/agriturismo-primi-piatti-04.jpeg",
-                alt: "Pasta fatta in casa con sugo della masseria",
-              },
-              {
-                src: "/images/agriturismo/agriturismo-carne-brace-01.jpeg",
-                alt: "Costata di manzo sulla brace ardente",
-              },
-              {
-                src: "/images/agriturismo/agriturismo-dessert-03.jpeg",
-                alt: "Dolce della casa con crema e frutta fresca",
-              },
-              {
-                src: "/images/agriturismo/agriturismo-convivialita-01.jpeg",
-                alt: "Momenti di convivialità intorno alla tavola",
-              },
-            ].map((foto, i) => (
+            {GALLERY_IMGS.map((src, i) => (
               <figure key={i} className="agri-tav-gallery-item">
-                <img src={foto.src} alt={foto.alt} loading="lazy" decoding="async" />
+                <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
               </figure>
             ))}
           </div>

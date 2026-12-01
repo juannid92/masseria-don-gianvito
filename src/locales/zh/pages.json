@@ -1,0 +1,277 @@
+{
+  "homeMeta": {
+    "title": "Masseria Don Gianvito — Noci 养殖牧场、乳酪工坊、鲜肉铺与农庄餐厅",
+    "description": "位于巴里 Noci 的十六世纪古农庄：自养牧场、手工乳酪工坊、鲜肉铺与乡村餐厅。"
+  },
+  "prodotti": {
+    "metaTitle": "乳酪工坊、鲜肉铺与田园产品 — Masseria Don Gianvito",
+    "metaDesc": "马苏里拉、奶酪结、初熟奶酪、乳清酪、陈年奶酪、自养牛肉、风干腌肉与农庄烘焙。",
+    "metaOgDesc": "从乳酪工坊到鲜肉铺和田野：Noci Masseria Don Gianvito 真正自产的地道产品。",
+    "breadcrumb": "农庄产品",
+    "heroEyebrow": "农庄完整产业链",
+    "heroTitleBefore": "来自农庄的",
+    "heroTitleEm": "地道产品。",
+    "heroDesc": "从清晨在乳酪工坊手作的鲜奶制品，到自家牛群的新鲜肉品，再到 Noci 田野种植的软麦与时蔬。",
+    "ctaEyebrow": "到店选购或预订",
+    "ctaTitle": "欢迎莅临 Mottola 省道旁的农庄",
+    "ctaDesc": "每日奶酪与切肉供应量随晨间产量变化。请联系我们确认库存或预订采购。",
+    "ctaWhatsapp": "发送 WhatsApp",
+    "ctaCall": "致电 {{tel}}",
+    "shortChain": "超短产业链 · Noci",
+    "tabs": {
+      "caseificio": "01 · 乳酪工坊",
+      "macelleria": "02 · 鲜肉铺",
+      "campi": "03 · 田野与烘焙"
+    },
+    "catHeaders": {
+      "caseificio": {
+        "label": "农庄乳酪工坊",
+        "desc": "只采用自家牛棚清晨现挤鲜奶，手工拉伸并熟化。"
+      },
+      "macelleria": {
+        "label": "鲜肉铺与炭烤",
+        "desc": "自养牛群鲜肉与 Noci 传统风干腌肉。"
+      },
+      "campi": {
+        "label": "田野与烤炉 (120 公顷)",
+        "desc": "自种软小麦面粉、时蔬、水果与牧场草料。"
+      }
+    },
+    "items": [
+      {
+        "id": "mozzarella",
+        "nome": "马苏里拉与奶酪结",
+        "descrizione": "每天清晨用现挤鲜奶手工拉丝制成。",
+        "provenienza": "自产鲜奶 · 0公里",
+        "lavorazione": "晨间手工拉丝"
+      },
+      {
+        "id": "burrata-treccia",
+        "nome": "布拉塔与麻花奶酪",
+        "descrizione": "薄皮拉丝奶酪包裹浓郁鲜奶油内芯。",
+        "provenienza": "自产鲜奶 · 0公里",
+        "lavorazione": "每日现制"
+      },
+      {
+        "id": "primo-sale",
+        "nome": "初熟嫩奶酪 Primo Sale",
+        "descrizione": "口感清新柔和的生乳嫩奶酪。",
+        "provenienza": "自产鲜奶 · 0公里",
+        "lavorazione": "篮模现凝"
+      },
+      {
+        "id": "ricotta-fresca",
+        "nome": "晨间鲜乳清酪 Ricotta",
+        "descrizione": "由温热乳清细腻提取，松软微甜。",
+        "provenienza": "工坊乳清 · 0公里",
+        "lavorazione": "温热撇取"
+      },
+      {
+        "id": "scamorza",
+        "nome": "原味与烟熏斯卡莫扎",
+        "descrizione": "成对悬挂晾置数日，原味或轻度烟熏。",
+        "provenienza": "自产鲜奶 · 0公里",
+        "lavorazione": "短期悬挂熟化"
+      },
+      {
+        "id": "stagionati",
+        "nome": "卡乔卡瓦洛与陈年奶酪",
+        "descrizione": "在农庄熟化室内缓慢熟成。",
+        "provenienza": "自产鲜奶 · 0公里",
+        "lavorazione": "农庄熟化"
+      },
+      {
+        "id": "bovino-aziendale",
+        "nome": "自养牛肉部位",
+        "descrizione": "来自食用自种牧草生长的自养牛群优质部位。",
+        "provenienza": "自有牧场 · Noci",
+        "lavorazione": "现切与排酸"
+      },
+      {
+        "id": "bombette",
+        "nome": "传统 Bombette 肉卷",
+        "descrizione": "裹入自制奶酪的手工猪肉卷，炭火烧烤佳品。",
+        "provenienza": "内部肉铺与工坊",
+        "lavorazione": "每日手工制作"
+      },
+      {
+        "id": "salsiccia-fresca",
+        "nome": "手切鲜香肠",
+        "descrizione": "按 Noci 传统风味调味，适合直火炭烤。",
+        "provenienza": "农庄鲜肉铺",
+        "lavorazione": "手工拌馅"
+      },
+      {
+        "id": "tagli-brace",
+        "nome": "炭烤精选切肉",
+        "descrizione": "柜台现选外带或直接在餐厅炭烤享用。",
+        "provenienza": "自养牧场",
+        "lavorazione": "柜台直选"
+      },
+      {
+        "id": "suini-ovini",
+        "nome": "新鲜猪肉与羊肉",
+        "descrizione": "依每周供应挑选的穆尔贾传统鲜肉。",
+        "provenienza": "受控本地链",
+        "lavorazione": "传统分割"
+      },
+      {
+        "id": "salumi-masseria",
+        "nome": "农庄陈年风干肉",
+        "descrizione": "自然风干熟成的 Capocollo 与 Soppressata。",
+        "provenienza": "农庄自制",
+        "lavorazione": "自然风干"
+      },
+      {
+        "id": "focaccia-grano",
+        "nome": "软小麦意式薄饼",
+        "descrizione": "采用自有 120 公顷麦田面粉烤制。",
+        "provenienza": "自产软小麦",
+        "lavorazione": "农庄烤炉"
+      },
+      {
+        "id": "frittelle-calde",
+        "nome": "炸面团与农家面包",
+        "descrizione": "使用自产面粉每日揉面烘焙。",
+        "provenienza": "自产软小麦",
+        "lavorazione": "当日发酵"
+      },
+      {
+        "id": "ortaggi-campo",
+        "nome": "应季田园蔬菜",
+        "descrizione": "顺应农时采摘的各类新鲜时蔬。",
+        "provenienza": "农庄菜园",
+        "lavorazione": "应季采摘"
+      },
+      {
+        "id": "sottoli-antipasti",
+        "nome": "菜园腌菜与配菜",
+        "descrizione": "烤茄子、甜椒等家族传统佐餐小菜。",
+        "provenienza": "农庄厨房",
+        "lavorazione": "家族秘方"
+      },
+      {
+        "id": "frutta-stagione",
+        "nome": "果园鲜果",
+        "descrizione": "庄园果树成熟后新鲜采摘。",
+        "provenienza": "自有果园 · Noci",
+        "lavorazione": "自然成熟采摘"
+      },
+      {
+        "id": "foraggi-cereali",
+        "nome": "牧草与谷物 (120 公顷)",
+        "descrizione": "专门种植以每日喂养自家牛群的优质饲草。",
+        "provenienza": "Noci 120 公顷农田",
+        "lavorazione": "自主耕种"
+      }
+    ]
+  },
+  "chiSiamo": {
+    "metaTitle": "关于我们 — Masseria Don Gianvito · Noci",
+    "metaDesc": "从十六世纪至今，扎根 Noci 农耕与美食传承的 Masseria Don Gianvito。",
+    "breadcrumb": "关于我们",
+    "eyebrow": "我们的故事",
+    "titleLine1": "自十六世纪以来，",
+    "titleLine2": "同一片土地。",
+    "p1": "Masseria Don Gianvito 始建于十六世纪。世世代代以来，这片土地产出餐桌上的一切：自家养殖、内部乳酪工坊制酪、肉铺加工并在餐厅烹制。",
+    "p2": "我们从不外购原料。端上餐桌的每一道菜，都述说着生活和耕耘于此的人们每日的心血。",
+    "p3": "自 {{year}} 年注册商会以来，农庄始终将生产与烹饪融为一体，四大环节紧密相连。"
+  },
+  "doveSiamo": {
+    "metaTitle": "位置路线 — Masseria Don Gianvito · Noci",
+    "metaDesc": "前往巴里省 Noci Masseria Don Gianvito 的路线、地图与 GPS 坐标。",
+    "breadcrumb": "位置路线",
+    "eyebrow": "找到我们",
+    "title": "位置路线",
+    "p1": "Masseria Don Gianvito 位于通往 Mottola 的 SP237（原 SS377）公路 6.5 公里处，Zona C 76, Noci (BA)，地处 Alberobello 与 Martina Franca 之间。",
+    "addressTitle": "地址",
+    "coordinatesLabel": "GPS 坐标",
+    "openMaps": "在 Google 地图中打开",
+    "callDirections": "致电问路",
+    "mapTitle": "Masseria Don Gianvito 地图"
+  },
+  "contatti": {
+    "metaTitle": "联系我们 — Masseria Don Gianvito · Noci",
+    "metaDesc": "联系 Noci Masseria Don Gianvito：预订餐桌、咨询营业时间与菜单。",
+    "breadcrumb": "联系我们",
+    "eyebrow": "致信或致电",
+    "title": "联系我们",
+    "phoneTitle": "电话",
+    "callNow": "立即致电",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "通过 WhatsApp 直接预订餐桌或咨询详情。",
+    "whatsappBtn": "通过 WhatsApp 预订",
+    "socialTitle": "社交媒体",
+    "hoursTitle": "营业时间"
+  },
+  "faq": {
+    "metaTitle": "常见问题 — Masseria Don Gianvito · Noci",
+    "metaDesc": "关于预订、营业时间、菜单、停车与服务的常见问题解答。",
+    "breadcrumb": "常见问题",
+    "eyebrow": "实用信息",
+    "title": "常见问题",
+    "items": [
+      {
+        "q": "如何预订餐桌？",
+        "a": "可通过 WhatsApp (+39 333 387 0292) 或直接致电预订，建议提前 2–3 天预约。"
+      },
+      {
+        "q": "营业时间是什么？",
+        "a": "周一和周二休息；周三至周六提供晚餐；周日及节假日提供午餐。"
+      },
+      {
+        "q": "是否照顾食物过敏或忌口？",
+        "a": "是的，请在预订时告知我们，我们会为您妥善调整菜品。"
+      },
+      {
+        "q": "有停车位吗？",
+        "a": "有的，庄园内设有宽敞的免费私人停车场。"
+      },
+      {
+        "q": "可以带宠物吗？",
+        "a": "户外区域欢迎宠物；如希望带入室内餐厅请提前联系确认。"
+      },
+      {
+        "q": "所有产品都是自产的吗？",
+        "a": "是的，养殖、乳酪工坊、鲜肉铺与餐厅厨房全部自成一体。"
+      },
+      {
+        "q": "是否承接私人聚会或庆典？",
+        "a": "是的，欢迎联系我们定制专属方案。"
+      },
+      {
+        "q": "农庄具体位置在哪里？",
+        "a": "位于巴里省 Noci 通往 Mottola 的 SP237 省道 6.5 公里处。"
+      }
+    ]
+  },
+  "recensioni": {
+    "metaTitle": "顾客评价 — Masseria Don Gianvito · Noci",
+    "metaDesc": "听听客人们对 Noci Masseria Don Gianvito 的真实评价。",
+    "breadcrumb": "顾客评价",
+    "eyebrow": "宾客心声",
+    "title": "顾客评价",
+    "items": [
+      {
+        "autore": "Marco R.",
+        "testo": "非常地道体验，自家鲜肉铺的肉品与工坊奶酪品质极佳。",
+        "luogo": "巴里"
+      },
+      {
+        "autore": "Giulia e Francesco",
+        "testo": "我们在这里庆祝结婚纪念日，环境优美，手工猫耳朵面令人难忘。",
+        "luogo": "塔兰托"
+      },
+      {
+        "autore": "Famiglia De Luca",
+        "testo": "每周日都带孩子来吃午饭，真正的农庄风味与公道价格。",
+        "luogo": "Noci"
+      },
+      {
+        "autore": "Alessandro M.",
+        "testo": "在柜台买了奶酪和腌肉，手工匠心十足。",
+        "luogo": "阿尔贝罗贝洛"
+      }
+    ]
+  }
+}

@@ -1,1 +1,177 @@
-{}
+{
+  "meta": {
+    "title": "Eventos y Menús — Masseria Don Gianvito",
+    "description": "Menús de Navidad, San Esteban, Año Nuevo y almuerzo del domingo en Masseria Don Gianvito en Noci. Reserva por WhatsApp o llamando al 333 387 0292.",
+    "ogDescription": "Los menús festivos y del almuerzo dominical de Masseria Don Gianvito en Noci.",
+    "twitterDescription": "Menú de Navidad (60 €), San Esteban (50 €), Año Nuevo (60 €) y domingo (40 €)."
+  },
+  "breadcrumb": "Eventos y Menús",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "Eventos",
+    "titleLine2": "y menús",
+    "lead": "Las mesas festivas y el almuerzo del domingo. Elige la cita, consulta el menú y reserva con un mensaje o una llamada."
+  },
+  "tabs": {
+    "stageAria": "Menús de los eventos",
+    "tablistAria": "Elige el evento",
+    "weekly": "Cada semana"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "por persona · adultos",
+    "bookingRequired": "Reserva obligatoria"
+  },
+  "book": {
+    "titleBefore": "Reserva tu",
+    "titleEm": "sitio en la mesa",
+    "text": "Escríbenos por WhatsApp o llama al {{tel}}. Indícanos la fecha y el número de personas: te confirmamos la disponibilidad.",
+    "bookBtn": "Reservar {{nome}}",
+    "callBtn": "Llamar"
+  },
+  "whatsapp": {
+    "msg": "Hola, me gustaría reservar para \"{{nome}}\" ({{data}}) en Masseria Don Gianvito. Somos ___ personas. Gracias."
+  },
+  "items": {
+    "natale": {
+      "nome": "Navidad",
+      "data": "25 de diciembre",
+      "tipo": "Menú almuerzo",
+      "portate": [
+        {
+          "titolo": "Entrantes",
+          "testo": "Degustaciones de la casa, frías y calientes: once pequeños platos"
+        },
+        {
+          "titolo": "Primeros",
+          "testo": "Dos primeros emplatados, acompañados de crudités"
+        },
+        {
+          "titolo": "Segundo",
+          "testo": "Parrillada mixta: salchicha de ternera, salchicha de cerdo, bombette y cordero"
+        },
+        {
+          "titolo": "Guarniciones",
+          "testo": "Ensalada verde y patatas asadas"
+        },
+        {
+          "titolo": "Fruta",
+          "testo": "Fruta de temporada"
+        },
+        {
+          "titolo": "Postres",
+          "testo": "Dulces navideños"
+        },
+        {
+          "titolo": "Bebidas",
+          "testo": "Agua, vino, cerveza, cola y naranjada · café o licor"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "San Esteban",
+      "data": "26 de diciembre",
+      "tipo": "Menú almuerzo",
+      "portate": [
+        {
+          "titolo": "Entrantes",
+          "testo": "Degustaciones de la casa, frías y calientes: once pequeños platos"
+        },
+        {
+          "titolo": "Primeros",
+          "testo": "Dos primeros emplatados, acompañados de crudités"
+        },
+        {
+          "titolo": "Segundo",
+          "testo": "Parrillada mixta: salchicha de ternera, salchicha de cerdo, bombette y cordero"
+        },
+        {
+          "titolo": "Guarniciones",
+          "testo": "Ensalada verde y patatas asadas"
+        },
+        {
+          "titolo": "Fruta",
+          "testo": "Fruta de temporada"
+        },
+        {
+          "titolo": "Postres",
+          "testo": "Dulces navideños"
+        },
+        {
+          "titolo": "Bebidas",
+          "testo": "Agua, vino, cerveza, cola y naranjada · café o licor"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "Año Nuevo",
+      "data": "1 de enero",
+      "tipo": "Menú almuerzo",
+      "portate": [
+        {
+          "titolo": "Entrantes",
+          "testo": "Degustaciones de la casa, frías y calientes: once pequeños platos"
+        },
+        {
+          "titolo": "Primeros",
+          "testo": "Dos primeros emplatados, acompañados de crudités"
+        },
+        {
+          "titolo": "Segundo",
+          "testo": "Parrillada mixta: salchicha de ternera, salchicha de cerdo, bombette y cordero"
+        },
+        {
+          "titolo": "Guarniciones",
+          "testo": "Ensalada verde y patatas asadas"
+        },
+        {
+          "titolo": "Fruta",
+          "testo": "Fruta de temporada"
+        },
+        {
+          "titolo": "Postres",
+          "testo": "Dulces navideños"
+        },
+        {
+          "titolo": "Bebidas",
+          "testo": "Agua, vino, cerveza, cola y naranjada · café o licor"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "Domingo",
+      "data": "Cada domingo al mediodía",
+      "tipo": "Menú almuerzo",
+      "portate": [
+        {
+          "titolo": "Entrantes",
+          "testo": "Degustaciones de la casa, frías y calientes: once pequeños platos"
+        },
+        {
+          "titolo": "Primeros",
+          "testo": "Dos degustaciones de pasta, acompañadas de crudités"
+        },
+        {
+          "titolo": "Segundo",
+          "testo": "Parrillada mixta: salchicha de ternera, salchicha de cerdo, bombette y cordero"
+        },
+        {
+          "titolo": "Guarniciones",
+          "testo": "Ensalada verde y patatas asadas"
+        },
+        {
+          "titolo": "Fruta",
+          "testo": "Fruta de temporada emplatada"
+        },
+        {
+          "titolo": "Postres",
+          "testo": "Dulces de la casa"
+        },
+        {
+          "titolo": "Bebidas",
+          "testo": "Agua, vino, cola, naranjada y cerveza"
+        }
+      ]
+    }
+  }
+}

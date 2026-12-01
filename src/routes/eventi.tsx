@@ -1,116 +1,88 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { MessageCircle, Phone } from "lucide-react";
 import { getAbsoluteUrl } from "@/config/site";
 import { MASSERIA } from "@/data/masseria";
+import { DEFAULT_LOCALE, getI18n, type Locale } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import "@/styles/eventi.css";
 
 export const Route = createFileRoute("/eventi")({
-  head: () => ({
-    meta: [
-      { title: "Appuntamenti e Menù — Masseria Don Gianvito" },
-      {
-        name: "description",
-        content:
-          "Menù di Natale, Santo Stefano, Capodanno e pranzo della domenica alla Masseria Don Gianvito di Noci. Prenota su WhatsApp o chiamando il 333 387 0292.",
-      },
-      { property: "og:title", content: "Appuntamenti e Menù — Masseria Don Gianvito" },
-      {
-        property: "og:description",
-        content:
-          "Le locandine dei menù delle feste e del pranzo domenicale della Masseria Don Gianvito, a Noci.",
-      },
-      { property: "og:url", content: getAbsoluteUrl("/eventi") },
-      { property: "og:type", content: "website" },
-      {
-        property: "og:image",
-        content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
-      },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Appuntamenti e Menù — Masseria Don Gianvito" },
-      {
-        name: "twitter:description",
-        content:
-          "Menù di Natale (€60), Santo Stefano (€50), Capodanno (€60) e pranzo della domenica (€40) alla Masseria Don Gianvito a Noci.",
-      },
-      {
-        name: "twitter:image",
-        content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
-      },
-    ],
-    links: [{ rel: "canonical", href: getAbsoluteUrl("/eventi") }],
-  }),
+  head: (ctx) => {
+    const locale =
+      (ctx?.match?.context as { getLocale?: () => Locale } | undefined)?.getLocale?.() ??
+      DEFAULT_LOCALE;
+    const t = getI18n(locale).getFixedT(locale, "eventi");
+    const title = t("meta.title");
+    return {
+      meta: [
+        { title },
+        { name: "description", content: t("meta.description") },
+        { property: "og:title", content: title },
+        { property: "og:description", content: t("meta.ogDescription") },
+        { property: "og:url", content: getAbsoluteUrl("/eventi") },
+        { property: "og:type", content: "website" },
+        {
+          property: "og:image",
+          content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
+        },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:title", content: title },
+        { name: "twitter:description", content: t("meta.twitterDescription") },
+        {
+          name: "twitter:image",
+          content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
+        },
+      ],
+      links: [{ rel: "canonical", href: getAbsoluteUrl("/eventi") }],
+    };
+  },
   component: EventiPage,
 });
 
 type Portata = { titolo: string; testo: string };
-type Appuntamento = {
-  id: string;
-  nome: string;
-  data: string;
-  tipo: string;
-  prezzo: number;
-  portate: Portata[];
-  nota?: string;
-};
+type EventKey = "natale" | "santo-stefano" | "capodanno" | "domenica";
 
-const ARROSTO = "Salsiccia di vitello, salsiccia di maiale, bombette e agnello";
-const BEVANDE_FESTE = "Acqua, vino, birra, coca-cola e aranciata · caffè o amaro";
-
-const festa = (id: string, nome: string, data: string, prezzo: number): Appuntamento => ({
-  id,
-  nome,
-  data,
-  tipo: "Menù pranzo",
-  prezzo,
-  portate: [
-    { titolo: "Antipasti", testo: "Assaggi della casa, caldi e freddi: undici piccole portate" },
-    { titolo: "Primi", testo: "Due primi impiattati, accompagnati da crudité" },
-    { titolo: "Secondo", testo: `Arrosto misto: ${ARROSTO.toLowerCase()}` },
-    { titolo: "Contorni", testo: "Insalata verde e patate arrosto" },
-    { titolo: "Frutta", testo: "Frutta di stagione" },
-    { titolo: "Dolci", testo: "Dolci natalizi" },
-    { titolo: "Bevande", testo: BEVANDE_FESTE },
-  ],
-});
-
-const APPUNTAMENTI: Appuntamento[] = [
-  festa("natale", "Natale", "25 dicembre", 60),
-  festa("santo-stefano", "Santo Stefano", "26 dicembre", 50),
-  festa("capodanno", "Capodanno", "1 gennaio", 60),
-  {
-    id: "domenica",
-    nome: "Domenica",
-    data: "Ogni domenica a pranzo",
-    tipo: "Menù pranzo",
-    prezzo: 40,
-    portate: [
-      { titolo: "Antipasti", testo: "Assaggi della casa, caldi e freddi: undici piccole portate" },
-      { titolo: "Primi", testo: "Due assaggi di primo, accompagnati da crudité" },
-      { titolo: "Secondo", testo: `Arrosto misto: ${ARROSTO.toLowerCase()}` },
-      { titolo: "Contorni", testo: "Insalata verde e patate arrosto" },
-      { titolo: "Frutta", testo: "Frutta di stagione impiattata" },
-      { titolo: "Dolci", testo: "Dolcetti della casa" },
-      { titolo: "Bevande", testo: "Acqua, vino, coca-cola, aranciata e birra" },
-    ],
-  },
+const EVENT_DEFS: { id: EventKey; prezzo: number }[] = [
+  { id: "natale", prezzo: 60 },
+  { id: "santo-stefano", prezzo: 50 },
+  { id: "capodanno", prezzo: 60 },
+  { id: "domenica", prezzo: 40 },
 ];
 
 const ROMANI = ["I", "II", "III", "IV", "V", "VI", "VII"];
 
-function whatsappFor(a: Appuntamento) {
-  const msg = `Buongiorno, vorrei prenotare per il "${a.nome}" (${a.data}) alla Masseria Don Gianvito. Siamo in ___ persone. Grazie.`;
-  return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
-}
-
 function EventiPage() {
-  const [activeId, setActiveId] = useState(APPUNTAMENTI[0].id);
-  const active = APPUNTAMENTI.find((a) => a.id === activeId) ?? APPUNTAMENTI[0];
+  const { t, i18n } = useTranslation(["eventi", "common"]);
+  const [activeId, setActiveId] = useState<EventKey>("natale");
+
+  const appuntamenti = EVENT_DEFS.map((def) => {
+    const item = t(`items.${def.id}`, { returnObjects: true }) as {
+      nome: string;
+      data: string;
+      tipo: string;
+      portate: Portata[];
+    };
+    return {
+      id: def.id,
+      prezzo: def.prezzo,
+      ...item,
+    };
+  });
+
+  const active = appuntamenti.find((a) => a.id === activeId) ?? appuntamenti[0];
+
+  const whatsappFor = (a: typeof active) => {
+    const msg = t("whatsapp.msg", { nome: a.nome, data: a.data });
+    return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
+  };
 
   return (
     <main className="ev-page" data-tone="light">
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Appuntamenti & Menù" }]} />
+      <Breadcrumb
+        items={[{ label: t("common:breadcrumb.home"), href: "/" }, { label: t("breadcrumb") }]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -119,14 +91,14 @@ function EventiPage() {
             "@type": "Menu",
             name: "Menù degli Appuntamenti — Masseria Don Gianvito",
             url: getAbsoluteUrl("/eventi"),
-            inLanguage: "it",
+            inLanguage: i18n.language || "it",
             provider: {
               "@type": "Restaurant",
               name: MASSERIA.nome,
               telephone: "+393333870292",
               url: getAbsoluteUrl("/"),
             },
-            hasMenuSection: APPUNTAMENTI.map((a) => ({
+            hasMenuSection: appuntamenti.map((a) => ({
               "@type": "MenuSection",
               name: `${a.tipo} ${a.nome} (${a.data})`,
               offers: {
@@ -148,61 +120,60 @@ function EventiPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
-            APPUNTAMENTI.filter((a) => a.id !== "domenica").map((a) => ({
-              "@context": "https://schema.org",
-              "@type": "Event",
-              name: `${a.nome} — ${a.tipo}`,
-              description: `Pranzo di ${a.nome} alla Masseria Don Gianvito di Noci. Menù completo a €${a.prezzo} a persona. Prenotazione obbligatoria.`,
-              startDate:
-                a.id === "natale"
-                  ? "2026-12-25T13:00:00+01:00"
-                  : a.id === "santo-stefano"
-                    ? "2026-12-26T13:00:00+01:00"
-                    : "2027-01-01T13:00:00+01:00",
-              eventStatus: "https://schema.org/EventScheduled",
-              eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-              location: {
-                "@type": "Place",
-                name: MASSERIA.nome,
-                address: {
-                  "@type": "PostalAddress",
-                  streetAddress: MASSERIA.indirizzo,
-                  addressCountry: "IT",
+            appuntamenti
+              .filter((a) => a.id !== "domenica")
+              .map((a) => ({
+                "@context": "https://schema.org",
+                "@type": "Event",
+                name: `${a.nome} — ${a.tipo}`,
+                description: `Pranzo di ${a.nome} alla Masseria Don Gianvito di Noci. Menù completo a €${a.prezzo} a persona. Prenotazione obbligatoria.`,
+                startDate:
+                  a.id === "natale"
+                    ? "2026-12-25T13:00:00+01:00"
+                    : a.id === "santo-stefano"
+                      ? "2026-12-26T13:00:00+01:00"
+                      : "2027-01-01T13:00:00+01:00",
+                eventStatus: "https://schema.org/EventScheduled",
+                eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+                location: {
+                  "@type": "Place",
+                  name: MASSERIA.nome,
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: MASSERIA.indirizzo,
+                    addressCountry: "IT",
+                  },
                 },
-              },
-              organizer: {
-                "@type": "Restaurant",
-                name: MASSERIA.nome,
-                telephone: "+393333870292",
-                url: getAbsoluteUrl("/"),
-              },
-              offers: {
-                "@type": "Offer",
-                price: String(a.prezzo),
-                priceCurrency: "EUR",
-                availability: "https://schema.org/InStock",
-                url: getAbsoluteUrl("/eventi"),
-              },
-            })),
+                organizer: {
+                  "@type": "Restaurant",
+                  name: MASSERIA.nome,
+                  telephone: "+393333870292",
+                  url: getAbsoluteUrl("/"),
+                },
+                offers: {
+                  "@type": "Offer",
+                  price: String(a.prezzo),
+                  priceCurrency: "EUR",
+                  availability: "https://schema.org/InStock",
+                  url: getAbsoluteUrl("/eventi"),
+                },
+              })),
           ),
         }}
       />
       <header className="ev-intro">
-        <p className="ev-kicker">Masseria Don Gianvito · Noci</p>
+        <p className="ev-kicker">{t("intro.kicker")}</p>
         <h1 className="ev-title">
-          Appuntamenti
+          {t("intro.titleLine1")}
           <br />
-          <em>&amp; menù</em>
+          <em>{t("intro.titleLine2")}</em>
         </h1>
-        <p className="ev-lead">
-          Le tavole delle feste e il pranzo della domenica. Scegli l'appuntamento, leggi il menù e
-          prenota con un messaggio o una telefonata.
-        </p>
+        <p className="ev-lead">{t("intro.lead")}</p>
       </header>
 
-      <section className="ev-stage" aria-label="Menù degli appuntamenti">
-        <div className="ev-tabs" role="tablist" aria-label="Scegli l'appuntamento">
-          {APPUNTAMENTI.map((a, i) => (
+      <section className="ev-stage" aria-label={t("tabs.stageAria")}>
+        <div className="ev-tabs" role="tablist" aria-label={t("tabs.tablistAria")}>
+          {appuntamenti.map((a, i) => (
             <button
               key={a.id}
               type="button"
@@ -215,7 +186,9 @@ function EventiPage() {
             >
               <span className="ev-tab-num">0{i + 1}</span>
               <span className="ev-tab-name">{a.nome}</span>
-              <span className="ev-tab-date">{a.id === "domenica" ? "Ogni settimana" : a.data}</span>
+              <span className="ev-tab-date">
+                {a.id === "domenica" ? t("tabs.weekly") : a.data}
+              </span>
             </button>
           ))}
         </div>
@@ -234,7 +207,7 @@ function EventiPage() {
               <span className="ev-corner ev-corner--bl" />
               <span className="ev-corner ev-corner--br" />
 
-              <p className="ev-poster-brand">Masseria Don Gianvito</p>
+              <p className="ev-poster-brand">{t("poster.brand")}</p>
               <div className="ev-poster-rule" />
               <p className="ev-poster-type">{active.tipo}</p>
               <h2 className="ev-poster-name">{active.nome}</h2>
@@ -252,9 +225,9 @@ function EventiPage() {
 
               <div className="ev-price">
                 <span className="ev-price-value">€ {active.prezzo}</span>
-                <span className="ev-price-unit">a persona · adulti</span>
+                <span className="ev-price-unit">{t("poster.perPerson")}</span>
               </div>
-              <p className="ev-poster-note">Prenotazione obbligatoria</p>
+              <p className="ev-poster-note">{t("poster.bookingRequired")}</p>
             </div>
           </article>
         </div>
@@ -264,12 +237,9 @@ function EventiPage() {
         <div className="ev-book-inner">
           <div>
             <h2 id="ev-book-title" className="ev-book-title">
-              Riserva il tuo <em>posto a tavola</em>
+              {t("book.titleBefore")} <em>{t("book.titleEm")}</em>
             </h2>
-            <p className="ev-book-text">
-              Scrivici su WhatsApp o chiama il {MASSERIA.telefono}. Indicaci l'appuntamento e il
-              numero di persone: ti confermiamo la disponibilità.
-            </p>
+            <p className="ev-book-text">{t("book.text", { tel: MASSERIA.telefono })}</p>
           </div>
           <div className="ev-book-actions">
             <a
@@ -279,11 +249,11 @@ function EventiPage() {
               className="ev-btn ev-btn--solid"
             >
               <MessageCircle size={16} aria-hidden="true" />
-              Prenota {active.nome}
+              {t("book.bookBtn", { nome: active.nome })}
             </a>
             <a href={MASSERIA.telefonoHref} className="ev-btn ev-btn--ghost">
               <Phone size={16} aria-hidden="true" />
-              Chiama
+              {t("book.callBtn")}
             </a>
           </div>
         </div>

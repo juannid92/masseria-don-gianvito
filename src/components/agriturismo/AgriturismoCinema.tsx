@@ -1,35 +1,13 @@
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-// Real photographs can be assigned here; existing WebPs are flat placeholders.
-const scenes: { img: string | null; title: string; desc: string; label: string }[] = [
-  {
-    img: null,
-    title: "La sera comincia\ndalla campagna.",
-    desc: "La tavola della masseria.",
-    label: "L’arrivo",
-  },
-  {
-    img: null,
-    title: "La luce cambia.\nIl ritmo rallenta.",
-    desc: "Ospitalità nel cuore dell’azienda.",
-    label: "La soglia",
-  },
-  {
-    img: null,
-    title: "Si entra\nnel cortile.",
-    desc: "Un luogo di lavoro che accoglie gli ospiti.",
-    label: "Il luogo",
-  },
-  {
-    img: null,
-    title: "Poi ci si siede\na tavola.",
-    desc: "Cucina e brace, con i prodotti della masseria.",
-    label: "La tavola",
-  },
-];
+type SceneCopy = { title: string; desc: string; label: string };
+
 export function AgriturismoCinema() {
+  const { t } = useTranslation("agriturismo");
+  const scenes = t("cinema.scenes", { returnObjects: true }) as SceneCopy[];
   const root = useRef<HTMLElement>(null);
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -70,27 +48,17 @@ export function AgriturismoCinema() {
       ref={root}
       className="journey-cinema"
       data-tone="dark"
-      aria-label="Capitolo 04, Agriturismo"
+      aria-label={t("cinema.ariaLabel")}
     >
       <div className="journey-cinema-stage">
         {scenes.map((scene, i) => (
-          <article key={scene.label} className="journey-cinema-scene">
-            {scene.img ? (
-              <img
-                src={scene.img}
-                alt={scene.label}
-                width="1024"
-                height="1024"
-                loading={i === 0 ? "eager" : "lazy"}
-              />
-            ) : (
-              <div className="journey-cinema-depth" aria-hidden="true">
-                {scene.label}
-              </div>
-            )}
+          <article key={i} className="journey-cinema-scene">
+            <div className="journey-cinema-depth" aria-hidden="true">
+              {scene.label}
+            </div>
             <div className="journey-cinema-scrim" />
             <div className="journey-cinema-copy journey-shell">
-              <p className="journey-kicker">04 · Agriturismo / {scene.label}</p>
+              <p className="journey-kicker">{t("cinema.kickerPrefix", { label: scene.label })}</p>
               {i === 0 ? <h1>{scene.title}</h1> : <h2>{scene.title}</h2>}
               <p>{scene.desc}</p>
             </div>

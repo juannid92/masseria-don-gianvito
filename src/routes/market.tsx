@@ -1,7 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, useMemo } from "react";
+import { useTranslation } from "react-i18next";
 import { getAbsoluteUrl } from "@/config/site";
 import { MASSERIA } from "@/data/masseria";
+import { DEFAULT_LOCALE, getI18n, type Locale } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import {
   PRODOTTI_MARKET,
@@ -13,40 +15,36 @@ import {
 import "@/styles/market.css";
 
 export const Route = createFileRoute("/market")({
-  head: () => ({
-    meta: [
-      { title: "Market — Prodotti Tipici · Masseria Don Gianvito" },
-      {
-        name: "description",
-        content:
-          "Prodotti tipici della Masseria Don Gianvito: carne, formaggi, salumi, farine Senatore Cappelli, pasta artigianale e panificio. Ordina su WhatsApp con consegna a domicilio.",
-      },
-      { property: "og:title", content: "Market — Prodotti Tipici · Masseria Don Gianvito" },
-      {
-        property: "og:description",
-        content:
-          "Carne dei nostri allevamenti, formaggi del caseificio interno, salumi stagionati, farine e panificio con consegna a domicilio a Noci e dintorni.",
-      },
-      { property: "og:url", content: getAbsoluteUrl("/market") },
-      { property: "og:type", content: "website" },
-      {
-        property: "og:image",
-        content: getAbsoluteUrl("/images/market/bombetta-classica.webp"),
-      },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Market — Prodotti Tipici · Masseria Don Gianvito" },
-      {
-        name: "twitter:description",
-        content:
-          "Ordina carne, bombette in 13 gusti, formaggi del caseificio e prodotti tipici della Masseria Don Gianvito con consegna a domicilio.",
-      },
-      {
-        name: "twitter:image",
-        content: getAbsoluteUrl("/images/market/bombetta-classica.webp"),
-      },
-    ],
-    links: [{ rel: "canonical", href: getAbsoluteUrl("/market") }],
-  }),
+  head: (ctx) => {
+    const locale =
+      (ctx?.match?.context as { getLocale?: () => Locale } | undefined)?.getLocale?.() ??
+      DEFAULT_LOCALE;
+    const t = getI18n(locale).getFixedT(locale, "market");
+    const title = t("meta.title");
+    const description = t("meta.description");
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: t("meta.ogDescription") },
+        { property: "og:url", content: getAbsoluteUrl("/market") },
+        { property: "og:type", content: "website" },
+        {
+          property: "og:image",
+          content: getAbsoluteUrl("/images/market/bombetta-classica.webp"),
+        },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:title", content: title },
+        { name: "twitter:description", content: t("meta.twitterDescription") },
+        {
+          name: "twitter:image",
+          content: getAbsoluteUrl("/images/market/bombetta-classica.webp"),
+        },
+      ],
+      links: [{ rel: "canonical", href: getAbsoluteUrl("/market") }],
+    };
+  },
   component: MarketPage,
 });
 
@@ -72,45 +70,10 @@ function formatPrice(val: number) {
   return Number.isInteger(val) ? String(val) : val.toFixed(2).replace(".", ",");
 }
 
-function buildWhatsappOrder(items: CartItem[], products: ProdottoMarket[]) {
-  const lines = items
-    .map((item) => {
-      const resolved = resolveCartEntry(item, products);
-      if (!resolved) return null;
-      const unit = resolved.variant?.unita ?? resolved.product.unita ?? "/kg";
-      const prezzo =
-        resolved.prezzo != null ? `€${formatPrice(resolved.prezzo)}${unit}` : "su richiesta";
-      return `• ${resolved.label} × ${item.qty} (${prezzo})`;
-    })
-    .filter(Boolean);
-
-  const totale = items.reduce((sum, item) => {
-    const resolved = resolveCartEntry(item, products);
-    return sum + (resolved?.prezzo ?? 0) * item.qty;
-  }, 0);
-
-  const msg = [
-    `Buongiorno, vorrei ordinare dal Market della Masseria Don Gianvito:`,
-    ``,
-    ...lines,
-    ``,
-    `Totale stimato: €${totale.toFixed(2)}`,
-    ``,
-    `Consegna a domicilio. Attendo conferma di disponibilità e orario. Grazie!`,
-  ].join("\n");
-
-  return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
-}
-
-function buildWhatsappInfo(product: ProdottoMarket, variant?: VarianteProdottoMarket) {
-  const nome = variant ? `${product.nome} (${variant.nome})` : product.nome;
-  const msg = `Buongiorno, vorrei informazioni su "${nome}" dal Market della Masseria Don Gianvito. Prezzo, disponibilità e consegna a domicilio. Grazie!`;
-  return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
-}
-
 // ── Componente ─────────────────────────────────────────────────────────────────
 
 function MarketPage() {
+  const { t } = useTranslation(["market", "common"]);
   const [activeCategory, setActiveCategory] = useState<CategoriaMarket | "tutti">("tutti");
   const [cart, setCart] = useState<CartItem[]>([]);
   const [showCart, setShowCart] = useState(false);
@@ -161,6 +124,44 @@ function MarketPage() {
     return cart.find((item) => item.key === key)?.qty ?? 0;
   };
 
+  const buildWhatsappOrder = (items: CartItem[]) => {
+    const lines = items
+      .map((item) => {
+        const resolved = resolveCartEntry(item, PRODOTTI_MARKET);
+        if (!resolved) return null;
+        const unit = resolved.variant?.unita ?? resolved.product.unita ?? "/kg";
+        const prezzo =
+          resolved.prezzo != null
+            ? `€${formatPrice(resolved.prezzo)}${unit}`
+            : t("whatsapp.onRequest");
+        return `• ${resolved.label} × ${item.qty} (${prezzo})`;
+      })
+      .filter(Boolean);
+
+    const totale = items.reduce((sum, item) => {
+      const resolved = resolveCartEntry(item, PRODOTTI_MARKET);
+      return sum + (resolved?.prezzo ?? 0) * item.qty;
+    }, 0);
+
+    const msg = [
+      t("whatsapp.orderIntro"),
+      ``,
+      ...lines,
+      ``,
+      t("whatsapp.totalLabel", { total: totale.toFixed(2) }),
+      ``,
+      t("whatsapp.deliveryNote"),
+    ].join("\n");
+
+    return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
+  };
+
+  const buildWhatsappInfo = (product: ProdottoMarket, variant?: VarianteProdottoMarket) => {
+    const nome = variant ? `${product.nome} (${variant.nome})` : product.nome;
+    const msg = t("whatsapp.infoMsg", { name: nome });
+    return `${MASSERIA.whatsapp.split("?")[0]}?text=${encodeURIComponent(msg)}`;
+  };
+
   // Raggruppa prodotti per categoria quando filtro è "tutti"
   const groupedProducts = useMemo(() => {
     if (activeCategory !== "tutti") return null;
@@ -174,7 +175,9 @@ function MarketPage() {
 
   return (
     <div className="market-page min-h-screen pt-[var(--page-header-safe-offset)]" data-tone="light">
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Market" }]} />
+      <Breadcrumb
+        items={[{ label: t("common:breadcrumb.home"), href: "/" }, { label: t("breadcrumb") }]}
+      />
 
       {/* JSON-LD Store */}
       <script
@@ -219,17 +222,13 @@ function MarketPage() {
 
       {/* Hero */}
       <section className="market-hero">
-        <p className="market-hero-kicker">Consegna a domicilio · Noci e dintorni</p>
+        <p className="market-hero-kicker">{t("hero.kicker")}</p>
         <h1 className="market-hero-title">
-          Il Market
+          {t("hero.titleLine1")}
           <br />
-          <em>della Masseria</em>
+          <em>{t("hero.titleLine2")}</em>
         </h1>
-        <p className="market-hero-desc">
-          Carne dei nostri allevamenti, formaggi del caseificio interno, salumi stagionati, farine
-          Senatore Cappelli, pasta artigianale e panificio fresco. Componi il tuo ordine e ricevilo
-          a casa.
-        </p>
+        <p className="market-hero-desc">{t("hero.desc")}</p>
       </section>
 
       {/* Filtri categoria */}
@@ -239,7 +238,7 @@ function MarketPage() {
           className="market-filter-tab"
           data-active={activeCategory === "tutti"}
         >
-          Tutti
+          {t("filters.all")}
         </button>
         {CATEGORIE_MARKET.map((cat) => (
           <button
@@ -248,7 +247,7 @@ function MarketPage() {
             className="market-filter-tab"
             data-active={activeCategory === cat.id}
           >
-            {cat.nome}
+            {t(`filters.categories.${cat.id}`, { defaultValue: cat.nome })}
           </button>
         ))}
       </nav>
@@ -258,7 +257,8 @@ function MarketPage() {
         {groupedProducts ? (
           // Vista raggruppata per categoria
           Object.entries(groupedProducts).map(([catId, products]) => {
-            const catName = CATEGORIE_MARKET.find((c) => c.id === catId)?.nome ?? catId;
+            const fallbackName = CATEGORIE_MARKET.find((c) => c.id === catId)?.nome ?? catId;
+            const catName = t(`filters.categories.${catId}`, { defaultValue: fallbackName });
             return (
               <div key={catId} className="market-category-group">
                 <h2 className="market-category-title">{catName}</h2>
@@ -295,10 +295,7 @@ function MarketPage() {
       </section>
 
       {/* Disclaimer */}
-      <div className="market-disclaimer mb-24">
-        I prezzi indicati sono al kg e soggetti a variazione. Conferma prezzo e disponibilità via
-        WhatsApp o chiamata prima dell'ordine.
-      </div>
+      <div className="market-disclaimer mb-24">{t("disclaimer")}</div>
 
       {/* Floating cart FAB */}
       {cartCount > 0 && (
@@ -323,7 +320,7 @@ function MarketPage() {
               <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6" />
             </svg>
             <span className="market-fab-label">
-              {cartCount} {cartCount === 1 ? "prodotto" : "prodotti"}
+              {cartCount} {cartCount === 1 ? t("fab.itemSingular") : t("fab.itemPlural")}
             </span>
             <span className="market-fab-total">€{cartTotal.toFixed(2)}</span>
           </button>
@@ -339,11 +336,11 @@ function MarketPage() {
           />
           <div className="relative w-full max-w-md rounded-t-xl bg-[color:var(--market-surface)] p-8 shadow-2xl sm:rounded-xl">
             <div className="mb-6 flex items-center justify-between">
-              <h3 className="market-drawer-title">Il tuo ordine</h3>
+              <h3 className="market-drawer-title">{t("drawer.title")}</h3>
               <button
                 onClick={() => setShowCart(false)}
                 className="text-2xl leading-none text-[color:var(--market-text-muted)]/40 hover:text-[color:var(--market-text)]"
-                aria-label="Chiudi carrello"
+                aria-label={t("drawer.closeAria")}
               >
                 ×
               </button>
@@ -372,28 +369,28 @@ function MarketPage() {
             <div className="my-6 h-px bg-[color:var(--market-accent)]/10" />
 
             <div className="mb-8 flex items-center justify-between">
-              <span className="market-drawer-total-label">Totale stimato</span>
+              <span className="market-drawer-total-label">{t("drawer.totalLabel")}</span>
               <span className="market-drawer-total-value">€{cartTotal.toFixed(2)}</span>
             </div>
 
             <a
-              href={buildWhatsappOrder(cart, PRODOTTI_MARKET)}
+              href={buildWhatsappOrder(cart)}
               target="_blank"
               rel="noopener noreferrer"
               className="market-drawer-cta block w-full bg-[color:var(--market-accent)] py-4 text-center text-[color:var(--market-surface)] transition-opacity hover:opacity-90"
             >
-              Ordina su WhatsApp
+              {t("drawer.orderWhatsapp")}
             </a>
 
             <a
               href={MASSERIA.telefonoHref}
               className="market-drawer-cta mt-3 block w-full border border-[color:var(--market-accent)]/20 py-3.5 text-center text-[color:var(--market-text)] transition-colors hover:bg-[color:var(--market-text-muted)]/5"
             >
-              Oppure chiama {MASSERIA.telefono}
+              {t("drawer.orCall", { tel: MASSERIA.telefono })}
             </a>
 
             <p className="mt-5 text-center text-xs text-[color:var(--market-text-muted)]/40">
-              Prezzo e disponibilità da confermare. Consegna a domicilio nella zona di Noci.
+              {t("drawer.confirmNote")}
             </p>
           </div>
         </div>
@@ -417,6 +414,7 @@ function MarketItem({
   onRemove: (variantId?: string) => void;
   onInfo: (variant?: VarianteProdottoMarket) => string;
 }) {
+  const { t } = useTranslation("market");
   const varianti = product.varianti;
   const [selectedVariantId, setSelectedVariantId] = useState<string | undefined>(
     varianti && varianti.length > 0 ? varianti[0].id : undefined,
@@ -431,7 +429,7 @@ function MarketItem({
   const activeDesc = activeVariant?.descrizione ?? product.descrizione;
   const activePrice = activeVariant?.prezzo !== undefined ? activeVariant.prezzo : product.prezzo;
   const activeUnit = activeVariant?.unita ?? product.unita ?? "/kg";
-  const variantLabel = product.variantLabel ?? "Gusto";
+  const variantLabel = product.variantLabel ?? t("item.defaultVariantLabel");
   const qty = getQty(activeVariant?.id);
   const fullLabel = activeVariant ? `${product.nome} (${activeVariant.nome})` : product.nome;
 
@@ -463,7 +461,7 @@ function MarketItem({
           src={activeImage}
           alt={
             activeImage.includes("placeholder")
-              ? `Foto prodotto - ${product.categoria === "carne" ? "carne" : product.categoria}`
+              ? t("item.placeholderPhoto", { category: product.categoria })
               : activeDesc
           }
           loading="lazy"
@@ -477,7 +475,7 @@ function MarketItem({
               type="button"
               onClick={() => stepVariant(-1)}
               className="market-image-nav market-image-nav--prev"
-              aria-label="Gusto precedente"
+              aria-label={t("item.prevVariant")}
             >
               ‹
             </button>
@@ -485,7 +483,7 @@ function MarketItem({
               type="button"
               onClick={() => stepVariant(1)}
               className="market-image-nav market-image-nav--next"
-              aria-label="Gusto successivo"
+              aria-label={t("item.nextVariant")}
             >
               ›
             </button>
@@ -504,7 +502,7 @@ function MarketItem({
             <div
               className="market-variants"
               role="group"
-              aria-label={`${variantLabel} di ${product.nome}`}
+              aria-label={t("item.variantOf", { label: variantLabel, name: product.nome })}
             >
               <p className="market-variants-label">
                 {variantLabel}: <strong>{activeVariant?.nome}</strong>
@@ -538,14 +536,14 @@ function MarketItem({
               <span className="market-item-unit">{activeUnit}</span>
             </div>
           ) : (
-            <span className="market-item-price-request">Prezzo su richiesta</span>
+            <span className="market-item-price-request">{t("item.priceOnRequest")}</span>
           )}
           {qty === 0 ? (
             <div className="market-item-actions">
               <button
                 onClick={() => onAdd(activeVariant?.id)}
                 className="market-btn-add"
-                aria-label={`Aggiungi ${fullLabel}`}
+                aria-label={t("item.addAria", { name: fullLabel })}
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -565,7 +563,7 @@ function MarketItem({
                 target="_blank"
                 rel="noopener noreferrer"
                 className="market-btn-info"
-                aria-label={`Info su ${fullLabel}`}
+                aria-label={t("item.infoAria", { name: fullLabel })}
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -585,7 +583,7 @@ function MarketItem({
               <button
                 onClick={() => onRemove(activeVariant?.id)}
                 className="market-qty-btn"
-                aria-label={`Rimuovi uno ${fullLabel}`}
+                aria-label={t("item.removeOneAria", { name: fullLabel })}
               >
                 −
               </button>
@@ -593,7 +591,7 @@ function MarketItem({
               <button
                 onClick={() => onAdd(activeVariant?.id)}
                 className="market-qty-btn"
-                aria-label={`Aggiungi uno ${fullLabel}`}
+                aria-label={t("item.addOneAria", { name: fullLabel })}
               >
                 +
               </button>

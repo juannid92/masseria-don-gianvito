@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 
 type Categoria = "caseificio" | "macelleria" | "campi";
@@ -242,52 +243,64 @@ const GrigliaProdotti = ({ prodotti }: { prodotti: Prodotto[] }) => {
 };
 
 const EtichettaCategoria = ({ categoria }: { categoria: Categoria }) => {
-  const config: Record<Categoria, { label: string; descrizione: string }> = {
-    caseificio: {
-      label: "Il Caseificio in Masseria",
-      descrizione:
-        "Lavoriamo esclusivamente il latte munto nella nostra stalla: pasta filata a mano, ricotta calda e formaggi affinati in masseria.",
-    },
-    macelleria: {
-      label: "La Macelleria e il Fornello",
-      descrizione:
-        "Carni dal nostro allevamento di bovini incrocio Pezzata Rossa e Frisona, preparazioni al banco e salumi della tradizione di Noci.",
-    },
-    campi: {
-      label: "I Campi e il Forno (120 Ettari)",
-      descrizione:
-        "Dal grano tenero per la nostra focaccia agli ortaggi, alla frutta e ai foraggi coltivati nei terreni che circondano la masseria.",
-    },
-  };
-
+  const { t } = useTranslation("pages");
   return (
     <div className="mb-10">
       <p
         className="font-eyebrow text-xs tracking-widest uppercase mb-3"
         style={{ color: "var(--oro-antico)" }}
       >
-        Filiera Corta · Noci
+        {t("prodotti.shortChain")}
       </p>
       <h2
         className="font-display text-3xl md:text-4xl font-light tracking-tight mb-4"
         style={{ color: "var(--carbone)" }}
       >
-        {config[categoria].label}
+        {t(`prodotti.catHeaders.${categoria}.label`)}
       </h2>
       <p
         className="text-base max-w-2xl leading-relaxed"
         style={{ color: "var(--muted-foreground)" }}
       >
-        {config[categoria].descrizione}
+        {t(`prodotti.catHeaders.${categoria}.desc`)}
       </p>
     </div>
   );
 };
 
+interface TranslatedProdottoItem {
+  id: string;
+  nome: string;
+  descrizione: string;
+  provenienza: string;
+  lavorazione: string;
+}
+
 export function GalleriaProdotti() {
-  const caseificio = prodotti.filter((p) => p.categoria === "caseificio");
-  const macelleria = prodotti.filter((p) => p.categoria === "macelleria");
-  const campi = prodotti.filter((p) => p.categoria === "campi");
+  const { t } = useTranslation("pages");
+  const translatedRaw = t("prodotti.items", { returnObjects: true });
+  const translatedById = new Map<string, TranslatedProdottoItem>(
+    Array.isArray(translatedRaw)
+      ? translatedRaw.map((item) => [item.id, item as TranslatedProdottoItem])
+      : []
+  );
+
+  const localizedProdotti: Prodotto[] = prodotti.map((base) => {
+    const tr = translatedById.get(base.id);
+    return tr
+      ? {
+          ...base,
+          nome: tr.nome,
+          descrizione: tr.descrizione,
+          provenienza: tr.provenienza,
+          lavorazione: tr.lavorazione,
+        }
+      : base;
+  });
+
+  const caseificio = localizedProdotti.filter((p) => p.categoria === "caseificio");
+  const macelleria = localizedProdotti.filter((p) => p.categoria === "macelleria");
+  const campi = localizedProdotti.filter((p) => p.categoria === "campi");
 
   return (
     <section
@@ -306,7 +319,7 @@ export function GalleriaProdotti() {
               className="pb-4 px-6 data-[state=active]:border-b-2 data-[state=active]:border-[color:var(--oro-antico)] data-[state=active]:text-[color:var(--oro-antico)] rounded-none bg-transparent text-[color:var(--pietra-800)] hover:text-[color:var(--oro-antico)] transition-colors"
             >
               <span className="font-eyebrow text-xs tracking-[0.22em] uppercase">
-                01 · Caseificio
+                {t("prodotti.tabs.caseificio")}
               </span>
             </TabsTrigger>
             <TabsTrigger
@@ -314,7 +327,7 @@ export function GalleriaProdotti() {
               className="pb-4 px-6 data-[state=active]:border-b-2 data-[state=active]:border-[color:var(--oro-antico)] data-[state=active]:text-[color:var(--oro-antico)] rounded-none bg-transparent text-[color:var(--pietra-800)] hover:text-[color:var(--oro-antico)] transition-colors"
             >
               <span className="font-eyebrow text-xs tracking-[0.22em] uppercase">
-                02 · Macelleria
+                {t("prodotti.tabs.macelleria")}
               </span>
             </TabsTrigger>
             <TabsTrigger
@@ -322,7 +335,7 @@ export function GalleriaProdotti() {
               className="pb-4 px-6 data-[state=active]:border-b-2 data-[state=active]:border-[color:var(--oro-antico)] data-[state=active]:text-[color:var(--oro-antico)] rounded-none bg-transparent text-[color:var(--pietra-800)] hover:text-[color:var(--oro-antico)] transition-colors"
             >
               <span className="font-eyebrow text-xs tracking-[0.22em] uppercase">
-                03 · Campi e Forno
+                {t("prodotti.tabs.campi")}
               </span>
             </TabsTrigger>
           </TabsList>

@@ -1,10 +1,20 @@
 import { useRef, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const HERO_IMG = "/images/masseria-aerial.jpg";
+const CAP_IMGS = [
+  HERO_IMG,
+  "/images/masseria/allevamento-campi-coltivati-01.jpeg",
+  "/images/masseria/allevamento-bovini-recinti-01.jpeg",
+  "/images/agriturismo-cinquecento-punto4.jpg",
+];
+
+type CapCopy = { n: string; t: string; d: string; alt: string };
 
 export function AgriturismoStoriaNuova() {
+  const { t } = useTranslation("agriturismo");
   const containerRef = useRef<HTMLDivElement>(null);
   const photoRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -55,36 +65,11 @@ export function AgriturismoStoriaNuova() {
     return () => ctx.revert();
   }, []);
 
-  const capitoli = [
-    {
-      n: "I",
-      t: "La casa",
-      d: "Le stesse mura, da cinque secoli.",
-      img: HERO_IMG,
-      alt: "Vista aerea della Masseria Don Gianvito",
-    },
-    {
-      n: "II",
-      t: "I campi",
-      d: "La terra che dà da mangiare a tutto il resto.",
-      img: "/images/masseria/allevamento-campi-coltivati-01.jpeg",
-      alt: "Campi coltivati intorno alla masseria",
-    },
-    {
-      n: "III",
-      t: "Gli animali",
-      d: "Allevati qui, nutriti qui.",
-      img: "/images/masseria/allevamento-bovini-recinti-01.jpeg",
-      alt: "Bovini allevati nei recinti della masseria",
-    },
-    {
-      n: "IV",
-      t: "Il lavoro",
-      d: "Ogni giorno, prima che si apra la tavola.",
-      img: "/images/agriturismo-cinquecento-punto4.jpg",
-      alt: "Trattore e seminatrice al lavoro nei campi della masseria",
-    },
-  ];
+  const rawCaps = t("storia.capitoli", { returnObjects: true }) as CapCopy[];
+  const capitoli = rawCaps.map((c, idx) => ({
+    ...c,
+    img: CAP_IMGS[idx] ?? HERO_IMG,
+  }));
 
   return (
     <section
@@ -97,7 +82,7 @@ export function AgriturismoStoriaNuova() {
       <div ref={photoRef} className="relative h-[70svh] min-h-[460px] md:h-[85svh]">
         <img
           src={HERO_IMG}
-          alt="Veduta aerea della Masseria Don Gianvito nelle campagne di Noci"
+          alt={t("storia.heroAlt")}
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div
@@ -107,14 +92,14 @@ export function AgriturismoStoriaNuova() {
         <div className="absolute bottom-0 left-0 right-0">
           <div className="mx-auto w-full max-w-[1300px] px-5 md:px-12 pb-10 md:pb-16">
             <span className="font-eyebrow text-[11px] tracking-[0.4em] text-[color:var(--oro-su-scuro)] mb-5 block">
-              DAL CINQUECENTO
+              {t("storia.eyebrow")}
             </span>
             <h2
               ref={titleRef}
               className="font-display text-[clamp(2.6rem,7.5vw,7rem)] leading-[0.95] max-w-[14ch]"
             >
-              La stessa casa,{" "}
-              <span className="text-[color:var(--oro-su-scuro)]">la stessa terra.</span>
+              {t("storia.titleBefore")}{" "}
+              <span className="text-[color:var(--oro-su-scuro)]">{t("storia.titleEm")}</span>
             </h2>
           </div>
         </div>
@@ -148,23 +133,22 @@ export function AgriturismoStoriaNuova() {
           <div className="md:col-span-5 aspect-[4/3] overflow-hidden bg-[color:var(--carminio-scuro)]/40">
             <img
               src="/images/agriturismo/agriturismo-sala-panoramica-01.jpeg"
-              alt="Sala panoramica dell'agriturismo Masseria Don Gianvito"
+              alt={t("storia.salaAlt")}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover opacity-80"
             />
           </div>
           <p className="md:col-span-7 text-[19px] md:text-[24px] leading-relaxed">
-            La masseria attraversa i secoli conservando il rapporto fra casa, campi, animali e
-            lavoro. Oggi l’Agriturismo è il punto in cui questa storia si apre agli ospiti.
+            {t("storia.p1")}
           </p>
           <p className="md:col-span-4 md:col-start-5 font-display italic text-[22px] md:text-[28px] leading-snug text-[color:var(--oro-su-scuro)]">
-            La tavola arriva dopo tutto il resto: allevamento, caseificio, macelleria e cucina.
+            {t("storia.quote")}
           </p>
           <div className="md:col-span-8 aspect-[4/3] overflow-hidden bg-[color:var(--carminio-scuro)]/40">
             <img
               src="/images/agriturismo/agriturismo-convivialita-01.jpeg"
-              alt="Momenti di convivialità alla tavola della masseria"
+              alt={t("storia.convAlt")}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover opacity-80"

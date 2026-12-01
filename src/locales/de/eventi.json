@@ -1,1 +1,177 @@
-{}
+{
+  "meta": {
+    "title": "Events & Menüs — Masseria Don Gianvito",
+    "description": "Menüs zu Weihnachten, Stephanstag, Neujahr und Sonntagsessen in der Masseria Don Gianvito in Noci. Reservierung per WhatsApp oder +39 333 387 0292.",
+    "ogDescription": "Die Festtagsmenüs und das Sonntagsessen der Masseria Don Gianvito in Noci.",
+    "twitterDescription": "Weihnachtsmenü (60 €), Stephanstag (50 €), Neujahr (60 €) und Sonntagsessen (40 €)."
+  },
+  "breadcrumb": "Events & Menüs",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "Events",
+    "titleLine2": "& Menüs",
+    "lead": "Festliche Tafeln und Sonntagsessen. Wählen Sie den Termin, lesen Sie das Menü und reservieren Sie per Nachricht oder Anruf."
+  },
+  "tabs": {
+    "stageAria": "Veranstaltungsmenüs",
+    "tablistAria": "Termin auswählen",
+    "weekly": "Jede Woche"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "pro Person · Erwachsene",
+    "bookingRequired": "Reservierung erforderlich"
+  },
+  "book": {
+    "titleBefore": "Reservieren Sie Ihren",
+    "titleEm": "Platz am Tisch",
+    "text": "Schreiben Sie uns auf WhatsApp oder rufen Sie {{tel}} an. Nennen Sie uns den Termin und die Personenzahl: Wir bestätigen die Verfügbarkeit.",
+    "bookBtn": "{{nome}} reservieren",
+    "callBtn": "Anrufen"
+  },
+  "whatsapp": {
+    "msg": "Hallo, ich möchte für „{{nome}}“ ({{data}}) in der Masseria Don Gianvito reservieren. Wir sind ___ Personen. Danke."
+  },
+  "items": {
+    "natale": {
+      "nome": "Weihnachten",
+      "data": "25. Dezember",
+      "tipo": "Mittagsmenü",
+      "portate": [
+        {
+          "titolo": "Vorspeisen",
+          "testo": "Hausgemachte Kostproben, warm und kalt: elf kleine Gänge"
+        },
+        {
+          "titolo": "Erste Gänge",
+          "testo": "Zwei Pastagerichte auf dem Teller mit Rohkost"
+        },
+        {
+          "titolo": "Hauptgang",
+          "testo": "Gemischter Grill: Kalbswurst, Schweinswurst, Bombette und Lamm"
+        },
+        {
+          "titolo": "Beilagen",
+          "testo": "Grüner Salat und Röstkartoffeln"
+        },
+        {
+          "titolo": "Obst",
+          "testo": "Saisonobst"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Weihnachtsgebäck"
+        },
+        {
+          "titolo": "Getränke",
+          "testo": "Wasser, Wein, Bier, Cola und Orangenlimonade · Kaffee oder Amaro"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "Stephanstag",
+      "data": "26. Dezember",
+      "tipo": "Mittagsmenü",
+      "portate": [
+        {
+          "titolo": "Vorspeisen",
+          "testo": "Hausgemachte Kostproben, warm und kalt: elf kleine Gänge"
+        },
+        {
+          "titolo": "Erste Gänge",
+          "testo": "Zwei Pastagerichte auf dem Teller mit Rohkost"
+        },
+        {
+          "titolo": "Hauptgang",
+          "testo": "Gemischter Grill: Kalbswurst, Schweinswurst, Bombette und Lamm"
+        },
+        {
+          "titolo": "Beilagen",
+          "testo": "Grüner Salat und Röstkartoffeln"
+        },
+        {
+          "titolo": "Obst",
+          "testo": "Saisonobst"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Weihnachtsgebäck"
+        },
+        {
+          "titolo": "Getränke",
+          "testo": "Wasser, Wein, Bier, Cola und Orangenlimonade · Kaffee oder Amaro"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "Neujahr",
+      "data": "1. Januar",
+      "tipo": "Mittagsmenü",
+      "portate": [
+        {
+          "titolo": "Vorspeisen",
+          "testo": "Hausgemachte Kostproben, warm und kalt: elf kleine Gänge"
+        },
+        {
+          "titolo": "Erste Gänge",
+          "testo": "Zwei Pastagerichte auf dem Teller mit Rohkost"
+        },
+        {
+          "titolo": "Hauptgang",
+          "testo": "Gemischter Grill: Kalbswurst, Schweinswurst, Bombette und Lamm"
+        },
+        {
+          "titolo": "Beilagen",
+          "testo": "Grüner Salat und Röstkartoffeln"
+        },
+        {
+          "titolo": "Obst",
+          "testo": "Saisonobst"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Weihnachtsgebäck"
+        },
+        {
+          "titolo": "Getränke",
+          "testo": "Wasser, Wein, Bier, Cola und Orangenlimonade · Kaffee oder Amaro"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "Sonntag",
+      "data": "Jeden Sonntag mittags",
+      "tipo": "Mittagsmenü",
+      "portate": [
+        {
+          "titolo": "Vorspeisen",
+          "testo": "Hausgemachte Kostproben, warm und kalt: elf kleine Gänge"
+        },
+        {
+          "titolo": "Erste Gänge",
+          "testo": "Zwei Pastakostproben mit Rohkost"
+        },
+        {
+          "titolo": "Hauptgang",
+          "testo": "Gemischter Grill: Kalbswurst, Schweinswurst, Bombette und Lamm"
+        },
+        {
+          "titolo": "Beilagen",
+          "testo": "Grüner Salat und Röstkartoffeln"
+        },
+        {
+          "titolo": "Obst",
+          "testo": "Saisonobst serviert"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Hausgemachtes Feingebäck"
+        },
+        {
+          "titolo": "Getränke",
+          "testo": "Wasser, Wein, Cola, Orangenlimonade und Bier"
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import { AnimaPagina } from "@/components/anime/AnimaPagina";
 import { getAbsoluteUrl } from "@/config/site";
+import { DEFAULT_LOCALE, getI18n, type Locale } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { AgriturismoCinema } from "@/components/agriturismo/AgriturismoCinema";
 import { AgriturismoStoriaNuova } from "@/components/agriturismo/AgriturismoNuovaVeste";
@@ -12,28 +14,31 @@ import {
 } from "@/components/agriturismo/AgriturismoRacconto";
 
 export const Route = createFileRoute("/agriturismo")({
-  head: () => ({
-    meta: [
-      { title: "Agriturismo — Masseria Don Gianvito · Noci" },
-      {
-        name: "description",
-        content:
-          "La sera alla Masseria: un viaggio tra campagna, storia e sapori autentici nelle Murge di Noci.",
-      },
-      { property: "og:title", content: "Agriturismo — Masseria Don Gianvito" },
-      { property: "og:url", content: getAbsoluteUrl("/agriturismo") },
-      { property: "og:type", content: "restaurant" },
-      {
-        property: "og:image",
-        content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
-      },
-    ],
-    links: [{ rel: "canonical", href: getAbsoluteUrl("/agriturismo") }],
-  }),
+  head: (ctx) => {
+    const locale =
+      (ctx?.match?.context as { getLocale?: () => Locale } | undefined)?.getLocale?.() ??
+      DEFAULT_LOCALE;
+    const t = getI18n(locale).getFixedT(locale, "agriturismo");
+    return {
+      meta: [
+        { title: t("meta.title") },
+        { name: "description", content: t("meta.description") },
+        { property: "og:title", content: t("meta.ogTitle") },
+        { property: "og:url", content: getAbsoluteUrl("/agriturismo") },
+        { property: "og:type", content: "restaurant" },
+        {
+          property: "og:image",
+          content: getAbsoluteUrl("/images/agriturismo-tavola-ai.jpg"),
+        },
+      ],
+      links: [{ rel: "canonical", href: getAbsoluteUrl("/agriturismo") }],
+    };
+  },
   component: AgriturismoPage,
 });
 
 function AgriturismoPage() {
+  const { t } = useTranslation(["agriturismo", "common"]);
   return (
     <>
       <script
@@ -72,7 +77,9 @@ function AgriturismoPage() {
           }),
         }}
       />
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Agriturismo" }]} />
+      <Breadcrumb
+        items={[{ label: t("common:breadcrumb.home"), href: "/" }, { label: t("breadcrumb") }]}
+      />
       <AnimaPagina>
         <AgriturismoCinema />
         <div id="next-section" className="agri-page">

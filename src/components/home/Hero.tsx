@@ -9,7 +9,7 @@ import { HeroPin3D } from "./HeroPin3D";
 
 /** Full-bleed photograph, overlaid title and direct links: no separate map/card. */
 export function Hero() {
-  const { t } = useTranslation();
+  const { t } = useTranslation(["home", "common"]);
   const root = useRef<HTMLElement>(null);
   const image = useRef<HTMLImageElement>(null);
   const titleRef = useRef<HTMLDivElement>(null);
@@ -167,7 +167,7 @@ export function Hero() {
       ref={root}
       className="fullscreen-hero"
       data-tone="dark"
-      aria-label={t("home.hero.ariaLabel")}
+      aria-label={t("hero.ariaLabel")}
     >
       <div className="fullscreen-hero-plane">
         {!missing && (
@@ -184,7 +184,7 @@ export function Hero() {
               ref={image}
               className="fullscreen-hero-photo"
               src={source}
-              alt="Vista dall’alto della Masseria Don Gianvito"
+              alt="Masseria Don Gianvito"
               fetchPriority="high"
               decoding="async"
               onError={failImage}
@@ -192,59 +192,62 @@ export function Hero() {
           </picture>
         )}
         <div className="fullscreen-hero-shade" aria-hidden="true" />
-        <nav className="fullscreen-hero-pins" aria-label={t("home.hero.pinsAriaLabel")}>
-          {PIN_ANIME.map((pin) => (
-            <Link
-              key={pin.id}
-              to={pin.to}
-              className="fullscreen-hero-pin"
-              aria-label={t("home.hero.pinAriaLabel", { nome: pin.nome })}
-              style={
-                {
-                  "--pin-x": `${pin.d.x}%`,
-                  "--pin-y": `${pin.d.y}%`,
-                  "--pin-x-tablet": `${pin.t.x}%`,
-                  "--pin-y-tablet": `${pin.t.y}%`,
-                  "--pin-x-mobile": `${pin.m.x}%`,
-                  "--pin-y-mobile": `${pin.m.y}%`,
-                  "--pin-x-short": `${pin.s.x}%`,
-                  "--pin-y-short": `${pin.s.y}%`,
-                } as CSSProperties
-              }
-            >
-              <HeroPin3D id={pin.id} numero={pin.numero} nome={pin.nome} />
-              <span className="fullscreen-hero-pin-label">
-                {pin.nome}
-                <span aria-hidden="true"> ↗</span>
-              </span>
-            </Link>
-          ))}
+        <nav className="fullscreen-hero-pins" aria-label={t("hero.pinsAriaLabel")}>
+          {PIN_ANIME.map((pin) => {
+            const pinNome = t(`common:anime.${pin.id}.nome`, { defaultValue: pin.nome });
+            return (
+              <Link
+                key={pin.id}
+                to={pin.to}
+                className="fullscreen-hero-pin"
+                aria-label={t("hero.pinAriaLabel", { nome: pinNome })}
+                style={
+                  {
+                    "--pin-x": `${pin.d.x}%`,
+                    "--pin-y": `${pin.d.y}%`,
+                    "--pin-x-tablet": `${pin.t.x}%`,
+                    "--pin-y-tablet": `${pin.t.y}%`,
+                    "--pin-x-mobile": `${pin.m.x}%`,
+                    "--pin-y-mobile": `${pin.m.y}%`,
+                    "--pin-x-short": `${pin.s.x}%`,
+                    "--pin-y-short": `${pin.s.y}%`,
+                  } as CSSProperties
+                }
+              >
+                <HeroPin3D id={pin.id} numero={pin.numero} nome={pinNome} />
+                <span className="fullscreen-hero-pin-label">
+                  {pinNome}
+                  <span aria-hidden="true"> ↗</span>
+                </span>
+              </Link>
+            );
+          })}
         </nav>
       </div>
 
       <div className="fullscreen-hero-title">
-        <p className="fullscreen-hero-kicker">Masseria Don Gianvito · Noci, Puglia</p>
+        <p className="fullscreen-hero-kicker">{t("hero.kicker")}</p>
         <h1>
-          Una masseria.
+          {t("hero.titleLine1")}
           <br />
-          <em>Quattro attività.</em>
+          <em>{t("hero.titleLine2")}</em>
         </h1>
         <p className="fullscreen-hero-intro">
-          Allevamento, caseificio, macelleria e agriturismo,
+          {t("hero.introLine1")}
           <br />
-          nello stesso luogo, a Noci.
+          {t("hero.introLine2")}
         </p>
         <div className="fullscreen-hero-cta">
           <Link to="/eventi" className="fullscreen-hero-btn fullscreen-hero-btn--primary">
-            Appuntamenti &amp; Menù &rarr;
+            {t("hero.ctaEvents")}
           </Link>
         </div>
       </div>
 
       <div className="fullscreen-hero-bottom">
-        <p>Una storia che comincia nel Cinquecento e continua ogni giorno.</p>
+        <p>{t("hero.bottomStory")}</p>
         <Link to="/" hash="manifesto" className="fullscreen-hero-scroll">
-          Scopri la masseria <span aria-hidden="true">↓</span>
+          {t("hero.scrollCta")} <span aria-hidden="true">↓</span>
         </Link>
       </div>
     </section>

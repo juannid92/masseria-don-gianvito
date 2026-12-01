@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "title": "Agriturismo — Masseria Don Gianvito · Noci",
+    "description": "Evenings at the Masseria: a journey through countryside, history and authentic flavours in the Murgia of Noci.",
+    "ogTitle": "Agriturismo — Masseria Don Gianvito"
+  },
+  "breadcrumb": "Agriturismo",
+  "cinema": {
+    "ariaLabel": "Chapter 04, Agriturismo",
+    "kickerPrefix": "04 · Agriturismo / {{label}}",
+    "scenes": [
+      {
+        "title": "Evening begins\nin the countryside.",
+        "desc": "The table of the masseria.",
+        "label": "Arrival"
+      },
+      {
+        "title": "The light shifts.\nThe pace slows down.",
+        "desc": "Hospitality at the heart of the estate.",
+        "label": "Threshold"
+      },
+      {
+        "title": "You enter\nthe courtyard.",
+        "desc": "A working farm that welcomes its guests.",
+        "label": "The place"
+      },
+      {
+        "title": "Then you sit\nat the table.",
+        "desc": "Kitchen and wood grill, with products from our farm.",
+        "label": "The table"
+      }
+    ]
+  },
+  "storia": {
+    "eyebrow": "SINCE THE 16TH CENTURY",
+    "titleBefore": "The same house,",
+    "titleEm": "the same land.",
+    "heroAlt": "Aerial view of Masseria Don Gianvito in the countryside of Noci",
+    "capitoli": [
+      {
+        "n": "I",
+        "t": "The house",
+        "d": "The same stone walls for five centuries.",
+        "alt": "Aerial view of Masseria Don Gianvito"
+      },
+      {
+        "n": "II",
+        "t": "The fields",
+        "d": "The land that feeds everything else.",
+        "alt": "Cultivated fields around the masseria"
+      },
+      {
+        "n": "III",
+        "t": "The animals",
+        "d": "Raised here, nourished here.",
+        "alt": "Cattle raised in the masseria pastures"
+      },
+      {
+        "n": "IV",
+        "t": "The work",
+        "d": "Every day, before the table is set.",
+        "alt": "Tractor working in the fields of the masseria"
+      }
+    ],
+    "p1": "The masseria spans the centuries preserving the bond between house, fields, animals and daily work. Today the Agriturismo is where this story opens up to guests.",
+    "quote": "The table comes after everything else: livestock farming, dairy, butcher shop and kitchen.",
+    "salaAlt": "Panoramic dining room of Masseria Don Gianvito agriturismo",
+    "convAlt": "Moments of conviviality around the masseria table"
+  },
+  "tavola": {
+    "eyebrow": "The dining room · A dinner in five moments",
+    "titleLine1": "Here you eat",
+    "titleLine2": "what is born here.",
+    "captionPrefix": "The masseria table",
+    "galleryEyebrow": "Our dishes",
+    "galleryTitle": "From the earth to the table.",
+    "tempi": [
+      {
+        "n": "01",
+        "t": "Setting the table",
+        "d": "The table is ready as guests arrive.",
+        "caption": "The room ready to welcome",
+        "alt": "Table set in the masseria dining room"
+      },
+      {
+        "n": "02",
+        "t": "Starters",
+        "d": "Dairy cheeses, cured meats and vegetables: brought to the centre to share.",
+        "caption": "House starters",
+        "alt": "Masseria starters served at the table"
+      },
+      {
+        "n": "03",
+        "t": "First courses",
+        "d": "Home-style pasta dishes, served hot.",
+        "caption": "Homemade pasta",
+        "alt": "Traditional Puglian pasta dishes served at the table"
+      },
+      {
+        "n": "04",
+        "t": "Main courses",
+        "d": "Meat from the masseria butcher counter, cooked over wood embers.",
+        "caption": "Masseria grill meats",
+        "alt": "Wood-grilled meat dishes from our butcher counter"
+      },
+      {
+        "n": "05",
+        "t": "Dessert",
+        "d": "Ending with our homemade dessert.",
+        "caption": "Homemade dessert",
+        "alt": "Homemade dessert at the end of the meal"
+      }
+    ],
+    "galleryAlts": [
+      "Beef carpaccio with shaved cheese and yellow sauce in the courtyard",
+      "Fresh orecchiette pasta with turnip tops",
+      "Homemade pasta with masseria ragù",
+      "Beef ribeye steak over glowing wood embers",
+      "Homemade dessert with cream and fresh fruit",
+      "Convivial moments around the masseria table"
+    ]
+  },
+  "carta": {
+    "eyebrow": "The menu",
+    "titleLine1": "Every dish",
+    "titleLine2": "has a place of origin.",
+    "tabsAria": "Menu sections",
+    "foot": "Kitchen dishes and counter cuts follow the rhythm of the seasons and daily availability on the farm.",
+    "origines": {
+      "allevamento": "Livestock",
+      "caseificio": "Dairy",
+      "macelleria": "Butcher",
+      "campi": "Fields"
+    },
+    "sections": [
+      {
+        "id": "antipasti",
+        "title": "To start",
+        "items": [
+          {
+            "nome": "Morning dairy",
+            "nota": "Mozzarella, nodini, primo sale and fresh ricotta from our dairy",
+            "da": "caseificio"
+          },
+          {
+            "nome": "House cured meats",
+            "nota": "Selection of cured meats made in the masseria butcher shop",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Focaccia, fritters & garden",
+            "nota": "Estate soft-wheat flour and seasonal vegetables",
+            "da": "campi"
+          }
+        ]
+      },
+      {
+        "id": "brace",
+        "title": "Kitchen & wood grill",
+        "items": [
+          {
+            "nome": "Homemade first courses",
+            "nota": "Hot dishes from Murgia culinary tradition by season",
+            "da": "campi"
+          },
+          {
+            "nome": "Cuts chosen at the counter",
+            "nota": "Farm-raised meats grilled over wood embers, based on daily availability",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Bombette & grilled sausage",
+            "nota": "Counter preparations slow-cooked over live embers",
+            "da": "allevamento"
+          }
+        ]
+      },
+      {
+        "id": "fine",
+        "title": "To finish",
+        "items": [
+          {
+            "nome": "Aged cheeses",
+            "nota": "Patiently matured in the estate dairy",
+            "da": "caseificio"
+          },
+          {
+            "nome": "Homemade dessert",
+            "nota": "Prepared in the agriturismo kitchen",
+            "da": "campi"
+          },
+          {
+            "nome": "Seasonal fruit",
+            "nota": "Picked in the orchards around the masseria",
+            "da": "campi"
+          }
+        ]
+      }
+    ]
+  },
+  "prenota": {
+    "eyebrow": "Book a table",
+    "titleLine1": "A table",
+    "titleLine2": "at the masseria.",
+    "whatsappCta": "Message on WhatsApp",
+    "orCall": "or call {{tel}}",
+    "openWhenEyebrow": "When we are open",
+    "openMaps": "Open in Maps ↗"
+  },
+  "fine": {
+    "eyebrow": "End of the journey · 04 / 04",
+    "titleBefore": "Before the table",
+    "titleEm": "comes the work of the masseria.",
+    "navAria": "The other souls of the masseria",
+    "restart": "← Start again from the map"
+  }
+}

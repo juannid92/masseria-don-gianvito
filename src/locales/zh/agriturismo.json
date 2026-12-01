@@ -1,1 +1,217 @@
-{}
+{
+  "meta": {
+    "title": "农庄餐厅 — Masseria Don Gianvito · Noci",
+    "description": "农庄的夜晚：一段穿梭于 Noci 穆尔贾田园、历史与地道风味之间的旅程。",
+    "ogTitle": "农庄餐厅 — Masseria Don Gianvito"
+  },
+  "breadcrumb": "农庄餐厅",
+  "cinema": {
+    "ariaLabel": "第四章，农庄餐厅",
+    "kickerPrefix": "04 · 农庄餐厅 / {{label}}",
+    "scenes": [
+      {
+        "title": "夜晚从田野\n悄然开启。",
+        "desc": "农庄的餐桌。",
+        "label": "抵达"
+      },
+      {
+        "title": "光线渐柔。\n节奏放缓。",
+        "desc": "庄园核心的真诚款待。",
+        "label": "门庭"
+      },
+      {
+        "title": "步入\n古老庭院。",
+        "desc": "一座迎接宾客的耕作农庄。",
+        "label": "场所"
+      },
+      {
+        "title": "随后围坐\n于餐桌旁。",
+        "desc": "采用自产食材的厨房与炭火料理。",
+        "label": "餐桌"
+      }
+    ]
+  },
+  "storia": {
+    "eyebrow": "始于十六世纪",
+    "titleBefore": "同一座石屋，",
+    "titleEm": "同一片土地。",
+    "heroAlt": "位于 Noci 乡间的 Masseria Don Gianvito 航拍全景",
+    "capitoli": [
+      {
+        "n": "I",
+        "t": "石屋",
+        "d": "五个世纪不变的石墙。",
+        "alt": "Masseria Don Gianvito 航拍视图"
+      },
+      {
+        "n": "II",
+        "t": "田野",
+        "d": "滋养万物的耕地。",
+        "alt": "农庄周围的耕田"
+      },
+      {
+        "n": "III",
+        "t": "牧群",
+        "d": "在这里出生，在这里喂养。",
+        "alt": "农庄围栏中的牛群"
+      },
+      {
+        "n": "IV",
+        "t": "耕作",
+        "d": "每天开席前的辛勤劳作。",
+        "alt": "农庄田间作业的拖拉机"
+      }
+    ],
+    "p1": "农庄跨越几个世纪，始终维系着石屋、田野、牲畜与劳作之间的联系。如今，农庄餐厅将这段历史向宾客敞开。",
+    "quote": "餐桌是一切劳作的终点：养殖、乳酪工坊、鲜肉铺与厨房。",
+    "salaAlt": "Masseria Don Gianvito 农庄餐厅全景大厅",
+    "convAlt": "农庄餐桌旁的欢聚时刻"
+  },
+  "tavola": {
+    "eyebrow": "餐厅 · 五个篇章的晚餐",
+    "titleLine1": "在这里品尝",
+    "titleLine2": "诞生于此的风味。",
+    "captionPrefix": "农庄餐桌",
+    "galleryEyebrow": "我们的菜肴",
+    "galleryTitle": "从土地到餐桌。",
+    "tempi": [
+      {
+        "n": "01",
+        "t": "备席",
+        "d": "宾客到来前餐桌已准备就绪。",
+        "caption": "迎接宾客的大厅",
+        "alt": "农庄餐厅布置好的餐桌"
+      },
+      {
+        "n": "02",
+        "t": "前菜",
+        "d": "乳制品、冷切腌肉与时蔬端上桌心共享。",
+        "caption": "农庄手工前菜",
+        "alt": "农庄餐桌前菜"
+      },
+      {
+        "n": "03",
+        "t": "头盘主食",
+        "d": "地道家常手工意面，热腾上桌。",
+        "caption": "自制手工意面",
+        "alt": "传统普利亚意面"
+      },
+      {
+        "n": "04",
+        "t": "主菜烤肉",
+        "d": "鲜肉铺精选肉品，炭火慢烤。",
+        "caption": "农庄炭烤主菜",
+        "alt": "炭烤自产肉品"
+      },
+      {
+        "n": "05",
+        "t": "甜点",
+        "d": "以农庄自制甜点完美收尾。",
+        "caption": "自制甜点",
+        "alt": "餐后自制甜点"
+      }
+    ],
+    "galleryAlts": [
+      "庭院中配奶酪片的生牛肉薄片",
+      "新鲜猫耳朵面配芜菁叶",
+      "手工意面配农庄肉酱",
+      "炽热炭火上的牛肋排",
+      "奶油鲜果自制甜点",
+      "餐桌旁的欢聚时刻"
+    ]
+  },
+  "carta": {
+    "eyebrow": "菜单",
+    "titleLine1": "每一道菜",
+    "titleLine2": "皆有源头。",
+    "tabsAria": "菜单分类",
+    "foot": "厨房菜品与柜台切肉均顺应季节更替与农庄每日实际产量。",
+    "origines": {
+      "allevamento": "畜牧养殖",
+      "caseificio": "乳酪工坊",
+      "macelleria": "鲜肉铺",
+      "campi": "田野"
+    },
+    "sections": [
+      {
+        "id": "antipasti",
+        "title": "开胃前菜",
+        "items": [
+          {
+            "nome": "晨间鲜乳制品",
+            "nota": "工坊清晨制作的马苏里拉、奶酪结、初熟奶酪与新鲜乳清酪",
+            "da": "caseificio"
+          },
+          {
+            "nome": "自制风干肉品",
+            "nota": "农庄鲜肉铺精制的风干腌肉拼盘",
+            "da": "macelleria"
+          },
+          {
+            "nome": "意式薄饼、炸面团与时蔬",
+            "nota": "采用自种软麦面粉与应季田园蔬菜",
+            "da": "campi"
+          }
+        ]
+      },
+      {
+        "id": "brace",
+        "title": "厨房与炭火",
+        "items": [
+          {
+            "nome": "家常传统头盘",
+            "nota": "顺应季节的穆尔贾传统热食意面",
+            "da": "campi"
+          },
+          {
+            "nome": "柜台现选肉品",
+            "nota": "依当日供应现切炭烤的自养鲜肉",
+            "da": "macelleria"
+          },
+          {
+            "nome": "Bombette 肉卷与炭烤香肠",
+            "nota": "柜台手工卷制，在余烬上慢火烤熟",
+            "da": "allevamento"
+          }
+        ]
+      },
+      {
+        "id": "fine",
+        "title": "餐后收尾",
+        "items": [
+          {
+            "nome": "陈年熟成奶酪",
+            "nota": "在农庄工坊静心熟成的硬质奶酪",
+            "da": "caseificio"
+          },
+          {
+            "nome": "自制甜点",
+            "nota": "于农庄餐厅厨房手工制作",
+            "da": "campi"
+          },
+          {
+            "nome": "时令鲜果",
+            "nota": "采摘自农庄周围的果园",
+            "da": "campi"
+          }
+        ]
+      }
+    ]
+  },
+  "prenota": {
+    "eyebrow": "预订餐桌",
+    "titleLine1": "在农庄",
+    "titleLine2": "留一席餐桌。",
+    "whatsappCta": "发送 WhatsApp 消息",
+    "orCall": "或致电 {{tel}}",
+    "openWhenEyebrow": "营业时间",
+    "openMaps": "在地图中打开 ↗"
+  },
+  "fine": {
+    "eyebrow": "旅程终点 · 04 / 04",
+    "titleBefore": "上桌之前，",
+    "titleEm": "是农庄每日的耕耘。",
+    "navAria": "农庄的其他篇章",
+    "restart": "← 从地图重新开始"
+  }
+}

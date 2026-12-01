@@ -1,1 +1,240 @@
-{}
+{
+  "overlay": {
+    "backToMap": "← 俯瞰农庄全景",
+    "chapterLabel": "第 {{num}} / 04 章 · {{name}}",
+    "scrollHint": "向下滚动进入故事 ↓",
+    "nextLabel": "{{keyword}} · 下一章 {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "旅程重新开启",
+    "continue": "继续探索路线",
+    "navAria": "农庄四大篇章",
+    "backToMap": "← 返回地图"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "畜牧养殖",
+      "title": [
+        "首先，",
+        "是土地。"
+      ],
+      "keyword": "起源",
+      "introduction": "一切从土地与牲畜开始。农庄其余的一切都依托于这份耕耘。",
+      "moments": [
+        {
+          "label": "土地",
+          "title": "生机勃勃的田野。",
+          "body": "草料、软麦、时蔬与水果在农庄周围生长，支撑着整座庄园。"
+        },
+        {
+          "label": "牧群",
+          "title": "牛、羊、猪、马与家禽。",
+          "body": "牧场里的牛群提供鲜奶与牛肉，其他养殖丰富农庄产品。"
+        },
+        {
+          "label": "四季",
+          "title": "四季指引劳作节奏。",
+          "body": "播种、挤奶与厨房备菜均遵循自然与土地的节律。"
+        },
+        {
+          "label": "双手",
+          "title": "日复一日的照料。",
+          "body": "黎明前便开始的每日看护，由长期扎根此地的人亲自完成。"
+        },
+        {
+          "label": "联结",
+          "title": "产业链由此开启。",
+          "body": "清晨鲜奶送往乳酪工坊，鲜肉送往肉铺，零中间环节。"
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "乳酪工坊",
+      "title": [
+        "醇白",
+        "渐渐成型。"
+      ],
+      "keyword": "匠艺",
+      "introduction": "农庄的鲜奶就在产出的同一地点化为手工奶酪。",
+      "moments": [
+        {
+          "label": "原料",
+          "title": "每日清晨的鲜奶。",
+          "body": "早晨挤出的鲜奶直接送入工坊，决定奶酪的纯正品质。"
+        },
+        {
+          "label": "工艺",
+          "title": "需要全神贯注的工序。",
+          "body": "严格把控时间与温度制作凝乳，依靠手工经验远胜机器。"
+        },
+        {
+          "label": "产品",
+          "title": "马苏里拉、奶酪结、初熟奶酪、乳清酪。",
+          "body": "依每日鲜奶产量新鲜制作。"
+        },
+        {
+          "label": "时间",
+          "title": "每款奶酪都有自己的节奏。",
+          "body": "鲜食赏味期短，陈年款则静静等待熟成。"
+        },
+        {
+          "label": "联结",
+          "title": "从工坊直达餐桌。",
+          "body": "乳制品直接摆上柜台与餐厅餐桌。"
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "鲜肉铺",
+      "title": [
+        "精挑细选",
+        "的时刻。"
+      ],
+      "keyword": "相遇",
+      "introduction": "自产鲜肉在透明柜台前现看现选，并有行家贴心建议。",
+      "moments": [
+        {
+          "label": "柜台",
+          "title": "透明开放式柜台。",
+          "body": "鲜肉与自制风干腌肉清晰陈列，一目了然。"
+        },
+        {
+          "label": "炭火",
+          "title": "炽热余烬。",
+          "body": "部分肉品会在农庄餐厅的炭火上慢烤，火候需提前准备。"
+        },
+        {
+          "label": "切法",
+          "title": "恰如其分的切块。",
+          "body": "无论烧烤、烘焙或煎煮，柜台师傅都会为您建议合适分量。"
+        },
+        {
+          "label": "匠人",
+          "title": "专业与倾听。",
+          "body": "柜台后是熟悉自家每一块肉的匠人。"
+        },
+        {
+          "label": "联结",
+          "title": "从柜台到餐厅。",
+          "body": "可购买带回家烹饪，也可在餐厅即时品尝炭烤风味。"
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "农庄餐厅",
+      "title": [
+        "条条路途",
+        "终抵餐桌。"
+      ],
+      "keyword": "共享",
+      "introduction": "最后一站：餐桌。农庄的物产在这里化为盛情款待。",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "畜牧养殖 — Masseria Don Gianvito · Noci",
+      "description": "位于 Noci 自产自给的牧场养殖。"
+    },
+    "breadcrumb": "畜牧养殖",
+    "stats": [
+      "公顷开阔牧场",
+      "头牛、羊、猪存栏",
+      "扎根耕耘始于"
+    ],
+    "stackAria": "牧场五个时刻",
+    "stackKicker": "养殖的五个步骤",
+    "photoCreditLoc": "Noci 乡间",
+    "galleryKicker": "来自田野",
+    "galleryTitle": "农庄日常。",
+    "photoAlts": [
+      "农庄草料与麦田",
+      "围栏中的牛群",
+      "随季节变化的田野",
+      "清晨照料牲畜",
+      "产销一体的农庄"
+    ],
+    "galleryAlts": [
+      "周围耕地",
+      "户外牧群",
+      "田间日常",
+      "牧场剪影",
+      "穆尔贾风光",
+      "田园细节",
+      "晨光中的牧场"
+    ],
+    "nextEyebrow": "下一站",
+    "nextTitleBefore": "从牧棚走向",
+    "nextTitleEm": "乳酪工坊",
+    "nextBody": "刚挤出的鲜奶穿过庭院，在这里化作另一种风味。"
+  },
+  "caseificio": {
+    "meta": {
+      "title": "乳酪工坊 — Masseria Don Gianvito · Noci",
+      "description": "位于 Noci 紧邻牛棚的手工乳酪工坊。"
+    },
+    "breadcrumb": "乳酪工坊",
+    "eyebrowProcess": "制作工艺 · 五道手法，五重等待",
+    "manifesto": "从鲜奶到奶酪，每一步都需要无法压缩的时间。",
+    "gestiAria": "工坊五道手法",
+    "eyebrowGesti": "手作工序",
+    "morningWork": "晨间手作",
+    "eyebrowBanco": "柜台展示",
+    "galleryTitle": "农庄手工奶酪。",
+    "galleryAlts": [
+      "马苏里拉与布拉塔陈列",
+      "悬挂熟成的卡乔卡瓦洛与普罗沃拉",
+      "陈年奶酪柜台",
+      "瓷盘上的腌肉与奶酪",
+      "摆满意面与饼干的店铺",
+      "工坊制作现场",
+      "冷藏鲜乳柜台",
+      "石拱门店全景",
+      "农庄门店概览"
+    ],
+    "nextEyebrow": "下一站",
+    "nextTitleBefore": "从奶酪走向",
+    "nextTitleEm": "鲜肉铺",
+    "nextBody": "鲜肉、炭火、刀工。另一种节奏，同样的匠心。"
+  },
+  "macelleria": {
+    "meta": {
+      "title": "鲜肉铺 — Masseria Don Gianvito · Noci",
+      "description": "Noci 农庄现选透明鲜肉铺。"
+    },
+    "breadcrumb": "鲜肉铺",
+    "words": [
+      "炭火",
+      "切工",
+      "排酸",
+      "刀具",
+      "橄榄木",
+      "火焰",
+      "柜台",
+      "信赖"
+    ],
+    "eyebrowStations": "柜台 · 五大站",
+    "stationsTitle": "五个步骤，同一产业链。",
+    "stationsIntro": "从炭火到切肉，从建议到上桌的五道匠心。",
+    "photoAlts": [
+      "鲜肉铺柜台陈列",
+      "炭火上的牛排与肉卷",
+      "现切鲜肉",
+      "鲜肉铺内部",
+      "从柜台直达餐厅餐桌"
+    ],
+    "galleryEyebrow": "源自柜台",
+    "galleryTitle": "眼见为实的鲜肉。",
+    "galleryAlts": [
+      "柜台备肉",
+      "挑选鲜肉",
+      "分割细节",
+      "陈列鲜切肉品",
+      "农庄鲜肉柜台"
+    ],
+    "nextEyebrow": "下一站",
+    "nextTitleBefore": "从柜台走向",
+    "nextTitleEm": "餐桌",
+    "nextBody": "烤肉已香，奶酪已备，面包上桌，只待宾客入席。"
+  }
+}

@@ -30,7 +30,7 @@ import { useTranslation } from "react-i18next";
  */
 
 export function LaVoce() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -174,7 +174,7 @@ export function LaVoce() {
       data-act="la-voce"
       data-tone="light"
       ref={rootRef}
-      aria-label={t("home.voce.ariaLabel")}
+      aria-label={t("voce.ariaLabel")}
       className="relative isolate w-full overflow-hidden bg-[color:var(--bianco-calce)] text-[color:var(--carbone)] min-h-[160svh] md:min-h-[150dvh]"
     >
       <div aria-hidden className="grain pointer-events-none absolute inset-0 z-0 opacity-10" />
@@ -184,14 +184,14 @@ export function LaVoce() {
         <div className="col-span-12 mb-16 flex items-center gap-4 md:col-span-10 md:mb-24">
           <span data-filo aria-hidden className="block h-px w-16 bg-[color:var(--oro-antico)]/70" />
           <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carbone)]/70 md:text-[11px]">
-            {t("home.voce.eyebrow")}
+            {t("voce.eyebrow")}
           </p>
         </div>
 
         <h2 className="col-span-12 mb-20 font-display text-[clamp(2.6rem,7.4vw,6rem)] font-light leading-[0.94] text-[color:var(--carbone)] md:col-span-10 md:mb-28">
-          <span className="block">{t("home.voce.titleLine1")}</span>
-          <span className="ml-[4%] block">{t("home.voce.titleLine2")}</span>
-          <span className="ml-[1%] block italic">{t("home.voce.titleLine3")}</span>
+          <span className="block">{t("voce.titleLine1")}</span>
+          <span className="ml-[4%] block">{t("voce.titleLine2")}</span>
+          <span className="ml-[1%] block italic">{t("voce.titleLine3")}</span>
         </h2>
 
         {/* Colonna LENTA (frasi lunghe) — sinistra desktop */}
@@ -204,7 +204,7 @@ export function LaVoce() {
                 className="block h-px w-10 bg-[color:var(--oro-antico)]/60"
               />
               <p className="font-display text-[clamp(1.5rem,2.6vw,2.1rem)] leading-[1.25] text-[color:var(--carbone)]">
-                {t(`home.voce.frase${i}`)}
+                {t(`voce.frase${i}`)}
               </p>
             </div>
           ))}
@@ -225,7 +225,7 @@ export function LaVoce() {
                 paddingLeft: (i - 1) % 2 === 0 ? "0" : "12%",
               }}
             >
-              — {t(`home.voce.nota${i}`)}
+              — {t(`voce.nota${i}`)}
             </p>
           ))}
         </div>
@@ -246,12 +246,12 @@ export function LaVoce() {
             />
           </div>
           <p className="font-display text-[clamp(1.6rem,3vw,2.4rem)] italic leading-[1.2] text-[color:var(--carbone)]">
-            {t("home.voce.chiusura")}
+            {t("voce.chiusura")}
           </p>
           <div className="mt-6 flex items-center gap-4">
             <span aria-hidden className="block h-px w-10 bg-[color:var(--oro-antico)]/70" />
             <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carbone)]/70 md:text-[11px]">
-              {t("home.voce.occhiello07")}
+              {t("voce.occhiello07")}
             </p>
           </div>
         </div>

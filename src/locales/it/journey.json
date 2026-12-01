@@ -1,0 +1,240 @@
+{
+  "overlay": {
+    "backToMap": "← La masseria dall'alto",
+    "chapterLabel": "Capitolo {{num}} / 04 · {{name}}",
+    "scrollHint": "Scorri per entrare nel racconto ↓",
+    "nextLabel": "{{keyword}} · prossimo {{next}} →"
+  },
+  "chapterNav": {
+    "restart": "Il viaggio ricomincia",
+    "continue": "Continua il percorso",
+    "navAria": "I capitoli della masseria",
+    "backToMap": "← Torna alla mappa"
+  },
+  "chapters": {
+    "allevamento": {
+      "name": "Allevamento",
+      "title": [
+        "Prima di tutto,",
+        "la terra."
+      ],
+      "keyword": "Origine",
+      "introduction": "Tutto comincia dalla terra e dagli animali. Il resto della masseria dipende da questo lavoro.",
+      "moments": [
+        {
+          "label": "La terra",
+          "title": "Una campagna che lavora.",
+          "body": "La masseria sorge nelle campagne di Noci, lungo la provinciale per Mottola. Foraggio, grano tenero, ortaggi e frutta crescono sui terreni intorno alla casa e sostengono l’intera attività."
+        },
+        {
+          "label": "Gli animali",
+          "title": "Bovini, ovini, suini, equini, avicoli.",
+          "body": "Gli animali vivono in azienda. I bovini, un incrocio tra Pezzata Rossa e Frisona, danno latte e carne; gli altri allevamenti completano l’offerta della masseria."
+        },
+        {
+          "label": "Le stagioni",
+          "title": "Le stagioni guidano il lavoro.",
+          "body": "Cosa si semina, quando si munge, cosa arriva in cucina: lo decidono la campagna e gli animali. La masseria si adegua al loro calendario, non il contrario."
+        },
+        {
+          "label": "Le mani",
+          "title": "Una cura quotidiana.",
+          "body": "L’allevamento richiede presenza ogni giorno, anche prima dell’alba. È un lavoro continuo, svolto da chi vive e opera sul posto, ed è la base di tutto quello che segue."
+        },
+        {
+          "label": "Il legame",
+          "title": "Da qui parte la filiera.",
+          "body": "Il latte munto ogni mattina passa al caseificio; la carne va in macelleria. Tutto resta nello stesso luogo, senza passaggi intermedi."
+        }
+      ]
+    },
+    "caseificio": {
+      "name": "Caseificio",
+      "title": [
+        "Il bianco",
+        "prende forma."
+      ],
+      "keyword": "Gesto",
+      "introduction": "Il latte della masseria diventa formaggio nello stesso luogo in cui viene prodotto.",
+      "moments": [
+        {
+          "label": "La materia",
+          "title": "Il latte, ogni mattina.",
+          "body": "Il latte munto al mattino arriva direttamente al caseificio. È la materia prima di tutta la produzione e determina la qualità di ciò che segue."
+        },
+        {
+          "label": "La lavorazione",
+          "title": "Un passaggio che richiede attenzione.",
+          "body": "Dal latte si ottiene la cagliata, da lavorare con tempi e temperature precisi. È la fase in cui l’esperienza di chi lavora conta più di qualsiasi macchina."
+        },
+        {
+          "label": "I prodotti",
+          "title": "Mozzarella, nodini, primo sale, ricotta.",
+          "body": "Il caseificio produce mozzarella, nodini, primo sale e ricotta. Sono prodotti freschi, preparati in quantità legate al latte disponibile."
+        },
+        {
+          "label": "Il tempo",
+          "title": "Ogni formaggio ha il suo tempo.",
+          "body": "I formaggi freschi si consumano in pochi giorni, altri richiedono attesa. Il caseificio rispetta questi tempi, senza accelerarli."
+        },
+        {
+          "label": "Il legame",
+          "title": "Dal caseificio alla tavola.",
+          "body": "I latticini arrivano sul banco e in sala senza passaggi intermedi. Chi li assaggia a tavola mangia un prodotto della stessa masseria."
+        }
+      ]
+    },
+    "macelleria": {
+      "name": "Macelleria",
+      "title": [
+        "Il momento",
+        "della scelta."
+      ],
+      "keyword": "Incontro",
+      "introduction": "La carne dell’azienda si sceglie al banco, a vista, con il consiglio di chi la conosce.",
+      "moments": [
+        {
+          "label": "Il banco",
+          "title": "Un banco a vista.",
+          "body": "La carne è esposta e si sceglie guardandola. Insieme ai tagli, il banco propone i salumi della masseria."
+        },
+        {
+          "label": "La fiamma",
+          "title": "La brace.",
+          "body": "Una parte dei tagli viene cotta alla brace in agriturismo. Il fuoco si accende con anticipo, perché la cottura richiede tempo."
+        },
+        {
+          "label": "Il taglio",
+          "title": "Il taglio giusto.",
+          "body": "La scelta del taglio dipende dall’uso: brace, forno o padella. Chi lavora al banco consiglia sulla cottura e sulle quantità."
+        },
+        {
+          "label": "Le persone",
+          "title": "Competenza e ascolto.",
+          "body": "Dietro il banco c’è chi conosce la carne della masseria e sa come trattarla. Il consiglio fa parte del servizio."
+        },
+        {
+          "label": "Il legame",
+          "title": "Dal banco alla sala.",
+          "body": "Si può acquistare la carne e portarla a casa, oppure sedersi in agriturismo e assaggiarla cotta alla brace. La provenienza è la stessa."
+        }
+      ]
+    },
+    "agriturismo": {
+      "name": "Agriturismo",
+      "title": [
+        "Ogni percorso",
+        "arriva a tavola."
+      ],
+      "keyword": "Condivisione",
+      "introduction": "L’ultima tappa: la tavola. Qui la produzione della masseria incontra l’ospitalità.",
+      "moments": []
+    }
+  },
+  "allevamento": {
+    "meta": {
+      "title": "Allevamento — Masseria Don Gianvito · Noci",
+      "description": "L'allevamento della Masseria Don Gianvito a Noci: animali cresciuti negli stessi campi che li nutrono."
+    },
+    "breadcrumb": "Allevamento",
+    "stats": [
+      "ettari di pascolo aperto",
+      "capi tra bovini, ovini, suini",
+      "in cammino dal"
+    ],
+    "stackAria": "Cinque momenti dell'allevamento",
+    "stackKicker": "Cinque passaggi dall’allevamento",
+    "photoCreditLoc": "Campagne di Noci",
+    "galleryKicker": "Dai campi",
+    "galleryTitle": "La vita in masseria.",
+    "photoAlts": [
+      "I terreni della masseria tra Noci e Mottola, foraggio e grano tenero",
+      "Bovini Pezzata Rossa e Frisona nei recinti dell’allevamento",
+      "I campi della masseria che seguono il ritmo delle stagioni",
+      "Il lavoro quotidiano di chi cura gli animali ogni mattina",
+      "Dal latte al caseificio, dalla carne alla macelleria: tutto nello stesso luogo"
+    ],
+    "galleryAlts": [
+      "I terreni coltivati intorno alla masseria",
+      "Gli animali nei recinti all'aperto",
+      "Il lavoro quotidiano nei campi",
+      "Scorci di vita in allevamento",
+      "Il paesaggio delle Murge",
+      "Dettagli della campagna",
+      "L'allevamento nella luce del mattino"
+    ],
+    "nextEyebrow": "Prossima tappa",
+    "nextTitleBefore": "Dalla stalla al",
+    "nextTitleEm": "caseificio",
+    "nextBody": "Il latte, appena munto, attraversa il cortile. Qui la storia prende un’altra forma."
+  },
+  "caseificio": {
+    "meta": {
+      "title": "Caseificio — Masseria Don Gianvito · Noci",
+      "description": "Caseificio artigianale a Noci: il latte lavorato ogni mattina a pochi metri dalle stalle."
+    },
+    "breadcrumb": "Caseificio",
+    "eyebrowProcess": "Il processo · Cinque gesti, cinque attese",
+    "manifesto": "Dal latte al formaggio, ogni passaggio ha un tempo che non può essere compresso.",
+    "gestiAria": "I cinque gesti del caseificio",
+    "eyebrowGesti": "I gesti",
+    "morningWork": "Lavorazione del mattino",
+    "eyebrowBanco": "Il banco",
+    "galleryTitle": "I formaggi della masseria.",
+    "galleryAlts": [
+      "Mozzarelle, burrate e formaggi freschi in esposizione",
+      "Caciocavallo e provola appesi nel banco frigo",
+      "Vetrina con formaggi stagionati e cartellini dei prezzi",
+      "Salumi e formaggi esposti su piatti di ceramica decorata",
+      "Interno del negozio con scaffali di pasta e taralli",
+      "Lavorazione dei formaggi nel laboratorio della masseria",
+      "Banco frigo con ricotta, stracciatella e primo sale",
+      "Vista completa dell'interno con arco in pietra e bilancia",
+      "Panoramica del punto vendita Masseria Don Gianvito"
+    ],
+    "nextEyebrow": "Prossima tappa",
+    "nextTitleBefore": "Dal formaggio alla",
+    "nextTitleEm": "macelleria",
+    "nextBody": "La carne, la brace, il taglio. Un altro ritmo, altre mani, la stessa cura."
+  },
+  "macelleria": {
+    "meta": {
+      "title": "Macelleria — Masseria Don Gianvito · Noci",
+      "description": "Macelleria con banco a vista: i tagli della masseria scelti guardando."
+    },
+    "breadcrumb": "Macelleria",
+    "words": [
+      "Brace",
+      "Taglio",
+      "Frollatura",
+      "Coltello",
+      "Ulivo",
+      "Fuoco",
+      "Banco",
+      "Fiducia"
+    ],
+    "eyebrowStations": "Il banco · cinque stazioni",
+    "stationsTitle": "Cinque passaggi, un’unica filiera.",
+    "stationsIntro": "Dalla brace al taglio, dal consiglio all’abbinamento in tavola. Cinque gesti che rendono diversa la carne di questa masseria.",
+    "photoAlts": [
+      "Il banco della macelleria con la carne e i salumi esposti a vista",
+      "Bistecche e bombette sulla griglia sopra la brace accesa",
+      "Tagli di carne fresca selezionati al banco per brace, forno o padella",
+      "L'interno della macelleria e del banco Masseria Don Gianvito",
+      "La carne dal banco all'agriturismo, cotta alla brace e servita in sala"
+    ],
+    "galleryEyebrow": "Dal banco",
+    "galleryTitle": "La carne, a vista.",
+    "galleryAlts": [
+      "Preparazione dei tagli al banco",
+      "Selezione della carne fresca",
+      "Dettagli della lavorazione della carne",
+      "Tagli freschi esposti sul banco",
+      "Il banco della macelleria della masseria"
+    ],
+    "nextEyebrow": "Prossima tappa",
+    "nextTitleBefore": "Dal banco alla",
+    "nextTitleEm": "tavola",
+    "nextBody": "La carne è cotta, il formaggio è pronto, il pane è di Altamura. Mancano le persone."
+  }
+}

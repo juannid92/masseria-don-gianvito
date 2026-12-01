@@ -36,7 +36,7 @@ const D_CARNE = "M 200 2200 C 220 2380, 260 2560, 268 2760 C 270 2820, 250 2870,
 const D_ORO = "M 200 2920 C 200 3040, 200 3160, 200 3300 C 200 3480, 200 3640, 200 3800";
 
 export function LaFiliera() {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const reduced = useReducedMotion();
   const rootRef = useRef<HTMLElement | null>(null);
 
@@ -208,7 +208,7 @@ export function LaFiliera() {
       data-act="filiera"
       data-tone="light"
       ref={rootRef}
-      aria-label={t("home.filiera.ariaLabel")}
+      aria-label={t("filiera.ariaLabel")}
       className="relative isolate w-full bg-[color:var(--bianco-calce)] [@media(min-width:900px)]:min-h-[320dvh]"
     >
       {/* Fondo bianco calce pieno — nessuna finta materia. Sola concessione:
@@ -316,23 +316,23 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/85 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {t("home.filiera.eyebrow")}
+            {t("filiera.eyebrow")}
           </p>
           <h2
             data-parallax="fast"
             className="mt-6 max-w-[16ch] font-display text-[clamp(2.4rem,6.6vw,5.6rem)] leading-[0.96] text-[color:var(--carbone)] md:mt-10"
           >
-            <span className="block">{t("home.filiera.titleLine1")}</span>
-            <span className="ml-[3%] block md:ml-[7%]">{t("home.filiera.titleLine2")}</span>
+            <span className="block">{t("filiera.titleLine1")}</span>
+            <span className="ml-[3%] block md:ml-[7%]">{t("filiera.titleLine2")}</span>
             <span className="ml-[1%] block italic text-[color:var(--carbone)] md:ml-[3%]">
-              {t("home.filiera.titleLine3")}
+              {t("filiera.titleLine3")}
             </span>
           </h2>
           <p
             data-parallax="slow"
             className="mt-6 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:mt-8 md:text-[17px]"
           >
-            {t("home.filiera.intro")}
+            {t("filiera.intro")}
           </p>
         </header>
 
@@ -352,15 +352,15 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {t("home.filiera.nodo3Occhiello")}
+            {t("filiera.nodo3Occhiello")}
           </p>
           <h3
             data-parallax="fast"
             className="mt-4 max-w-[22ch] font-display text-[clamp(1.9rem,4.4vw,3.4rem)] leading-[1.02] text-[color:var(--carbone)]"
           >
-            <span className="block">{t("home.filiera.nodo3Titolo1")}</span>
+            <span className="block">{t("filiera.nodo3Titolo1")}</span>
             <span className="ml-[2%] block italic text-[color:var(--carbone)]">
-              {t("home.filiera.nodo3Titolo2")}
+              {t("filiera.nodo3Titolo2")}
             </span>
           </h3>
           <div className="mt-10 grid gap-8 md:mt-16 md:grid-cols-2 md:gap-16">
@@ -370,10 +370,10 @@ export function LaFiliera() {
               style={{ opacity: statico ? 1 : undefined }}
             >
               <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80">
-                {t("home.filiera.latteLabel")}
+                {t("filiera.latteLabel")}
               </p>
               <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-                {t("home.filiera.latteTesto")}
+                {t("filiera.latteTesto")}
               </p>
             </div>
             <div
@@ -382,10 +382,10 @@ export function LaFiliera() {
               style={{ opacity: statico ? 1 : undefined }}
             >
               <p className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--carminio-scuro)]">
-                {t("home.filiera.carneLabel")}
+                {t("filiera.carneLabel")}
               </p>
               <p className="mt-3 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-                {t("home.filiera.carneTesto")}
+                {t("filiera.carneTesto")}
               </p>
             </div>
           </div>
@@ -402,24 +402,24 @@ export function LaFiliera() {
             className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
             style={{ opacity: statico ? 1 : undefined }}
           >
-            {t("home.filiera.nodo4Occhiello")}
+            {t("filiera.nodo4Occhiello")}
           </p>
           <h3
             data-parallax="fast"
             className="mt-4 max-w-[18ch] font-display text-[clamp(2rem,4.8vw,3.8rem)] leading-[1] text-[color:var(--carbone)]"
           >
-            <span className="block">{t("home.filiera.nodo4Titolo1")}</span>
+            <span className="block">{t("filiera.nodo4Titolo1")}</span>
             <span className="mt-1 block italic text-[color:var(--carbone)]">
-              {t("home.filiera.nodo4Titolo2")}
+              {t("filiera.nodo4Titolo2")}
             </span>
           </h3>
           <p className="mt-8 max-w-[46ch] text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]">
-            {t("home.filiera.nodo4Testo")}
+            {t("filiera.nodo4Testo")}
           </p>
 
           {/* Chiusura dell'atto */}
           <p className="mt-16 max-w-[30ch] font-display text-[clamp(1.2rem,2.4vw,1.8rem)] italic leading-[1.12] text-[color:var(--carbone)] md:mt-24">
-            {t("home.filiera.chiusura")}
+            {t("filiera.chiusura")}
           </p>
         </article>
       </div>
@@ -439,7 +439,7 @@ export function LaFiliera() {
         <div className="mx-auto flex max-w-[1600px] items-center gap-3 px-5 py-6 md:px-10 md:py-8">
           <span aria-hidden className="h-px w-10 bg-[color:var(--oro-antico)]/70" />
           <p className="font-eyebrow text-[9px] tracking-[0.34em] text-[color:var(--bianco-calce)]/80 md:text-[10px]">
-            {t("home.filiera.occhiello05")}
+            {t("filiera.occhiello05")}
           </p>
         </div>
       </div>
@@ -457,7 +457,7 @@ function NodoBlocco({
   lato: "left" | "right";
   statico: boolean;
 }) {
-  const { t } = useTranslation();
+  const { t } = useTranslation("home");
   const align = lato === "left" ? "items-start text-left" : "items-end text-right md:items-end";
   return (
     <article
@@ -471,7 +471,7 @@ function NodoBlocco({
           className="font-eyebrow text-[10px] tracking-[0.34em] text-[color:var(--pietra-800)]/80 md:text-[11px]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {t(`home.filiera.nodo${nodo.i18nIndex}Occhiello`)}
+          {t(`filiera.nodo${nodo.i18nIndex}Occhiello`)}
         </p>
         <h3
           data-nodo-titolo
@@ -479,14 +479,14 @@ function NodoBlocco({
           className="mt-4 font-display text-[clamp(2rem,5.2vw,4rem)] leading-[1] text-[color:var(--carbone)]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {t(`home.filiera.nodo${nodo.i18nIndex}Titolo`)}
+          {t(`filiera.nodo${nodo.i18nIndex}Titolo`)}
         </h3>
         <p
           data-nodo-testo
           className="mt-6 text-[16px] leading-relaxed text-[color:var(--carbone)]/85 md:text-[17px]"
           style={{ opacity: statico ? 1 : undefined }}
         >
-          {t(`home.filiera.nodo${nodo.i18nIndex}Testo`)}
+          {t(`filiera.nodo${nodo.i18nIndex}Testo`)}
         </p>
       </div>
     </article>

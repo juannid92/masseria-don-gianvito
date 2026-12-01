@@ -1,49 +1,181 @@
 {
   "nav": {
     "explore": "Explorar",
-    "storia": "Nuestra historia",
-    "luogo": "El lugar",
-    "filiera": "Cadena de suministro",
-    "tavola": "La mesa",
+    "storia": "Historia",
+    "luogo": "El Lugar",
+    "filiera": "Cadena",
+    "tavola": "La Mesa",
+    "products": "Productos",
     "market": "Mercado",
-    "eventi": "Eventos y menús",
+    "eventi": "Eventos y Menús",
+    "laMasseria": "La Masseria",
     "chiSiamo": "Sobre nosotros",
-    "contatti": "Contacto"
+    "doveSiamo": "Dónde estamos",
+    "contatti": "Contacto",
+    "faq": "FAQ",
+    "recensioni": "Reseñas",
+    "close": "Cerrar",
+    "menu": "Menú",
+    "mainNavAria": "Navegación principal",
+    "mobileNavAria": "Menú móvil",
+    "drawerAria": "Navegación de la masseria",
+    "homeAria": "Masseria Don Gianvito"
+  },
+  "header": {
+    "placeKicker": "Noci · Apulia"
+  },
+  "anime": {
+    "allevamento": {
+      "nome": "Ganadería",
+      "claim": "La tierra y los animales"
+    },
+    "caseificio": {
+      "nome": "Quesería",
+      "claim": "La leche se convierte en queso"
+    },
+    "macelleria": {
+      "nome": "Carnicería",
+      "claim": "La carne elegida en el mostrador"
+    },
+    "agriturismo": {
+      "nome": "Agriturismo",
+      "claim": "Cocina, mesa y brasas"
+    }
+  },
+  "atti": {
+    "manifesto": "Manifiesto",
+    "storia": "Historia",
+    "luogo": "El Lugar",
+    "filiera": "Cadena",
+    "tavola": "La Mesa",
+    "laVoce": "La Voz",
+    "prenota": "Reservar"
+  },
+  "orari": {
+    "lunedi": "Lunes",
+    "martedi": "Martes",
+    "mercoledi": "Miércoles",
+    "giovedi": "Jueves",
+    "venerdi": "Viernes",
+    "sabato": "Sábado",
+    "domenica": "Domingos y festivos",
+    "chiuso": "Cerrado",
+    "cena": "Cena",
+    "pranzo": "Almuerzo"
   },
   "footer": {
+    "sopratitolo": "Carnicería · Quesería · Agriturismo · Ganadería",
+    "claimLine1": "De la tierra",
+    "claimLine2": "a la mesa.",
+    "description": "Masseria Don Gianvito — masía del siglo XVI en Noci, en la carretera hacia Mottola. Ganadería, quesería, carnicería y agriturismo en un solo ciclo.",
+    "exploreAria": "Explorar",
+    "exploreTitle": "Explorar",
+    "fourSoulsAria": "Las cuatro almas",
+    "fourSoulsTitle": "Las cuatro almas",
+    "productsTitle": "Productos",
+    "productsSub": "Nuestras producciones",
+    "marketTitle": "Mercado",
+    "marketSub": "Productos típicos",
+    "eventsTitle": "Eventos y Menús",
+    "eventsSub": "Festivos y almuerzo del domingo",
+    "visitTitle": "Visita",
+    "openMaps": "Abrir en Maps",
+    "newTabSr": "(se abre en una nueva pestaña)",
     "contatti": "Contacto",
     "legal": {
       "privacy": "Política de privacidad",
-      "cookie": "Política de cookies"
+      "cookie": "Política de cookies",
+      "preferences": "Preferencias de cookies"
     },
     "copyright": "Sociedad agrícola simple"
   },
   "cta": {
     "prenota": "Reservar",
+    "prenotaCap": "RESERVAR",
     "ordina": "Pedir",
     "scriviWhatsapp": "WhatsApp",
     "chiama": "Llamar"
   },
+  "sticky": {
+    "ariaLabel": "Contactos rápidos",
+    "goMarket": "Ir al Mercado",
+    "bookWhatsapp": "Reservar por WhatsApp",
+    "call": "Llamar {{tel}}"
+  },
   "error": {
     "notFound": {
+      "pageTitle": "Página no encontrada — Masseria Don Gianvito",
       "title": "Página no encontrada",
-      "message": "La página que busca no existe o ha sido movida.",
+      "message": "La página que buscas no existe o ha sido movida.",
       "cta": "Volver al inicio"
     },
     "generic": {
-      "title": "Algo salió mal",
-      "message": "Se ha producido un error. Por favor, recargue la página.",
-      "cta": "Intentar de nuevo"
+      "eyebrow": "Error inesperado",
+      "title": "La página no se cargó correctamente",
+      "message": "Se produjo un problema al cargar. Puedes intentarlo de nuevo o volver a la página principal.",
+      "cta": "Reintentar",
+      "home": "Volver al inicio"
     }
   },
   "cookie": {
+    "title": "Tu privacidad",
+    "bodyBefore": "Este sitio utiliza solo herramientas técnicas necesarias para su funcionamiento. Con tu consentimiento también carga contenido de terceros (el mapa de Google Maps), que puede recibir tu dirección IP y establecer cookies. Si no eliges, no se carga nada. Puedes cambiar tu elección en cualquier momento desde «Preferencias de cookies» al pie de la página. Más información en la",
+    "and": "y en la",
+    "necessaryTitle": "Necesarias",
+    "necessaryDesc": "Recuerdan tu elección sobre este aviso. No se pueden desactivar y no rastrean tu navegación.",
+    "alwaysActive": "Siempre activas",
+    "mapsTitle": "Mapa (Google Maps)",
+    "mapsDesc": "Muestra la ubicación de la masseria. Google recibe tu dirección IP y puede establecer cookies.",
+    "reject": "RECHAZAR",
+    "save": "GUARDAR ELECCIÓN",
+    "customize": "PERSONALIZAR",
+    "accept": "ACEPTAR",
+    "closeWithoutSaving": "Cerrar sin guardar",
     "banner": {
-      "message": "Este sitio utiliza únicamente herramientas técnicas necesarias para su funcionamiento. Con su consentimiento, también carga contenido de terceros (el mapa de Google Maps), que puede recibir su dirección IP y establecer cookies.",
+      "message": "Este sitio utiliza solo herramientas técnicas necesarias para su funcionamiento.",
       "accept": "Aceptar",
       "preferences": "Preferencias de cookies"
     }
   },
+  "prenotaForm": {
+    "eyebrow": "Reservar una mesa",
+    "title": "Completa el formulario",
+    "nameLabel": "Nombre *",
+    "namePlaceholder": "Juan García",
+    "phoneLabel": "Teléfono *",
+    "phonePlaceholder": "+39 333 123 4567",
+    "dateLabel": "Fecha *",
+    "timeLabel": "Hora *",
+    "timePlaceholder": "Seleccionar",
+    "guestsLabel": "Personas *",
+    "guestsPlaceholder": "N.º",
+    "personSingular": "persona",
+    "personPlural": "personas",
+    "notesLabel": "Notas (alergias, ocasiones especiales, ...)",
+    "notesPlaceholder": "Posibles alergias, peticiones especiales, celebraciones...",
+    "submitBtn": "RESERVAR POR WHATSAPP",
+    "redirectHint": "Serás redirigido a WhatsApp con el mensaje ya preparado.",
+    "privacyBefore": "Los datos introducidos permanecen en tu navegador y no se guardan en el sitio: solo sirven para preparar el mensaje. Si indicas alergias o intolerancias, consientes que las usemos para atenderte con seguridad. Responsable: Masseria Don Gianvito. Más información en la",
+    "waIntro": "Hola, me gustaría reservar una mesa.",
+    "waDate": "Fecha",
+    "waTime": "Hora",
+    "waGuests": "Personas",
+    "waName": "Nombre",
+    "waPhone": "Tel",
+    "waNotes": "Notas"
+  },
+  "breadcrumb": {
+    "home": "Inicio"
+  },
+  "legalLayout": {
+    "lastUpdate": "Última actualización",
+    "backHome": "Volver al inicio"
+  },
   "reviewBadge": {
-    "reviews": "reseñas"
+    "reviews": "reseñas",
+    "ariaLabel": "Leer las {{count}} reseñas en Google"
+  },
+  "switcher": {
+    "ariaLabel": "Idioma"
   }
 }

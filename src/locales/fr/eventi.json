@@ -1,1 +1,177 @@
-{}
+{
+  "meta": {
+    "title": "Événements et Menus — Masseria Don Gianvito",
+    "description": "Menus de Noël, Saint-Étienne, Jour de l'An et déjeuner du dimanche à la Masseria Don Gianvito à Noci. Réservez sur WhatsApp ou au 333 387 0292.",
+    "ogDescription": "Les cartes des menus de fêtes et du déjeuner du dimanche à la Masseria Don Gianvito, à Noci.",
+    "twitterDescription": "Menus de Noël (60 €), Saint-Étienne (50 €), Jour de l'An (60 €) et déjeuner du dimanche (40 €)."
+  },
+  "breadcrumb": "Événements & Menus",
+  "intro": {
+    "kicker": "Masseria Don Gianvito · Noci",
+    "titleLine1": "Événements",
+    "titleLine2": "& menus",
+    "lead": "Les tables de fête et le déjeuner du dimanche. Choisissez l'événement, consultez le menu et réservez par message ou par téléphone."
+  },
+  "tabs": {
+    "stageAria": "Menus des événements",
+    "tablistAria": "Choisir l'événement",
+    "weekly": "Chaque semaine"
+  },
+  "poster": {
+    "brand": "Masseria Don Gianvito",
+    "perPerson": "par personne · adultes",
+    "bookingRequired": "Réservation obligatoire"
+  },
+  "book": {
+    "titleBefore": "Réservez votre",
+    "titleEm": "place à table",
+    "text": "Écrivez-nous sur WhatsApp ou appelez le {{tel}}. Indiquez-nous l'événement et le nombre de personnes : nous confirmons la disponibilité.",
+    "bookBtn": "Réserver {{nome}}",
+    "callBtn": "Appeler"
+  },
+  "whatsapp": {
+    "msg": "Bonjour, je souhaite réserver pour « {{nome}} » ({{data}}) à la Masseria Don Gianvito. Nous sommes ___ personnes. Merci."
+  },
+  "items": {
+    "natale": {
+      "nome": "Noël",
+      "data": "25 décembre",
+      "tipo": "Menu déjeuner",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Dégustations maison, chaudes et froides : onze petites assiettes"
+        },
+        {
+          "titolo": "Entrées",
+          "testo": "Deux premiers plats servis à l'assiette, accompagnés de crudités"
+        },
+        {
+          "titolo": "Plat principal",
+          "testo": "Grillade mixte : saucisse de veau, saucisse de porc, bombette et agneau"
+        },
+        {
+          "titolo": "Accompagnements",
+          "testo": "Salade verte et pommes de terre rôties"
+        },
+        {
+          "titolo": "Fruits",
+          "testo": "Fruits de saison"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Douceurs de Noël"
+        },
+        {
+          "titolo": "Boissons",
+          "testo": "Eau, vin, bière, cola et orangeade · café ou digestif"
+        }
+      ]
+    },
+    "santo-stefano": {
+      "nome": "Saint-Étienne",
+      "data": "26 décembre",
+      "tipo": "Menu déjeuner",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Dégustations maison, chaudes et froides : onze petites assiettes"
+        },
+        {
+          "titolo": "Entrées",
+          "testo": "Deux premiers plats servis à l'assiette, accompagnés de crudités"
+        },
+        {
+          "titolo": "Plat principal",
+          "testo": "Grillade mixte : saucisse de veau, saucisse de porc, bombette et agneau"
+        },
+        {
+          "titolo": "Accompagnements",
+          "testo": "Salade verte et pommes de terre rôties"
+        },
+        {
+          "titolo": "Fruits",
+          "testo": "Fruits de saison"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Douceurs de Noël"
+        },
+        {
+          "titolo": "Boissons",
+          "testo": "Eau, vin, bière, cola et orangeade · café ou digestif"
+        }
+      ]
+    },
+    "capodanno": {
+      "nome": "Jour de l'An",
+      "data": "1er janvier",
+      "tipo": "Menu déjeuner",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Dégustations maison, chaudes et froides : onze petites assiettes"
+        },
+        {
+          "titolo": "Entrées",
+          "testo": "Deux premiers plats servis à l'assiette, accompagnés de crudités"
+        },
+        {
+          "titolo": "Plat principal",
+          "testo": "Grillade mixte : saucisse de veau, saucisse de porc, bombette et agneau"
+        },
+        {
+          "titolo": "Accompagnements",
+          "testo": "Salade verte et pommes de terre rôties"
+        },
+        {
+          "titolo": "Fruits",
+          "testo": "Fruits de saison"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Douceurs de Noël"
+        },
+        {
+          "titolo": "Boissons",
+          "testo": "Eau, vin, bière, cola et orangeade · café ou digestif"
+        }
+      ]
+    },
+    "domenica": {
+      "nome": "Dimanche",
+      "data": "Chaque dimanche midi",
+      "tipo": "Menu déjeuner",
+      "portate": [
+        {
+          "titolo": "Antipasti",
+          "testo": "Dégustations maison, chaudes et froides : onze petites assiettes"
+        },
+        {
+          "titolo": "Entrées",
+          "testo": "Deux dégustations de pâtes, accompagnées de crudités"
+        },
+        {
+          "titolo": "Plat principal",
+          "testo": "Grillade mixte : saucisse de veau, saucisse de porc, bombette et agneau"
+        },
+        {
+          "titolo": "Accompagnements",
+          "testo": "Salade verte et pommes de terre rôties"
+        },
+        {
+          "titolo": "Fruits",
+          "testo": "Fruits de saison servis à l'assiette"
+        },
+        {
+          "titolo": "Desserts",
+          "testo": "Mignardises maison"
+        },
+        {
+          "titolo": "Boissons",
+          "testo": "Eau, vin, cola, orangeade et bière"
+        }
+      ]
+    }
+  }
+}

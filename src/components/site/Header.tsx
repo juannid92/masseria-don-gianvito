@@ -1,9 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
+import { useTranslation } from "react-i18next";
 import { ANIME, HEADER_SEZIONI, MASSERIA } from "@/data/masseria";
 import { useHomeSectionNav } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+
+const HEADER_SECTION_KEY: Record<string, string> = {
+  mappa: "nav.explore",
+  storia: "nav.storia",
+  luogo: "nav.luogo",
+  filiera: "nav.filiera",
+  tavola: "nav.tavola",
+};
 
 /**
  * HEADER globale.
@@ -12,6 +21,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
  * - Stato chiaro/scuro adattivo.
  */
 export function Header() {
+  const { t } = useTranslation("common");
   const location = useLocation();
   const [open, setOpen] = useState(false);
   const [drawer, setDrawer] = useState(false);
@@ -192,12 +202,12 @@ export function Header() {
             aria-hidden="true"
             className="h-9 w-auto md:h-11"
           />
-          <span className="flex flex-col leading-none">
+            <span className="flex flex-col leading-none">
             <span
               className="font-eyebrow text-[9px] tracking-[0.34em] transition-colors"
               style={{ color: oroText }}
             >
-              Noci · Puglia
+              {t("header.placeKicker")}
             </span>
             <span
               className={cn(
@@ -216,7 +226,7 @@ export function Header() {
         {/* Desktop */}
         <nav
           className="hidden items-center gap-5 xl:gap-6 lg:flex"
-          aria-label="Navigazione principale"
+          aria-label={t("nav.mainNavAria")}
         >
           {HEADER_SEZIONI.map((s) => (
             <button
@@ -225,7 +235,7 @@ export function Header() {
               onClick={() => goToSection(s.id)}
               className={cn(desktopItemCls, textSoft)}
             >
-              {s.nome}
+              {t(HEADER_SECTION_KEY[s.id] ?? s.nome)}
             </button>
           ))}
 
@@ -238,7 +248,7 @@ export function Header() {
             )}
             style={location.pathname === "/prodotti" ? { color: oroText } : undefined}
           >
-            Prodotti
+            {t("nav.products")}
           </Link>
           <Link
             to="/market"
@@ -249,7 +259,7 @@ export function Header() {
             )}
             style={location.pathname === "/market" ? { color: oroText } : undefined}
           >
-            Market
+            {t("nav.market")}
           </Link>
           <Link
             to="/eventi"
@@ -260,7 +270,7 @@ export function Header() {
             )}
             style={location.pathname === "/eventi" ? { color: oroText } : undefined}
           >
-            Appuntamenti &amp; Menù
+            {t("nav.eventi")}
           </Link>
           <div className="relative" ref={menuRef}>
             <button
@@ -272,7 +282,7 @@ export function Header() {
               className={cn(desktopItemCls, open || animaAttiva ? "" : textSoft)}
               style={open || animaAttiva ? { color: oroText } : undefined}
             >
-              La Masseria
+              {t("nav.laMasseria")}
             </button>
             {open && (
               <div
@@ -291,16 +301,16 @@ export function Header() {
                       {a.numero}
                     </span>
                     <span className="font-display text-[17px] text-[color:var(--bianco-calce)]">
-                      {a.nome}
+                      {t(`anime.${a.id}.nome`)}
                     </span>
                   </Link>
                 ))}
                 <div className="my-1 border-t border-white/10 pt-1">
                   {[
-                    { to: "/chi-siamo" as const, label: "Chi Siamo" },
-                    { to: "/dove-siamo" as const, label: "Dove Siamo" },
-                    { to: "/contatti" as const, label: "Contatti" },
-                    { to: "/faq" as const, label: "FAQ" },
+                    { to: "/chi-siamo" as const, label: t("nav.chiSiamo") },
+                    { to: "/dove-siamo" as const, label: t("nav.doveSiamo") },
+                    { to: "/contatti" as const, label: t("nav.contatti") },
+                    { to: "/faq" as const, label: t("nav.faq") },
                   ].map((item) => (
                     <Link
                       key={item.to}
@@ -327,7 +337,7 @@ export function Header() {
               borderColor: `color-mix(in oklab, ${oroText} 50%, transparent)`,
             }}
           >
-            Prenota
+            {t("cta.prenota")}
           </button>
         </nav>
 
@@ -339,7 +349,7 @@ export function Header() {
           aria-haspopup="dialog"
           onClick={() => setDrawer(true)}
         >
-          <span className="sr-only">Menu</span>
+          <span className="sr-only">{t("nav.menu")}</span>
           <div className="flex flex-col gap-1.5 w-6">
             <div className="h-px w-full" style={{ background: oroText }} />
             <div className="h-px w-full" style={{ background: oroText }} />
@@ -352,7 +362,7 @@ export function Header() {
           ref={drawerRef}
           role="dialog"
           aria-modal="true"
-          aria-label="Navigazione della masseria"
+          aria-label={t("nav.drawerAria")}
           className="fixed inset-0 z-50 bg-[color:var(--carbone)] p-5 flex flex-col overflow-y-auto lg:hidden"
         >
           <div className="flex justify-between items-center mb-8">
@@ -363,17 +373,17 @@ export function Header() {
               onClick={() => setDrawer(false)}
               className="font-eyebrow text-[10px] text-white/50 min-h-11 px-2"
             >
-              Chiudi
+              {t("nav.close")}
             </button>
           </div>
-          <nav className="flex flex-col gap-4 pb-8" aria-label="Menu mobile">
+          <nav className="flex flex-col gap-4 pb-8" aria-label={t("nav.mobileNavAria")}>
             {HEADER_SEZIONI.map((s) => (
               <button
                 key={s.id}
                 onClick={() => goToSection(s.id)}
                 className="text-left font-display text-[22px] text-white"
               >
-                {s.nome}
+                {t(HEADER_SECTION_KEY[s.id] ?? s.nome)}
               </button>
             ))}
             <Link
@@ -381,21 +391,21 @@ export function Header() {
               onClick={() => setDrawer(false)}
               className="font-display text-[22px] text-white"
             >
-              Prodotti
+              {t("nav.products")}
             </Link>
             <Link
               to="/market"
               onClick={() => setDrawer(false)}
               className="font-display text-[22px] text-[color:var(--oro-su-scuro)]"
             >
-              Market
+              {t("nav.market")}
             </Link>
             <Link
               to="/eventi"
               onClick={() => setDrawer(false)}
               className="font-display text-[22px] text-[color:var(--oro-su-scuro)]"
             >
-              Appuntamenti &amp; Menù
+              {t("nav.eventi")}
             </Link>
             <div className="h-px bg-white/10 my-2" />
             {ANIME.map((a) => (
@@ -405,7 +415,7 @@ export function Header() {
                 onClick={() => setDrawer(false)}
                 className="font-display text-[22px] text-[color:var(--oro-su-scuro)]"
               >
-                {a.nome}
+                {t(`anime.${a.id}.nome`)}
               </Link>
             ))}
             <div className="h-px bg-white/10 my-2" />
@@ -415,28 +425,28 @@ export function Header() {
                 onClick={() => setDrawer(false)}
                 className="font-eyebrow text-[11px] tracking-[0.18em] text-white/75 py-2"
               >
-                Chi Siamo
+                {t("nav.chiSiamo")}
               </Link>
               <Link
                 to="/dove-siamo"
                 onClick={() => setDrawer(false)}
                 className="font-eyebrow text-[11px] tracking-[0.18em] text-white/75 py-2"
               >
-                Dove Siamo
+                {t("nav.doveSiamo")}
               </Link>
               <Link
                 to="/contatti"
                 onClick={() => setDrawer(false)}
                 className="font-eyebrow text-[11px] tracking-[0.18em] text-white/75 py-2"
               >
-                Contatti
+                {t("nav.contatti")}
               </Link>
               <Link
                 to="/faq"
                 onClick={() => setDrawer(false)}
                 className="font-eyebrow text-[11px] tracking-[0.18em] text-white/75 py-2"
               >
-                FAQ
+                {t("nav.faq")}
               </Link>
             </div>
             <LanguageSwitcher className="mt-4" />
@@ -445,7 +455,7 @@ export function Header() {
               onClick={() => goToSection("prenota")}
               className="mt-4 h-14 border border-[color:var(--oro-antico)] font-eyebrow text-[11px] text-[color:var(--oro-su-scuro)] flex items-center justify-center"
             >
-              PRENOTA
+              {t("cta.prenotaCap")}
             </button>
           </nav>
         </div>
