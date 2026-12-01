@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -21,12 +21,20 @@ const STATION_PHOTOS = [
   "/images/macelleria/macelleria-banco-sala-01.webp",
 ];
 
-const GALLERY_PHOTOS = [
-  "/images/macelleria/macelleria-preparazione-tagli-01.jpeg",
-  "/images/macelleria/macelleria-selezione-carne-01.jpeg",
-  "/images/macelleria/macelleria-lavorazione-dettagli-01.jpeg",
-  "/images/macelleria/macelleria-tagli-freschi-01.jpeg",
-  "/images/macelleria/macelleria-banco-sala-01.jpeg",
+/** Foto dei tagli di carne già presenti nel Market (stesse immagini, stesso ordine di importanza). */
+const GALLERY_PHOTOS: { src: string; alt: string }[] = [
+  { src: "/images/market/filetto.webp", alt: "Filetto di bovino" },
+  { src: "/images/market/costata-di-vitello.webp", alt: "Costata di vitello" },
+  { src: "/images/market/bistecca-costata.webp", alt: "Bistecca / Costata" },
+  { src: "/images/market/bombetta-classica.webp", alt: "Bombette della Masseria" },
+  { src: "/images/market/salsiccia-maiale-nero.webp", alt: "Salsiccia di maiale nero" },
+  { src: "/images/market/salsiccia-vitello.webp", alt: "Salsiccia di vitello" },
+  { src: "/images/market/spiedino-misto.webp", alt: "Spiedino misto" },
+  { src: "/images/market/filetti-lardati.webp", alt: "Filetti lardati" },
+  { src: "/images/market/braciole.webp", alt: "Braciole" },
+  { src: "/images/market/agnello.webp", alt: "Agnello" },
+  { src: "/images/market/hamburger.webp", alt: "Hamburger" },
+  { src: "/images/market/capocollo-maiale.webp", alt: "Capocollo" },
 ];
 
 type MomentCopy = { label: string; title: string; body: string };
@@ -35,6 +43,9 @@ type MomentCopy = { label: string; title: string; body: string };
 export function Macelleria() {
   const { t } = useTranslation("journey");
   const root = useRef<HTMLElement>(null);
+  const [activePhoto, setActivePhoto] = useState(0);
+  const goPhoto = (dir: 1 | -1) =>
+    setActivePhoto((i) => (i + dir + GALLERY_PHOTOS.length) % GALLERY_PHOTOS.length);
   const words = t("macelleria.words", { returnObjects: true }) as string[];
   const moments = t("chapters.macelleria.moments", { returnObjects: true }) as MomentCopy[];
   const photoAlts = t("macelleria.photoAlts", { returnObjects: true }) as string[];
@@ -136,47 +147,6 @@ export function Macelleria() {
             },
           },
         );
-
-        // Galleria pinned: card impilate con pin, ogni scroll porta dentro la foto successiva.
-        const galleryDeck = el.querySelector<HTMLElement>(".macelleria-gallery-pinned-deck");
-        if (galleryDeck) {
-          const cards = gsap.utils.toArray<HTMLElement>(".macelleria-gallery-card", galleryDeck);
-          gsap.set(cards, {
-            yPercent: (i) => (i === 0 ? 0 : 110),
-            rotate: (i) => (i === 0 ? 0 : 2),
-          });
-          const galleryTl = gsap.timeline({
-            defaults: { ease: "none" },
-            scrollTrigger: {
-              trigger: ".macelleria-gallery-pinned",
-              start: "top top",
-              end: () => `+=${window.innerHeight * (cards.length - 1) * 1.05}`,
-              pin: true,
-              scrub: 0.6,
-              anticipatePin: 1,
-              invalidateOnRefresh: true,
-              snap: {
-                snapTo: 1 / (cards.length - 1),
-                duration: 0.5,
-                ease: "power2.inOut",
-                delay: 0.05,
-              },
-            },
-          });
-          cards.forEach((card, i) => {
-            if (i === 0) return;
-            const prev = cards[i - 1];
-            galleryTl
-              .to(card, { yPercent: 0, rotate: 0, duration: 1 }, i - 1)
-              .to(
-                prev,
-                { scale: 0.92, yPercent: -5, filter: "brightness(0.6)", duration: 1 },
-                i - 1,
-              );
-            const inner = card.querySelector(".macelleria-gallery-card-inner");
-            if (inner) galleryTl.fromTo(inner, { scale: 1.2 }, { scale: 1, duration: 1 }, i - 1);
-          });
-        }
       });
       return () => mm.revert();
     },
@@ -269,22 +239,62 @@ export function Macelleria() {
           <p className="macelleria-eyebrow">{t("macelleria.galleryEyebrow")}</p>
           <h2>{t("macelleria.galleryTitle")}</h2>
         </div>
-        <div className="macelleria-gallery-pinned-deck journey-shell">
-          {GALLERY_PHOTOS.map((src, i) => (
-            <figure key={i} className="macelleria-gallery-card" style={{ zIndex: i + 1 }}>
-              <div className="macelleria-gallery-card-inner journey-photo">
-                <img
-                  src={src}
-                  alt={galleryAlts[i] ?? ""}
-                  width={1264}
-                  height={848}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <small className="journey-photo-credit">{galleryAlts[i] ?? ""}</small>
-              </div>
-            </figure>
-          ))}
+        <div className="macelleria-viewer journey-shell">
+          <figure className="macelleria-viewer-stage">
+            <img
+              key={GALLERY_PHOTOS[activePhoto].src}
+              src={GALLERY_PHOTOS[activePhoto].src}
+              alt={galleryAlts[activePhoto] ?? GALLERY_PHOTOS[activePhoto].alt}
+              width={1200}
+              height={900}
+              decoding="async"
+            />
+            <button
+              type="button"
+              className="macelleria-viewer-btn macelleria-viewer-btn--prev"
+              onClick={() => goPhoto(-1)}
+              aria-label={t("macelleria.galleryPrev")}
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              className="macelleria-viewer-btn macelleria-viewer-btn--next"
+              onClick={() => goPhoto(1)}
+              aria-label={t("macelleria.galleryNext")}
+            >
+              →
+            </button>
+          </figure>
+          <div className="macelleria-viewer-aside">
+            <div className="macelleria-viewer-meta">
+              <span className="macelleria-viewer-count">
+                {String(activePhoto + 1).padStart(2, "0")} /{" "}
+                {String(GALLERY_PHOTOS.length).padStart(2, "0")}
+              </span>
+              <h3 className="macelleria-viewer-active-title">
+                {galleryAlts[activePhoto] ?? GALLERY_PHOTOS[activePhoto].alt}
+              </h3>
+            </div>
+            <ul className="macelleria-viewer-thumbs">
+              {GALLERY_PHOTOS.map((photo, i) => {
+                const label = galleryAlts[i] ?? photo.alt;
+                return (
+                  <li key={photo.src}>
+                    <button
+                      type="button"
+                      onClick={() => setActivePhoto(i)}
+                      aria-label={label}
+                      aria-current={i === activePhoto}
+                      className="macelleria-viewer-thumb"
+                    >
+                      <img src={photo.src} alt="" width={120} height={120} loading="lazy" />
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </div>
       </section>
 

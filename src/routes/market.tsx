@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState, useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { getAbsoluteUrl } from "@/config/site";
@@ -119,6 +119,10 @@ function MarketPage() {
     });
   };
 
+  const deleteFromCart = (key: string) => {
+    setCart((prev) => prev.filter((item) => item.key !== key));
+  };
+
   const getQty = (productId: string, variantId?: string) => {
     const key = makeCartKey(productId, variantId);
     return cart.find((item) => item.key === key)?.qty ?? 0;
@@ -222,6 +226,9 @@ function MarketPage() {
 
       {/* Hero */}
       <section className="market-hero">
+        <Link to="/" className="market-back-link">
+          <span aria-hidden="true">←</span> {t("backToSite")}
+        </Link>
         <p className="market-hero-kicker">{t("hero.kicker")}</p>
         <h1 className="market-hero-title">
           {t("hero.titleLine1")}
@@ -351,16 +358,40 @@ function MarketPage() {
                 const resolved = resolveCartEntry(item, PRODOTTI_MARKET);
                 if (!resolved) return null;
                 return (
-                  <li key={item.key} className="flex items-center justify-between text-sm">
-                    <div>
-                      <span className="market-drawer-item-name">{resolved.label}</span>
-                      <span className="ml-2 text-[color:var(--market-text-muted)]/40">
-                        × {item.qty}
+                  <li key={item.key} className="flex items-center justify-between gap-3 text-sm">
+                    <div className="min-w-0 flex-1">
+                      <span className="market-drawer-item-name block">{resolved.label}</span>
+                      <span className="market-drawer-item-price">
+                        €{((resolved.prezzo ?? 0) * item.qty).toFixed(2)}
                       </span>
                     </div>
-                    <span className="market-drawer-item-price">
-                      €{((resolved.prezzo ?? 0) * item.qty).toFixed(2)}
-                    </span>
+                    <div className="market-qty-controls">
+                      <button
+                        type="button"
+                        onClick={() => removeFromCart(item.productId, item.variantId)}
+                        className="market-qty-btn"
+                        aria-label={t("drawer.decreaseAria", { name: resolved.label })}
+                      >
+                        −
+                      </button>
+                      <span className="market-qty-value">{item.qty}</span>
+                      <button
+                        type="button"
+                        onClick={() => addToCart(item.productId, item.variantId)}
+                        className="market-qty-btn"
+                        aria-label={t("drawer.increaseAria", { name: resolved.label })}
+                      >
+                        +
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => deleteFromCart(item.key)}
+                        className="market-qty-btn market-qty-btn--remove"
+                        aria-label={t("drawer.removeAria", { name: resolved.label })}
+                      >
+                        ✕
+                      </button>
+                    </div>
                   </li>
                 );
               })}
@@ -388,6 +419,14 @@ function MarketPage() {
             >
               {t("drawer.orCall", { tel: MASSERIA.telefono })}
             </a>
+
+            <button
+              type="button"
+              onClick={() => setShowCart(false)}
+              className="market-drawer-cta mt-3 block w-full py-3 text-center text-[color:var(--market-text-muted)] transition-colors hover:text-[color:var(--market-text)]"
+            >
+              {t("drawer.continueShopping")}
+            </button>
 
             <p className="mt-5 text-center text-xs text-[color:var(--market-text-muted)]/40">
               {t("drawer.confirmNote")}

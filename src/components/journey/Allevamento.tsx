@@ -117,14 +117,14 @@ export function Allevamento() {
             <p className="journey-kicker">{t("allevamento.galleryKicker")}</p>
             <h2>{t("allevamento.galleryTitle")}</h2>
           </header>
-          <div className="allevamento-gallery-grid">
+          <div className="allevamento-bento">
             {GALLERY_PHOTOS.map((foto, i) => (
-              <figure
-                key={i}
-                className={`allevamento-gallery-item${foto.wide ? " allevamento-gallery-item--wide" : ""}`}
-              >
+              <figure key={i} className={`allevamento-bento-item allevamento-bento-item--${i + 1}`}>
+                <span className="allevamento-bento-num" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
                 <img src={foto.src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
-                <small className="journey-photo-credit">{galleryAlts[i] ?? ""}</small>
+                <figcaption className="allevamento-bento-caption">{galleryAlts[i] ?? ""}</figcaption>
               </figure>
             ))}
           </div>

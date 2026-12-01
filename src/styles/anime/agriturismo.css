@@ -226,37 +226,62 @@
 .macelleria-station-cut--photo::before{display:none}
 .macelleria-station-cut--photo>img{object-position:48% 50%}
 
-/* Galleria Agriturismo — La Tavola (tono scuro, coerente con agri-tav) */
-.agri-tav-gallery{background:var(--pietra-100);padding:5rem 0}
-.agri-tav-gallery-header{text-align:center;margin-bottom:3rem}
-.agri-tav-gallery-header h2{font-family:var(--font-display);font-weight:400;font-size:clamp(32px,3.6vw,52px);line-height:1.05;letter-spacing:-.03em;color:var(--carbone);margin-top:.75rem}
-.agri-tav-gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.agri-tav-gallery-item{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--pietra-200)}
-.agri-tav-gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.agri-tav-gallery-item:hover img{transform:scale(1.04)}
-@media(max-width:900px){.agri-tav-gallery-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.agri-tav-gallery-grid{grid-template-columns:1fr;gap:.75rem}.agri-tav-gallery{padding:3rem 0}.agri-tav-gallery-item{aspect-ratio:3/2}}
+/* Galleria Agriturismo — Lookbook Conviviale a 3 Atti (tono chiaro) */
+.agri-tav-gallery{background:var(--pietra-100);padding:6rem 0}
+.agri-tav-gallery-header{text-align:center;margin-bottom:3.5rem}
+.agri-tav-gallery-header h2{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1.05;letter-spacing:-.03em;color:var(--carbone);margin-top:.75rem}
+.agri-tav-lookbook{display:grid;grid-template-columns:repeat(12,1fr);gap:2rem 1.5rem}
+.agri-tav-lookbook-item{margin:0;display:flex;flex-direction:column}
+.agri-tav-lookbook-item--1{grid-column:span 7}
+.agri-tav-lookbook-item--2{grid-column:span 5}
+.agri-tav-lookbook-item--3,.agri-tav-lookbook-item--4,.agri-tav-lookbook-item--5{grid-column:span 4}
+.agri-tav-lookbook-item--6{grid-column:span 12}
+.agri-tav-lookbook-frame{overflow:hidden;background:var(--pietra-200);aspect-ratio:4/3}
+.agri-tav-lookbook-item--1 .agri-tav-lookbook-frame{aspect-ratio:16/10}
+.agri-tav-lookbook-item--2 .agri-tav-lookbook-frame{aspect-ratio:4/5;height:100%}
+.agri-tav-lookbook-item--6 .agri-tav-lookbook-frame{aspect-ratio:21/9}
+.agri-tav-lookbook-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.agri-tav-lookbook-caption{margin-top:.85rem;display:flex;align-items:baseline;gap:.75rem;font-family:var(--font-display);font-size:17px;line-height:1.35;color:var(--carbone)}
+.agri-tav-lookbook-roman{font-style:italic;font-size:14px;color:var(--oro-antico-testo,#a8391a);flex:none}
+@media(max-width:960px){.agri-tav-lookbook-item--1,.agri-tav-lookbook-item--2{grid-column:span 6}.agri-tav-lookbook-item--3,.agri-tav-lookbook-item--4{grid-column:span 6}.agri-tav-lookbook-item--5,.agri-tav-lookbook-item--6{grid-column:span 12}.agri-tav-lookbook-item--2 .agri-tav-lookbook-frame{aspect-ratio:16/10;height:auto}}
+@media(max-width:600px){.agri-tav-gallery{padding:3.5rem 0}.agri-tav-lookbook{grid-template-columns:1fr;gap:1.5rem}.agri-tav-lookbook-item--1,.agri-tav-lookbook-item--2,.agri-tav-lookbook-item--3,.agri-tav-lookbook-item--4,.agri-tav-lookbook-item--5,.agri-tav-lookbook-item--6{grid-column:1}.agri-tav-lookbook-item--6 .agri-tav-lookbook-frame{aspect-ratio:16/9}}
 
-/* Galleria Macelleria — pinned cards, tono scuro */
-.macelleria-gallery-pinned{background:var(--mc-scuro,#1a1210);min-height:100vh}
-.macelleria-gallery-pinned-head{padding-top:4rem;padding-bottom:2rem}
-.macelleria-gallery-pinned-head h2{font-family:var(--mc-font);font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.2vw,48px);line-height:1.1;color:#f1e6d8;margin-top:0.75rem}
-.macelleria-gallery-pinned-deck{position:relative;height:80vh;max-height:720px}
-.macelleria-gallery-card{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
-.macelleria-gallery-card-inner{width:min(90vw,900px);aspect-ratio:4/3;overflow:hidden;background:#2a1f1c}
-.macelleria-gallery-card-inner img{width:100%;height:100%;object-fit:cover}
-.macelleria-gallery-card-inner .journey-photo-credit{position:absolute;bottom:0;left:0;right:0;padding:1rem;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#f1e6d8cc;background:linear-gradient(to top,rgba(0,0,0,0.6),transparent);pointer-events:none}
-@media(max-width:768px){.macelleria-gallery-pinned-deck{height:60vh}.macelleria-gallery-card-inner{width:95vw}}
+/* Galleria Macelleria — Visualizzatore Interattivo Split (zero animazioni) */
+.macelleria-gallery-pinned{background:var(--mc-scuro,#1a1210);padding:5.5rem 0}
+.macelleria-gallery-pinned-head{padding-bottom:2.5rem}
+.macelleria-gallery-pinned-head h2{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.03em;color:#f1e6d8;margin-top:0.75rem}
+.macelleria-viewer{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}
+.macelleria-viewer-stage{position:relative;margin:0;aspect-ratio:4/3;width:100%;overflow:hidden;background:#2a1f1c;border:1px solid rgba(241,230,216,0.14)}
+.macelleria-viewer-stage img{width:100%;height:100%;object-fit:cover;display:block}
+.macelleria-viewer-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;display:grid;place-items:center;font-size:20px;color:#f1e6d8;background:rgba(26,18,16,0.78);border:1px solid rgba(241,230,216,0.35);cursor:pointer}
+.macelleria-viewer-btn:hover{background:rgba(26,18,16,0.96)}
+.macelleria-viewer-btn--prev{left:12px}
+.macelleria-viewer-btn--next{right:12px}
+.macelleria-viewer-aside{display:flex;flex-direction:column;gap:20px}
+.macelleria-viewer-meta{border-bottom:1px solid rgba(241,230,216,0.16);padding-bottom:14px}
+.macelleria-viewer-count{font-family:var(--font-sans);font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:#e86a42}
+.macelleria-viewer-active-title{margin:8px 0 0;font-family:var(--font-display);font-style:italic;font-weight:400;font-size:clamp(24px,2.4vw,34px);line-height:1.15;color:#f1e6d8}
+.macelleria-viewer-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;margin:0;padding:0}
+.macelleria-viewer-thumb{display:block;width:100%;aspect-ratio:1/1;padding:0;overflow:hidden;background:#2a1f1c;border:2px solid transparent;opacity:0.5;cursor:pointer}
+.macelleria-viewer-thumb[aria-current="true"]{border-color:#e86a42;opacity:1}
+.macelleria-viewer-thumb:hover{opacity:1}
+.macelleria-viewer-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:960px){.macelleria-viewer{grid-template-columns:1fr}.macelleria-viewer-thumbs{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:600px){.macelleria-gallery-pinned{padding:3.5rem 0}.macelleria-viewer-thumbs{grid-template-columns:repeat(4,1fr);gap:8px}.macelleria-viewer-btn{width:40px;height:40px}}
 
-/* Galleria Allevamento (tono scuro, coerente con journey pages) */
-.allevamento-gallery{background:var(--mc-scuro,#1a1210);padding:5rem 0}
+/* Galleria Allevamento — Bento Asimmetrico 12 Colonne (tono scuro) */
+.allevamento-gallery{background:var(--mc-scuro,#1a1210);padding:6rem 0}
 .allevamento-gallery-header{margin-bottom:3rem}
-.allevamento-gallery-header h2{font-family:var(--mc-font);font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.2vw,48px);line-height:1.1;color:#f1e6d8;margin-top:0.75rem}
-.allevamento-gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.allevamento-gallery-item{position:relative;aspect-ratio:4/3;overflow:hidden;background:#2a1f1c}
-.allevamento-gallery-item--wide{grid-column:span 2}
-.allevamento-gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease}
-.allevamento-gallery-item:hover img{transform:scale(1.04)}
-.allevamento-gallery-item .journey-photo-credit{position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#f1e6d8cc;background:linear-gradient(to top,rgba(0,0,0,0.6),transparent);pointer-events:none}
-@media(max-width:900px){.allevamento-gallery-grid{grid-template-columns:repeat(2,1fr)}.allevamento-gallery-item--wide{grid-column:span 2}}
-@media(max-width:600px){.allevamento-gallery-grid{grid-template-columns:1fr;gap:.75rem}.allevamento-gallery-item--wide{grid-column:span 1}.allevamento-gallery-item{aspect-ratio:3/2}.allevamento-gallery{padding:3rem 0}}
+.allevamento-gallery-header h2{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.03em;color:#f1e6d8;margin-top:0.75rem}
+.allevamento-bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.allevamento-bento-item{position:relative;margin:0;overflow:hidden;background:#2a1f1c;aspect-ratio:4/3}
+.allevamento-bento-item--1{grid-column:span 7;aspect-ratio:16/10}
+.allevamento-bento-item--2{grid-column:span 5;aspect-ratio:auto;min-height:100%}
+.allevamento-bento-item--3,.allevamento-bento-item--4,.allevamento-bento-item--5{grid-column:span 4;aspect-ratio:4/5}
+.allevamento-bento-item--6{grid-column:span 8;aspect-ratio:16/9}
+.allevamento-bento-item--7{grid-column:span 4;aspect-ratio:auto;min-height:100%}
+.allevamento-bento-item img{width:100%;height:100%;object-fit:cover;display:block}
+.allevamento-bento-num{position:absolute;top:14px;left:16px;z-index:2;font-family:var(--font-display);font-style:italic;font-size:18px;color:#e86a42;background:rgba(26,18,16,0.72);padding:3px 9px;line-height:1.2}
+.allevamento-bento-caption{position:absolute;bottom:0;left:0;right:0;padding:2rem 1rem .85rem;font-family:var(--font-sans);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#f1e6d8e6;background:linear-gradient(to top,rgba(15,10,8,0.82),transparent);pointer-events:none}
+@media(max-width:960px){.allevamento-bento-item--1,.allevamento-bento-item--2,.allevamento-bento-item--3,.allevamento-bento-item--4,.allevamento-bento-item--6{grid-column:span 6;aspect-ratio:4/3;min-height:0}.allevamento-bento-item--5,.allevamento-bento-item--7{grid-column:span 6;aspect-ratio:4/3;min-height:0}}
+@media(max-width:600px){.allevamento-gallery{padding:3.5rem 0}.allevamento-bento{grid-template-columns:1fr;gap:12px}.allevamento-bento-item--1,.allevamento-bento-item--2,.allevamento-bento-item--3,.allevamento-bento-item--4,.allevamento-bento-item--5,.allevamento-bento-item--6,.allevamento-bento-item--7{grid-column:1;aspect-ratio:3/2}}

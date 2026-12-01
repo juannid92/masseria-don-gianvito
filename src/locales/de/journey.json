@@ -226,15 +226,24 @@
     "galleryEyebrow": "An der Theke",
     "galleryTitle": "Fleisch im Blick.",
     "galleryAlts": [
-      "Vorbereitung der Zuschnitte",
-      "Auswahl frischen Fleisches",
-      "Details der Verarbeitung",
-      "Frische Stücke",
-      "Theke der Hofmetzgerei"
+      "Rinderfilet",
+      "Kalbskotelett",
+      "Rindersteak / Entrecôte",
+      "Masseria-Bombette",
+      "Wurst vom schwarzen Schwein",
+      "Kalbsbratwurst",
+      "Gemischter Fleischspieß",
+      "Gespickte Filets",
+      "Gefüllte Braciole",
+      "Lammfleisch",
+      "Burger-Patties",
+      "Schweinenacken (Capocollo)"
     ],
     "nextEyebrow": "Nächste Etappe",
     "nextTitleBefore": "Von der Theke an den",
     "nextTitleEm": "Tisch",
-    "nextBody": "Das Fleisch ist gegrillt, der Käse bereit. Nur die Gäste fehlen noch."
+    "nextBody": "Das Fleisch ist gegrillt, der Käse bereit. Nur die Gäste fehlen noch.",
+    "galleryPrev": "Vorheriges Foto",
+    "galleryNext": "Nächstes Foto"
   }
 }

@@ -45,7 +45,11 @@
     "totalLabel": "Estimated total",
     "orderWhatsapp": "Order on WhatsApp",
     "orCall": "Or call {{tel}}",
-    "confirmNote": "Price and availability to be confirmed. Home delivery in the Noci area."
+    "confirmNote": "Price and availability to be confirmed. Home delivery in the Noci area.",
+    "decreaseAria": "Decrease quantity of {{name}}",
+    "increaseAria": "Increase quantity of {{name}}",
+    "removeAria": "Remove {{name}} from the cart",
+    "continueShopping": "Continue shopping"
   },
   "whatsapp": {
     "orderIntro": "Hello, I would like to order from Masseria Don Gianvito Market:",
@@ -53,5 +57,6 @@
     "deliveryNote": "Home delivery. Looking forward to confirmation of availability and time. Thank you!",
     "onRequest": "on request",
     "infoMsg": "Hello, I would like information on \"{{name}}\" from Masseria Don Gianvito Market. Price, availability and home delivery. Thank you!"
-  }
+  },
+  "backToSite": "Back to the site"
 }

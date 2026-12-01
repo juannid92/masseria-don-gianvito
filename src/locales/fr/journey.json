@@ -226,15 +226,24 @@
     "galleryEyebrow": "Du comptoir",
     "galleryTitle": "La viande, à vue.",
     "galleryAlts": [
-      "Préparation des coupes au comptoir",
-      "Sélection de viande fraîche",
-      "Détails de découpe artisanale",
-      "Morceaux frais exposés",
-      "Le comptoir de boucherie de la masseria"
+      "Filet de bœuf",
+      "Côte de veau",
+      "Entrecôte / Côte de bœuf",
+      "Bombette de la Masseria",
+      "Saucisse de porc noir",
+      "Saucisse de veau",
+      "Brochette mixte",
+      "Filets bardés",
+      "Braciole farcies",
+      "Agneau",
+      "Steak haché",
+      "Capocollo de porc"
     ],
     "nextEyebrow": "Étape suivante",
     "nextTitleBefore": "Du comptoir à la",
     "nextTitleEm": "table",
-    "nextBody": "La viande est grillée, le fromage est prêt. Il ne manque plus que vous."
+    "nextBody": "La viande est grillée, le fromage est prêt. Il ne manque plus que vous.",
+    "galleryPrev": "Photo précédente",
+    "galleryNext": "Photo suivante"
   }
 }

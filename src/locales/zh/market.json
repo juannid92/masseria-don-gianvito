@@ -45,7 +45,11 @@
     "totalLabel": "预估总计",
     "orderWhatsapp": "通过 WhatsApp 下单",
     "orCall": "或致电 {{tel}}",
-    "confirmNote": "价格与供货情况需经确认。Noci 区域可送货上门。"
+    "confirmNote": "价格与供货情况需经确认。Noci 区域可送货上门。",
+    "decreaseAria": "减少 {{name}} 的数量",
+    "increaseAria": "增加 {{name}} 的数量",
+    "removeAria": "从购物车移除 {{name}}",
+    "continueShopping": "继续购物"
   },
   "whatsapp": {
     "orderIntro": "您好，我想从 Masseria Don Gianvito 市集订购：",
@@ -53,5 +57,6 @@
     "deliveryNote": "需送货上门。期待您确认库存与配送时间，谢谢！",
     "onRequest": "面议",
     "infoMsg": "您好，我想咨询 Masseria Don Gianvito 市集的“{{name}}”，请问价格、库存及配送情况如何？谢谢！"
-  }
+  },
+  "backToSite": "返回网站"
 }

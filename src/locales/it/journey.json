@@ -226,15 +226,24 @@
     "galleryEyebrow": "Dal banco",
     "galleryTitle": "La carne, a vista.",
     "galleryAlts": [
-      "Preparazione dei tagli al banco",
-      "Selezione della carne fresca",
-      "Dettagli della lavorazione della carne",
-      "Tagli freschi esposti sul banco",
-      "Il banco della macelleria della masseria"
+      "Filetto di bovino",
+      "Costata di vitello",
+      "Bistecca / Costata",
+      "Bombette della Masseria",
+      "Salsiccia di maiale nero",
+      "Salsiccia di vitello",
+      "Spiedino misto",
+      "Filetti lardati",
+      "Braciole",
+      "Agnello",
+      "Hamburger",
+      "Capocollo"
     ],
     "nextEyebrow": "Prossima tappa",
     "nextTitleBefore": "Dal banco alla",
     "nextTitleEm": "tavola",
-    "nextBody": "La carne è cotta, il formaggio è pronto, il pane è di Altamura. Mancano le persone."
+    "nextBody": "La carne è cotta, il formaggio è pronto, il pane è di Altamura. Mancano le persone.",
+    "galleryPrev": "Foto precedente",
+    "galleryNext": "Foto successiva"
   }
 }

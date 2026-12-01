@@ -18,6 +18,8 @@ const GALLERY_IMGS = [
   "/images/agriturismo/agriturismo-convivialita-01.jpeg",
 ];
 
+const ROMAN = ["I", "II", "III", "IV", "V", "VI"];
+
 type TempoCopy = { n: string; t: string; d: string; caption: string; alt: string };
 
 export function AgriLaTavola() {
@@ -92,11 +94,20 @@ export function AgriLaTavola() {
           <header className="agri-tav-gallery-header">
             <p className="agri-tav-eyebrow">{t("tavola.galleryEyebrow")}</p>
             <h2>{t("tavola.galleryTitle")}</h2>
+            <div className="hairline-oro mx-auto mt-6 max-w-[100px]" />
           </header>
-          <div className="agri-tav-gallery-grid">
+          <div className="agri-tav-lookbook">
             {GALLERY_IMGS.map((src, i) => (
-              <figure key={i} className="agri-tav-gallery-item">
-                <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
+              <figure key={i} className={`agri-tav-lookbook-item agri-tav-lookbook-item--${i + 1}`}>
+                <div className="agri-tav-lookbook-frame">
+                  <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
+                </div>
+                <figcaption className="agri-tav-lookbook-caption">
+                  <span className="agri-tav-lookbook-roman" aria-hidden="true">
+                    {ROMAN[i] ?? String(i + 1)}
+                  </span>
+                  <span>{galleryAlts[i] ?? ""}</span>
+                </figcaption>
               </figure>
             ))}
           </div>

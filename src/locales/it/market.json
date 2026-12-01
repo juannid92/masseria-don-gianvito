@@ -45,7 +45,11 @@
     "totalLabel": "Totale stimato",
     "orderWhatsapp": "Ordina su WhatsApp",
     "orCall": "Oppure chiama {{tel}}",
-    "confirmNote": "Prezzo e disponibilità da confermare. Consegna a domicilio nella zona di Noci."
+    "confirmNote": "Prezzo e disponibilità da confermare. Consegna a domicilio nella zona di Noci.",
+    "decreaseAria": "Diminuisci quantità di {{name}}",
+    "increaseAria": "Aumenta quantità di {{name}}",
+    "removeAria": "Rimuovi {{name}} dal carrello",
+    "continueShopping": "Continua gli acquisti"
   },
   "whatsapp": {
     "orderIntro": "Buongiorno, vorrei ordinare dal Market della Masseria Don Gianvito:",
@@ -53,5 +57,6 @@
     "deliveryNote": "Consegna a domicilio. Attendo conferma di disponibilità e orario. Grazie!",
     "onRequest": "su richiesta",
     "infoMsg": "Buongiorno, vorrei informazioni su \"{{name}}\" dal Market della Masseria Don Gianvito. Prezzo, disponibilità e consegna a domicilio. Grazie!"
-  }
+  },
+  "backToSite": "Torna al sito"
 }

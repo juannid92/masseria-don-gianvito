@@ -666,3 +666,33 @@
     transform: none;
   }
 }
+
+/* ── Link di ritorno al sito + rimozione riga carrello ─────── */
+.market-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1.25rem;
+  font-family: var(--market-body-font);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--market-text-muted);
+  transition: color 0.2s ease;
+}
+
+.market-back-link:hover {
+  color: var(--market-accent);
+}
+
+.market-qty-btn--remove {
+  background: transparent;
+  color: var(--market-text-muted);
+  border: 1px solid currentColor;
+  font-size: 12px;
+}
+
+.market-qty-btn--remove:hover {
+  background: var(--market-text-muted);
+  color: var(--market-surface);
+}

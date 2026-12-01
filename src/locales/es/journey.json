@@ -226,15 +226,24 @@
     "galleryEyebrow": "Del mostrador",
     "galleryTitle": "La carne, a la vista.",
     "galleryAlts": [
-      "Preparación de cortes",
-      "Selección fresca",
-      "Detalles de corte",
-      "Cortes en vitrina",
-      "El mostrador de la masseria"
+      "Solomillo de ternera",
+      "Chuleta de ternera",
+      "Chuletón / Entrecot",
+      "Bombette de la Masseria",
+      "Salchicha de cerdo negro",
+      "Salchicha de ternera",
+      "Brocheta mixta",
+      "Solomillos albardados",
+      "Braciole rellenas",
+      "Cordero",
+      "Hamburguesa",
+      "Capocollo de cerdo"
     ],
     "nextEyebrow": "Siguiente parada",
     "nextTitleBefore": "Del mostrador a la",
     "nextTitleEm": "mesa",
-    "nextBody": "La carne está asada, el queso listo. Solo faltan las personas."
+    "nextBody": "La carne está asada, el queso listo. Solo faltan las personas.",
+    "galleryPrev": "Foto anterior",
+    "galleryNext": "Foto siguiente"
   }
 }

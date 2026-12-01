@@ -45,7 +45,11 @@
     "totalLabel": "Total estimé",
     "orderWhatsapp": "Commander sur WhatsApp",
     "orCall": "Ou appelez le {{tel}}",
-    "confirmNote": "Prix et disponibilité à confirmer. Livraison à domicile dans la zone de Noci."
+    "confirmNote": "Prix et disponibilité à confirmer. Livraison à domicile dans la zone de Noci.",
+    "decreaseAria": "Diminuer la quantité de {{name}}",
+    "increaseAria": "Augmenter la quantité de {{name}}",
+    "removeAria": "Retirer {{name}} du panier",
+    "continueShopping": "Continuer vos achats"
   },
   "whatsapp": {
     "orderIntro": "Bonjour, je souhaite commander au Marché de la Masseria Don Gianvito :",
@@ -53,5 +57,6 @@
     "deliveryNote": "Livraison à domicile. J'attends confirmation de disponibilité et d'horaire. Merci !",
     "onRequest": "sur demande",
     "infoMsg": "Bonjour, je souhaite des informations sur « {{name}} » du Marché de la Masseria Don Gianvito. Prix, disponibilité et livraison à domicile. Merci !"
-  }
+  },
+  "backToSite": "Retour au site"
 }

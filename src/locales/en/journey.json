@@ -226,15 +226,24 @@
     "galleryEyebrow": "From the counter",
     "galleryTitle": "Meat, on view.",
     "galleryAlts": [
-      "Preparing cuts at the butcher counter",
-      "Fresh meat selection",
-      "Meat crafting details",
-      "Fresh cuts displayed on the counter",
-      "The masseria butcher shop counter"
+      "Beef tenderloin",
+      "Veal rib steak",
+      "Beef steak / Ribeye",
+      "Masseria Bombette",
+      "Black pork sausage",
+      "Veal sausage",
+      "Mixed meat skewers",
+      "Lard-wrapped fillets",
+      "Braciole meat rolls",
+      "Lamb",
+      "Burger patties",
+      "Pork capocollo"
     ],
     "nextEyebrow": "Next stop",
     "nextTitleBefore": "From counter to",
     "nextTitleEm": "table",
-    "nextBody": "The meat is grilled, the cheese is ready, Altamura bread is on the table. Only guests are missing."
+    "nextBody": "The meat is grilled, the cheese is ready, Altamura bread is on the table. Only guests are missing.",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo"
   }
 }

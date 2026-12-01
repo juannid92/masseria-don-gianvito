@@ -226,15 +226,24 @@
     "galleryEyebrow": "源自柜台",
     "galleryTitle": "眼见为实的鲜肉。",
     "galleryAlts": [
-      "柜台备肉",
-      "挑选鲜肉",
-      "分割细节",
-      "陈列鲜切肉品",
-      "农庄鲜肉柜台"
+      "牛柳",
+      "小牛肋排",
+      "带骨牛排",
+      "农庄手工肉卷 (Bombette)",
+      "黑猪香肠",
+      "小牛肉香肠",
+      "什锦烤肉串",
+      "培根卷里脊",
+      "意式炖肉卷 (Braciole)",
+      "羔羊肉",
+      "手工汉堡肉饼",
+      "猪颈肉 (Capocollo)"
     ],
     "nextEyebrow": "下一站",
     "nextTitleBefore": "从柜台走向",
     "nextTitleEm": "餐桌",
-    "nextBody": "烤肉已香，奶酪已备，面包上桌，只待宾客入席。"
+    "nextBody": "烤肉已香，奶酪已备，面包上桌，只待宾客入席。",
+    "galleryPrev": "上一张照片",
+    "galleryNext": "下一张照片"
   }
 }

@@ -241,11 +241,15 @@ export function Caseificio() {
           <header className="caseificio-gallery-header">
             <p className="caseificio-eyebrow">{t("caseificio.eyebrowBanco")}</p>
             <h2>{t("caseificio.galleryTitle")}</h2>
+            <div className="hairline-oro mx-auto mt-6 max-w-[100px]" />
           </header>
-          <div className="caseificio-gallery-grid">
+          <div className="caseificio-masonry">
             {GALLERY_PHOTOS.map((src, i) => (
-              <figure key={i} className="caseificio-gallery-item">
-                <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
+              <figure key={i} className={`caseificio-masonry-card caseificio-masonry-card--${(i % 3) + 1}`}>
+                <div className="caseificio-masonry-frame">
+                  <img src={src} alt={galleryAlts[i] ?? ""} loading="lazy" decoding="async" />
+                </div>
+                <figcaption className="caseificio-masonry-caption">{galleryAlts[i] ?? ""}</figcaption>
               </figure>
             ))}
           </div>
