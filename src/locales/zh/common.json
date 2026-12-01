@@ -1,49 +1,49 @@
 {
   "nav": {
-    "explore": "Explore",
-    "storia": "Our Story",
-    "luogo": "The Place",
-    "filiera": "Supply Chain",
-    "tavola": "The Table",
-    "market": "Market",
-    "eventi": "Events & Menus",
-    "chiSiamo": "About Us",
-    "contatti": "Contact"
+    "explore": "探索",
+    "storia": "我们的故事",
+    "luogo": "地点",
+    "filiera": "供应链",
+    "tavola": "餐桌",
+    "market": "市场",
+    "eventi": "活动与菜单",
+    "chiSiamo": "关于我们",
+    "contatti": "联系方式"
   },
   "footer": {
-    "contatti": "Contact",
+    "contatti": "联系方式",
     "legal": {
-      "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "privacy": "隐私政策",
+      "cookie": "Cookie 政策"
     },
-    "copyright": "Simple agricultural company"
+    "copyright": "简单农业公司"
   },
   "cta": {
-    "prenota": "Book",
-    "ordina": "Order",
+    "prenota": "预订",
+    "ordina": "订购",
     "scriviWhatsapp": "WhatsApp",
-    "chiama": "Call"
+    "chiama": "致电"
   },
   "error": {
     "notFound": {
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has been moved.",
-      "cta": "Back to home"
+      "title": "页面未找到",
+      "message": "您查找的页面不存在或已被移动。",
+      "cta": "返回首页"
     },
     "generic": {
-      "title": "Something went wrong",
-      "message": "An error occurred. Please try reloading the page.",
-      "cta": "Try again"
+      "title": "出了点问题",
+      "message": "发生错误。请重新加载页面。",
+      "cta": "再试一次"
     }
   },
   "cookie": {
     "banner": {
-      "message": "This site uses only technical tools necessary for its operation. With your consent, it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies.",
-      "accept": "Accept",
-      "preferences": "Cookie preferences"
+      "message": "本网站仅使用运行所必需的技术工具。经您同意，它还会加载第三方内容（Google 地图），该内容可能会获取您的 IP 地址并设置 cookie。",
+      "accept": "接受",
+      "preferences": "Cookie 设置"
     }
   },
   "reviewBadge": {
-    "reviews": "reviews"
+    "reviews": "条评价"
   }
 }

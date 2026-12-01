@@ -1,49 +1,49 @@
 {
   "nav": {
-    "explore": "Explore",
-    "storia": "Our Story",
-    "luogo": "The Place",
-    "filiera": "Supply Chain",
-    "tavola": "The Table",
-    "market": "Market",
-    "eventi": "Events & Menus",
-    "chiSiamo": "About Us",
-    "contatti": "Contact"
+    "explore": "Entdecken",
+    "storia": "Unsere Geschichte",
+    "luogo": "Der Ort",
+    "filiera": "Wertschöpfungskette",
+    "tavola": "Der Tisch",
+    "market": "Markt",
+    "eventi": "Veranstaltungen & Menüs",
+    "chiSiamo": "Über uns",
+    "contatti": "Kontakt"
   },
   "footer": {
-    "contatti": "Contact",
+    "contatti": "Kontakt",
     "legal": {
-      "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "privacy": "Datenschutzerklärung",
+      "cookie": "Cookie-Richtlinie"
     },
-    "copyright": "Simple agricultural company"
+    "copyright": "Einfache Landwirtschaftsgesellschaft"
   },
   "cta": {
-    "prenota": "Book",
-    "ordina": "Order",
+    "prenota": "Reservieren",
+    "ordina": "Bestellen",
     "scriviWhatsapp": "WhatsApp",
-    "chiama": "Call"
+    "chiama": "Anrufen"
   },
   "error": {
     "notFound": {
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has been moved.",
-      "cta": "Back to home"
+      "title": "Seite nicht gefunden",
+      "message": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+      "cta": "Zurück zur Startseite"
     },
     "generic": {
-      "title": "Something went wrong",
-      "message": "An error occurred. Please try reloading the page.",
-      "cta": "Try again"
+      "title": "Ein Fehler ist aufgetreten",
+      "message": "Es ist ein Fehler aufgetreten. Bitte laden Sie die Seite neu.",
+      "cta": "Erneut versuchen"
     }
   },
   "cookie": {
     "banner": {
-      "message": "This site uses only technical tools necessary for its operation. With your consent, it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies.",
-      "accept": "Accept",
-      "preferences": "Cookie preferences"
+      "message": "Diese Website verwendet ausschließlich technische Tools, die für ihren Betrieb erforderlich sind. Mit Ihrer Zustimmung lädt sie auch Inhalte von Drittanbietern (die Google Maps-Karte), die Ihre IP-Adresse erhalten und Cookies setzen können.",
+      "accept": "Akzeptieren",
+      "preferences": "Cookie-Einstellungen"
     }
   },
   "reviewBadge": {
-    "reviews": "reviews"
+    "reviews": "Bewertungen"
   }
 }

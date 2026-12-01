@@ -1,49 +1,49 @@
 {
   "nav": {
-    "explore": "Explore",
-    "storia": "Our Story",
-    "luogo": "The Place",
-    "filiera": "Supply Chain",
-    "tavola": "The Table",
-    "market": "Market",
-    "eventi": "Events & Menus",
-    "chiSiamo": "About Us",
-    "contatti": "Contact"
+    "explore": "Explorar",
+    "storia": "Nuestra historia",
+    "luogo": "El lugar",
+    "filiera": "Cadena de suministro",
+    "tavola": "La mesa",
+    "market": "Mercado",
+    "eventi": "Eventos y menús",
+    "chiSiamo": "Sobre nosotros",
+    "contatti": "Contacto"
   },
   "footer": {
-    "contatti": "Contact",
+    "contatti": "Contacto",
     "legal": {
-      "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "privacy": "Política de privacidad",
+      "cookie": "Política de cookies"
     },
-    "copyright": "Simple agricultural company"
+    "copyright": "Sociedad agrícola simple"
   },
   "cta": {
-    "prenota": "Book",
-    "ordina": "Order",
+    "prenota": "Reservar",
+    "ordina": "Pedir",
     "scriviWhatsapp": "WhatsApp",
-    "chiama": "Call"
+    "chiama": "Llamar"
   },
   "error": {
     "notFound": {
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has been moved.",
-      "cta": "Back to home"
+      "title": "Página no encontrada",
+      "message": "La página que busca no existe o ha sido movida.",
+      "cta": "Volver al inicio"
     },
     "generic": {
-      "title": "Something went wrong",
-      "message": "An error occurred. Please try reloading the page.",
-      "cta": "Try again"
+      "title": "Algo salió mal",
+      "message": "Se ha producido un error. Por favor, recargue la página.",
+      "cta": "Intentar de nuevo"
     }
   },
   "cookie": {
     "banner": {
-      "message": "This site uses only technical tools necessary for its operation. With your consent, it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies.",
-      "accept": "Accept",
-      "preferences": "Cookie preferences"
+      "message": "Este sitio utiliza únicamente herramientas técnicas necesarias para su funcionamiento. Con su consentimiento, también carga contenido de terceros (el mapa de Google Maps), que puede recibir su dirección IP y establecer cookies.",
+      "accept": "Aceptar",
+      "preferences": "Preferencias de cookies"
     }
   },
   "reviewBadge": {
-    "reviews": "reviews"
+    "reviews": "reseñas"
   }
 }

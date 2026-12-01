@@ -1,49 +1,49 @@
 {
   "nav": {
-    "explore": "Explore",
-    "storia": "Our Story",
-    "luogo": "The Place",
-    "filiera": "Supply Chain",
-    "tavola": "The Table",
-    "market": "Market",
-    "eventi": "Events & Menus",
-    "chiSiamo": "About Us",
+    "explore": "Explorer",
+    "storia": "Notre histoire",
+    "luogo": "Le lieu",
+    "filiera": "Filière",
+    "tavola": "La table",
+    "market": "Marché",
+    "eventi": "Événements & menus",
+    "chiSiamo": "À propos",
     "contatti": "Contact"
   },
   "footer": {
     "contatti": "Contact",
     "legal": {
-      "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "privacy": "Politique de confidentialité",
+      "cookie": "Politique relative aux cookies"
     },
-    "copyright": "Simple agricultural company"
+    "copyright": "Société agricole simple"
   },
   "cta": {
-    "prenota": "Book",
-    "ordina": "Order",
+    "prenota": "Réserver",
+    "ordina": "Commander",
     "scriviWhatsapp": "WhatsApp",
-    "chiama": "Call"
+    "chiama": "Appeler"
   },
   "error": {
     "notFound": {
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has been moved.",
-      "cta": "Back to home"
+      "title": "Page introuvable",
+      "message": "La page que vous recherchez n'existe pas ou a été déplacée.",
+      "cta": "Retour à l'accueil"
     },
     "generic": {
-      "title": "Something went wrong",
-      "message": "An error occurred. Please try reloading the page.",
-      "cta": "Try again"
+      "title": "Une erreur est survenue",
+      "message": "Une erreur s'est produite. Veuillez recharger la page.",
+      "cta": "Réessayer"
     }
   },
   "cookie": {
     "banner": {
-      "message": "This site uses only technical tools necessary for its operation. With your consent, it also loads third-party content (the Google Maps map), which may receive your IP address and set cookies.",
-      "accept": "Accept",
-      "preferences": "Cookie preferences"
+      "message": "Ce site utilise uniquement des outils techniques nécessaires à son fonctionnement. Avec votre consentement, il charge également du contenu tiers (la carte Google Maps), qui peut recevoir votre adresse IP et déposer des cookies.",
+      "accept": "Accepter",
+      "preferences": "Préférences en matière de cookies"
     }
   },
   "reviewBadge": {
-    "reviews": "reviews"
+    "reviews": "avis"
   }
 }
