@@ -56,6 +56,12 @@ export function LanguageSwitcher({ className }: { className?: string }) {
     const targetPath = localizePathname(pathnameWithoutLocale, lng);
     const hashStr = location.hash ? `#${location.hash}` : "";
     const nextHref = `${targetPath}${location.searchStr}${hashStr}`;
+    // Il percorso IT (senza prefisso) coincide con la rotta interna già attiva: il router lo
+    // considera invariato e non aggiorna la lingua. Qui serve un caricamento completo.
+    if (lng === "it" && typeof window !== "undefined") {
+      window.location.assign(nextHref);
+      return;
+    }
     await router.navigate({ href: nextHref, replace: true, resetScroll: false });
   };
 
